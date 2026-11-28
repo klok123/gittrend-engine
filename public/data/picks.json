@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:47:44.791Z",
+  "generatedAt": "2026-11-28T23:09:43.485Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "nvidia"
       ],
       "language": "Rust",
-      "totalStars": 5617,
-      "starsGainedToday": 4719
+      "totalStars": 6800,
+      "starsGainedToday": 5902
     },
     {
       "owner": "vinta",
@@ -34,8 +34,8 @@
         "python-tools"
       ],
       "language": "Python",
-      "totalStars": 337667,
-      "starsGainedToday": 1851
+      "totalStars": 337730,
+      "starsGainedToday": 1914
     },
     {
       "owner": "deepseek-ai",
@@ -50,8 +50,8 @@
         "ai-agents"
       ],
       "language": "TypeScript",
-      "totalStars": 288299,
-      "starsGainedToday": 1813
+      "totalStars": 288397,
+      "starsGainedToday": 1911
     },
     {
       "owner": "hugohe3",
@@ -67,8 +67,8 @@
         "office"
       ],
       "language": "Python",
-      "totalStars": 80924,
-      "starsGainedToday": 1650
+      "totalStars": 80969,
+      "starsGainedToday": 1695
     },
     {
       "owner": "stablyai",
@@ -84,8 +84,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 143342,
-      "starsGainedToday": 1282
+      "totalStars": 143698,
+      "starsGainedToday": 1638
     }
   ]
 }
