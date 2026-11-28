@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:53:36.948Z",
+  "generatedAt": "2026-11-28T14:47:44.791Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,55 +17,58 @@
         "nvidia"
       ],
       "language": "Rust",
-      "totalStars": 3280,
-      "starsGainedToday": 2382
+      "totalStars": 5617,
+      "starsGainedToday": 4719
     },
     {
-      "owner": "lbjlaq",
-      "name": "Antigravity-Manager",
-      "fullName": "lbjlaq/Antigravity-Manager",
-      "url": "https://github.com/lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity…",
+      "owner": "vinta",
+      "name": "awesome-python",
+      "fullName": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "topics": [
-        "account-manager",
-        "antigravity"
-      ],
-      "language": "Rust",
-      "totalStars": 34366,
-      "starsGainedToday": 1798
-    },
-    {
-      "owner": "vectorize-io",
-      "name": "hindsight",
-      "fullName": "vectorize-io/hindsight",
-      "url": "https://github.com/vectorize-io/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "topics": [
-        "agentic-ai",
-        "memory",
-        "agents",
-        "ai-memory"
+        "awesome",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
       ],
       "language": "Python",
-      "totalStars": 63842,
-      "starsGainedToday": 1135
+      "totalStars": 337667,
+      "starsGainedToday": 1851
     },
     {
-      "owner": "public-apis",
-      "name": "public-apis",
-      "fullName": "public-apis/public-apis",
-      "url": "https://github.com/public-apis/public-apis",
-      "description": "A collective list of free APIs",
+      "owner": "deepseek-ai",
+      "name": "deepseek-harness",
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
       "topics": [
-        "api",
-        "public-apis",
-        "free",
-        "apis",
-        "list"
+        "cordis",
+        "dsh",
+        "dsh-plugin",
+        "ai-agents"
+      ],
+      "language": "TypeScript",
+      "totalStars": 288299,
+      "starsGainedToday": 1813
+    },
+    {
+      "owner": "hugohe3",
+      "name": "ppt-master",
+      "fullName": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support…",
+      "topics": [
+        "ai-agent",
+        "powerpoint",
+        "pptx",
+        "presentation",
+        "office"
       ],
       "language": "Python",
-      "totalStars": 501828,
-      "starsGainedToday": 662
+      "totalStars": 80924,
+      "starsGainedToday": 1650
     },
     {
       "owner": "stablyai",
@@ -81,8 +84,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 142474,
-      "starsGainedToday": 414
+      "totalStars": 143342,
+      "starsGainedToday": 1282
     }
   ]
 }
