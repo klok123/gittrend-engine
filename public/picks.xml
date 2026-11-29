@@ -5,17 +5,29 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:43:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:48:12 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[driceroland/Search (+2,273 stars today)]]></title>
+      <title><![CDATA[HKUDS/DeepTutor (+2,698 stars today)]]></title>
+      <link>https://github.com/HKUDS/DeepTutor</link>
+      <guid isPermaLink="false">https://github.com/HKUDS/DeepTutor#2026-11-29</guid>
+      <description><![CDATA[DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.]]></description>
+      <category>ai-tutor</category>
+      <category>deepresearch</category>
+      <category>interactive-learning</category>
+      <category>multi-agent-systems</category>
+      <category>rag</category>
+      <pubDate>Sun, 29 Nov 2026 14:48:12 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[driceroland/Search (+2,300 stars today)]]></title>
       <link>https://github.com/driceroland/Search</link>
       <guid isPermaLink="false">https://github.com/driceroland/Search#2026-11-29</guid>
       <description><![CDATA[A small, fast WebKit browser for macOS, by Office Commun.]]></description>
       
-      <pubDate>Sun, 29 Nov 2026 04:43:15 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 14:48:12 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[trustno1-coder/VIctory-NVIDIA (+496 stars today)]]></title>
+      <title><![CDATA[trustno1-coder/VIctory-NVIDIA (+1,551 stars today)]]></title>
       <link>https://github.com/trustno1-coder/VIctory-NVIDIA</link>
       <guid isPermaLink="false">https://github.com/trustno1-coder/VIctory-NVIDIA#2026-11-29</guid>
       <description><![CDATA[VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats…]]></description>
@@ -24,30 +36,10 @@
       <category>dlss</category>
       <category>frame-generation</category>
       <category>nvidia</category>
-      <pubDate>Sun, 29 Nov 2026 04:43:15 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 14:48:12 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[robinebers/openusage (+336 stars today)]]></title>
-      <link>https://github.com/robinebers/openusage</link>
-      <guid isPermaLink="false">https://github.com/robinebers/openusage#2026-11-29</guid>
-      <description><![CDATA[Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open source.]]></description>
-      <category>claude</category>
-      <category>codex</category>
-      <category>cursor</category>
-      <category>subscription</category>
-      <category>copilot</category>
-      <pubDate>Sun, 29 Nov 2026 04:43:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[HapeLee/legado-with-MD3 (+326 stars today)]]></title>
-      <link>https://github.com/HapeLee/legado-with-MD3</link>
-      <guid isPermaLink="false">https://github.com/HapeLee/legado-with-MD3#2026-11-29</guid>
-      <description><![CDATA[使用 Material Design 3 全新设计的阅读 3.0]]></description>
-      
-      <pubDate>Sun, 29 Nov 2026 04:43:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+256 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+931 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-11-29</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -56,7 +48,19 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Sun, 29 Nov 2026 04:43:15 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 14:48:12 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[morluto/rea (+757 stars today)]]></title>
+      <link>https://github.com/morluto/rea</link>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-11-29</guid>
+      <description><![CDATA[Reverse engineer anything with agents, from app behavior down to native binaries.]]></description>
+      <category>cli</category>
+      <category>mcp</category>
+      <category>agent-skills</category>
+      <category>dsh-plugin</category>
+      <category>claude-code</category>
+      <pubDate>Sun, 29 Nov 2026 14:48:12 GMT</pubDate>
     </item>
   </channel>
 </rss>

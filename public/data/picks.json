@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-11-29T04:43:15.609Z",
+  "generatedAt": "2026-11-29T14:48:12.558Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "HKUDS",
+      "name": "DeepTutor",
+      "fullName": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "topics": [
+        "ai-tutor",
+        "deepresearch",
+        "interactive-learning",
+        "multi-agent-systems",
+        "rag"
+      ],
+      "language": "Python",
+      "totalStars": 64202,
+      "starsGainedToday": 2698
+    },
     {
       "owner": "driceroland",
       "name": "Search",
@@ -11,8 +28,8 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "topics": [],
       "language": "Swift",
-      "totalStars": 4363,
-      "starsGainedToday": 2273
+      "totalStars": 4390,
+      "starsGainedToday": 2300
     },
     {
       "owner": "trustno1-coder",
@@ -28,36 +45,8 @@
         "nvidia"
       ],
       "language": "Rust",
-      "totalStars": 7296,
-      "starsGainedToday": 496
-    },
-    {
-      "owner": "robinebers",
-      "name": "openusage",
-      "fullName": "robinebers/openusage",
-      "url": "https://github.com/robinebers/openusage",
-      "description": "Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open source.",
-      "topics": [
-        "claude",
-        "codex",
-        "cursor",
-        "subscription",
-        "copilot"
-      ],
-      "language": "Swift",
-      "totalStars": 4649,
-      "starsGainedToday": 336
-    },
-    {
-      "owner": "HapeLee",
-      "name": "legado-with-MD3",
-      "fullName": "HapeLee/legado-with-MD3",
-      "url": "https://github.com/HapeLee/legado-with-MD3",
-      "description": "使用 Material Design 3 全新设计的阅读 3.0",
-      "topics": [],
-      "language": "Kotlin",
-      "totalStars": 7359,
-      "starsGainedToday": 326
+      "totalStars": 8351,
+      "starsGainedToday": 1551
     },
     {
       "owner": "stablyai",
@@ -73,8 +62,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 143954,
-      "starsGainedToday": 256
+      "totalStars": 144629,
+      "starsGainedToday": 931
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 482912,
+      "starsGainedToday": 757
     }
   ]
 }
