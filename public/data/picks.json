@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-11-28T23:09:43.485Z",
+  "generatedAt": "2026-11-29T04:43:15.609Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "driceroland",
+      "name": "Search",
+      "fullName": "driceroland/Search",
+      "url": "https://github.com/driceroland/Search",
+      "description": "A small, fast WebKit browser for macOS, by Office Commun.",
+      "topics": [],
+      "language": "Swift",
+      "totalStars": 4363,
+      "starsGainedToday": 2273
+    },
     {
       "owner": "trustno1-coder",
       "name": "VIctory-NVIDIA",
@@ -17,58 +28,36 @@
         "nvidia"
       ],
       "language": "Rust",
-      "totalStars": 6800,
-      "starsGainedToday": 5902
+      "totalStars": 7296,
+      "starsGainedToday": 496
     },
     {
-      "owner": "vinta",
-      "name": "awesome-python",
-      "fullName": "vinta/awesome-python",
-      "url": "https://github.com/vinta/awesome-python",
-      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "owner": "robinebers",
+      "name": "openusage",
+      "fullName": "robinebers/openusage",
+      "url": "https://github.com/robinebers/openusage",
+      "description": "Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open source.",
       "topics": [
-        "awesome",
-        "python",
-        "python-frameworks",
-        "python-libraries",
-        "python-tools"
+        "claude",
+        "codex",
+        "cursor",
+        "subscription",
+        "copilot"
       ],
-      "language": "Python",
-      "totalStars": 337730,
-      "starsGainedToday": 1914
+      "language": "Swift",
+      "totalStars": 4649,
+      "starsGainedToday": 336
     },
     {
-      "owner": "deepseek-ai",
-      "name": "deepseek-harness",
-      "fullName": "deepseek-ai/deepseek-harness",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "topics": [
-        "cordis",
-        "dsh",
-        "dsh-plugin",
-        "ai-agents"
-      ],
-      "language": "TypeScript",
-      "totalStars": 288397,
-      "starsGainedToday": 1911
-    },
-    {
-      "owner": "hugohe3",
-      "name": "ppt-master",
-      "fullName": "hugohe3/ppt-master",
-      "url": "https://github.com/hugohe3/ppt-master",
-      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support…",
-      "topics": [
-        "ai-agent",
-        "powerpoint",
-        "pptx",
-        "presentation",
-        "office"
-      ],
-      "language": "Python",
-      "totalStars": 80969,
-      "starsGainedToday": 1695
+      "owner": "HapeLee",
+      "name": "legado-with-MD3",
+      "fullName": "HapeLee/legado-with-MD3",
+      "url": "https://github.com/HapeLee/legado-with-MD3",
+      "description": "使用 Material Design 3 全新设计的阅读 3.0",
+      "topics": [],
+      "language": "Kotlin",
+      "totalStars": 7359,
+      "starsGainedToday": 326
     },
     {
       "owner": "stablyai",
@@ -84,8 +73,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 143698,
-      "starsGainedToday": 1638
+      "totalStars": 143954,
+      "starsGainedToday": 256
     }
   ]
 }
