@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:48:12.558Z",
+  "generatedAt": "2026-11-29T23:33:07.944Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,19 +17,8 @@
         "rag"
       ],
       "language": "Python",
-      "totalStars": 64202,
-      "starsGainedToday": 2698
-    },
-    {
-      "owner": "driceroland",
-      "name": "Search",
-      "fullName": "driceroland/Search",
-      "url": "https://github.com/driceroland/Search",
-      "description": "A small, fast WebKit browser for macOS, by Office Commun.",
-      "topics": [],
-      "language": "Swift",
-      "totalStars": 4390,
-      "starsGainedToday": 2300
+      "totalStars": 64276,
+      "starsGainedToday": 2772
     },
     {
       "owner": "trustno1-coder",
@@ -45,8 +34,8 @@
         "nvidia"
       ],
       "language": "Rust",
-      "totalStars": 8351,
-      "starsGainedToday": 1551
+      "totalStars": 9311,
+      "starsGainedToday": 2511
     },
     {
       "owner": "stablyai",
@@ -62,8 +51,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 144629,
-      "starsGainedToday": 931
+      "totalStars": 145049,
+      "starsGainedToday": 1351
     },
     {
       "owner": "morluto",
@@ -79,8 +68,25 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 482912,
-      "starsGainedToday": 757
+      "totalStars": 483300,
+      "starsGainedToday": 1145
+    },
+    {
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude"
+      ],
+      "language": "TypeScript",
+      "totalStars": 83876,
+      "starsGainedToday": 949
     }
   ]
 }
