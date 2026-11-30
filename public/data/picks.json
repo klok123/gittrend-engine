@@ -1,41 +1,75 @@
 {
-  "generatedAt": "2026-11-29T23:33:07.944Z",
+  "generatedAt": "2026-11-30T05:16:06.106Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "HKUDS",
-      "name": "DeepTutor",
-      "fullName": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+      "owner": "Gathin23",
+      "name": "cleanyourtv",
+      "fullName": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
       "topics": [
-        "ai-tutor",
-        "deepresearch",
-        "interactive-learning",
-        "multi-agent-systems",
-        "rag"
+        "adb",
+        "android-tv",
+        "claude-code",
+        "debloat",
+        "launcher"
       ],
       "language": "Python",
-      "totalStars": 64276,
-      "starsGainedToday": 2772
+      "totalStars": 61967,
+      "starsGainedToday": 26498
     },
     {
-      "owner": "trustno1-coder",
-      "name": "VIctory-NVIDIA",
-      "fullName": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats…",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "topics": [
-        "compatibility-layer",
-        "directx-12",
-        "dlss",
-        "frame-generation",
-        "nvidia"
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools"
       ],
-      "language": "Rust",
-      "totalStars": 9311,
-      "starsGainedToday": 2511
+      "language": "JavaScript",
+      "totalStars": 313113,
+      "starsGainedToday": 2556
+    },
+    {
+      "owner": "wquguru",
+      "name": "cicada",
+      "fullName": "wquguru/cicada",
+      "url": "https://github.com/wquguru/cicada",
+      "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
+      "topics": [
+        "live-captions",
+        "macos",
+        "meeting-notes",
+        "menubar-app",
+        "simultaneous-interpretation"
+      ],
+      "language": "Swift",
+      "totalStars": 3842,
+      "starsGainedToday": 2227
+    },
+    {
+      "owner": "twentyhq",
+      "name": "twenty",
+      "fullName": "twentyhq/twenty",
+      "url": "https://github.com/twentyhq/twenty",
+      "description": "The open alternative to Salesforce, designed for AI.",
+      "topics": [
+        "crm",
+        "customer",
+        "graphql",
+        "marketing",
+        "react"
+      ],
+      "language": "TypeScript",
+      "totalStars": 61676,
+      "starsGainedToday": 964
     },
     {
       "owner": "stablyai",
@@ -51,42 +85,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 145049,
-      "starsGainedToday": 1351
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
-      ],
-      "language": "TypeScript",
-      "totalStars": 483300,
-      "starsGainedToday": 1145
-    },
-    {
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude"
-      ],
-      "language": "TypeScript",
-      "totalStars": 83876,
-      "starsGainedToday": 949
+      "totalStars": 145676,
+      "starsGainedToday": 627
     }
   ]
 }
