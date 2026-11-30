@@ -5,21 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:52:16 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[Gathin23/cleanyourtv (+26,498 stars today)]]></title>
-      <link>https://github.com/Gathin23/cleanyourtv</link>
-      <guid isPermaLink="false">https://github.com/Gathin23/cleanyourtv#2026-11-30</guid>
-      <description><![CDATA[Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.]]></description>
-      <category>adb</category>
-      <category>android-tv</category>
-      <category>claude-code</category>
-      <category>debloat</category>
-      <category>launcher</category>
-      <pubDate>Mon, 30 Nov 2026 05:16:06 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[affaan-m/ECC (+2,556 stars today)]]></title>
+      <title><![CDATA[affaan-m/ECC (+2,920 stars today)]]></title>
       <link>https://github.com/affaan-m/ECC</link>
       <guid isPermaLink="false">https://github.com/affaan-m/ECC#2026-11-30</guid>
       <description><![CDATA[The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.]]></description>
@@ -28,34 +16,10 @@
       <category>claude</category>
       <category>claude-code</category>
       <category>developer-tools</category>
-      <pubDate>Mon, 30 Nov 2026 05:16:06 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 17:52:16 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[wquguru/cicada (+2,227 stars today)]]></title>
-      <link>https://github.com/wquguru/cicada</link>
-      <guid isPermaLink="false">https://github.com/wquguru/cicada#2026-11-30</guid>
-      <description><![CDATA[知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.]]></description>
-      <category>live-captions</category>
-      <category>macos</category>
-      <category>meeting-notes</category>
-      <category>menubar-app</category>
-      <category>simultaneous-interpretation</category>
-      <pubDate>Mon, 30 Nov 2026 05:16:06 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[twentyhq/twenty (+964 stars today)]]></title>
-      <link>https://github.com/twentyhq/twenty</link>
-      <guid isPermaLink="false">https://github.com/twentyhq/twenty#2026-11-30</guid>
-      <description><![CDATA[The open alternative to Salesforce, designed for AI.]]></description>
-      <category>crm</category>
-      <category>customer</category>
-      <category>graphql</category>
-      <category>marketing</category>
-      <category>react</category>
-      <pubDate>Mon, 30 Nov 2026 05:16:06 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+627 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+1,963 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-11-30</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -64,7 +28,43 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Mon, 30 Nov 2026 05:16:06 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 17:52:16 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[trustno1-coder/VIctory-NVIDIA (+1,293 stars today)]]></title>
+      <link>https://github.com/trustno1-coder/VIctory-NVIDIA</link>
+      <guid isPermaLink="false">https://github.com/trustno1-coder/VIctory-NVIDIA#2026-11-30</guid>
+      <description><![CDATA[VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats…]]></description>
+      <category>compatibility-layer</category>
+      <category>directx-12</category>
+      <category>dlss</category>
+      <category>frame-generation</category>
+      <category>nvidia</category>
+      <pubDate>Mon, 30 Nov 2026 17:52:16 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[morluto/rea (+1,212 stars today)]]></title>
+      <link>https://github.com/morluto/rea</link>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-11-30</guid>
+      <description><![CDATA[Reverse engineer anything with agents, from app behavior down to native binaries.]]></description>
+      <category>cli</category>
+      <category>mcp</category>
+      <category>agent-skills</category>
+      <category>dsh-plugin</category>
+      <category>claude-code</category>
+      <pubDate>Mon, 30 Nov 2026 17:52:16 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[gary23w/f-ck_data_brokers (+1,190 stars today)]]></title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <guid isPermaLink="false">https://github.com/gary23w/f-ck_data_brokers#2026-11-30</guid>
+      <description><![CDATA[f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.]]></description>
+      <category>ccpa</category>
+      <category>cli</category>
+      <category>data-brokers</category>
+      <category>data-deletion</category>
+      <category>gdpr</category>
+      <pubDate>Mon, 30 Nov 2026 17:52:16 GMT</pubDate>
     </item>
   </channel>
 </rss>
