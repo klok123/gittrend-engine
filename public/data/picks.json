@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-11-30T17:52:16.286Z",
+  "generatedAt": "2026-12-01T08:11:59.839Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "affaan-m",
-      "name": "ECC",
-      "fullName": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools"
-      ],
-      "language": "JavaScript",
-      "totalStars": 313477,
-      "starsGainedToday": 2920
-    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -34,25 +17,36 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 147012,
-      "starsGainedToday": 1963
+      "totalStars": 148132,
+      "starsGainedToday": 1120
     },
     {
-      "owner": "trustno1-coder",
-      "name": "VIctory-NVIDIA",
-      "fullName": "trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats…",
+      "owner": "yt-dlp",
+      "name": "yt-dlp",
+      "fullName": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
       "topics": [
-        "compatibility-layer",
-        "directx-12",
-        "dlss",
-        "frame-generation",
-        "nvidia"
+        "youtube-dl",
+        "python",
+        "sponsorblock",
+        "yt-dlp",
+        "youtube-downloader"
       ],
+      "language": "Python",
+      "totalStars": 211985,
+      "starsGainedToday": 1075
+    },
+    {
+      "owner": "readmet3xt-lab",
+      "name": "foxhound",
+      "fullName": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+      "topics": [],
       "language": "Rust",
-      "totalStars": 10604,
-      "starsGainedToday": 1293
+      "totalStars": 2043,
+      "starsGainedToday": 969
     },
     {
       "owner": "morluto",
@@ -68,25 +62,19 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 484512,
-      "starsGainedToday": 1212
+      "totalStars": 485247,
+      "starsGainedToday": 735
     },
     {
-      "owner": "gary23w",
-      "name": "f-ck_data_brokers",
-      "fullName": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr"
-      ],
-      "language": "Python",
-      "totalStars": 3111,
-      "starsGainedToday": 1190
+      "owner": "apple",
+      "name": "container",
+      "fullName": "apple/container",
+      "url": "https://github.com/apple/container",
+      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "topics": [],
+      "language": "Swift",
+      "totalStars": 52186,
+      "starsGainedToday": 658
     }
   ]
 }
