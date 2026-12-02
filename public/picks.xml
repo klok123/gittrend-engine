@@ -5,58 +5,62 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:11:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:50:00 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[stablyai/orca (+1,120 stars today)]]></title>
+      <title><![CDATA[anthropics/skills (+6,239 stars today)]]></title>
+      <link>https://github.com/anthropics/skills</link>
+      <guid isPermaLink="false">https://github.com/anthropics/skills#2026-12-02</guid>
+      <description><![CDATA[Public repository for Agent Skills]]></description>
+      <category>agent-skills</category>
+      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[microsoft/markitdown (+4,826 stars today)]]></title>
+      <link>https://github.com/microsoft/markitdown</link>
+      <guid isPermaLink="false">https://github.com/microsoft/markitdown#2026-12-02</guid>
+      <description><![CDATA[Python tool for converting files and office documents to Markdown.]]></description>
+      <category>langchain</category>
+      <category>openai</category>
+      <category>autogen-extension</category>
+      <category>autogen</category>
+      <category>markdown</category>
+      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[OpenMontageInc/OpenMontage (+3,434 stars today)]]></title>
+      <link>https://github.com/OpenMontageInc/OpenMontage</link>
+      <guid isPermaLink="false">https://github.com/OpenMontageInc/OpenMontage#2026-12-02</guid>
+      <description><![CDATA[World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video…]]></description>
+      <category>agent</category>
+      <category>agentic-ai</category>
+      <category>ai</category>
+      <category>claude</category>
+      <category>copilot</category>
+      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+2,376 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-01</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-02</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Tue, 01 Dec 2026 08:11:59 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[yt-dlp/yt-dlp (+1,075 stars today)]]></title>
-      <link>https://github.com/yt-dlp/yt-dlp</link>
-      <guid isPermaLink="false">https://github.com/yt-dlp/yt-dlp#2026-12-01</guid>
-      <description><![CDATA[A feature-rich command-line audio/video downloader]]></description>
-      <category>youtube-dl</category>
-      <category>python</category>
-      <category>sponsorblock</category>
-      <category>yt-dlp</category>
-      <category>youtube-downloader</category>
-      <pubDate>Tue, 01 Dec 2026 08:11:59 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[readmet3xt-lab/foxhound (+969 stars today)]]></title>
-      <link>https://github.com/readmet3xt-lab/foxhound</link>
-      <guid isPermaLink="false">https://github.com/readmet3xt-lab/foxhound#2026-12-01</guid>
-      <description><![CDATA[Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.]]></description>
-      
-      <pubDate>Tue, 01 Dec 2026 08:11:59 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[morluto/rea (+735 stars today)]]></title>
-      <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-01</guid>
-      <description><![CDATA[Reverse engineer anything with agents, from app behavior down to native binaries.]]></description>
-      <category>cli</category>
-      <category>mcp</category>
-      <category>agent-skills</category>
-      <category>dsh-plugin</category>
+      <title><![CDATA[herdrdev/herdr (+1,673 stars today)]]></title>
+      <link>https://github.com/herdrdev/herdr</link>
+      <guid isPermaLink="false">https://github.com/herdrdev/herdr#2026-12-02</guid>
+      <description><![CDATA[the runtime your coding agents live on]]></description>
+      <category>agent</category>
+      <category>agent-orchestration</category>
+      <category>ai</category>
+      <category>ai-agents</category>
       <category>claude-code</category>
-      <pubDate>Tue, 01 Dec 2026 08:11:59 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[apple/container (+658 stars today)]]></title>
-      <link>https://github.com/apple/container</link>
-      <guid isPermaLink="false">https://github.com/apple/container#2026-12-01</guid>
-      <description><![CDATA[A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.]]></description>
-      
-      <pubDate>Tue, 01 Dec 2026 08:11:59 GMT</pubDate>
+      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

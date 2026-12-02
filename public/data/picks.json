@@ -1,8 +1,55 @@
 {
-  "generatedAt": "2026-12-01T08:11:59.839Z",
+  "generatedAt": "2026-12-02T09:50:00.651Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "anthropics",
+      "name": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "topics": [
+        "agent-skills"
+      ],
+      "language": "Python",
+      "totalStars": 203431,
+      "starsGainedToday": 6239
+    },
+    {
+      "owner": "microsoft",
+      "name": "markitdown",
+      "fullName": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "topics": [
+        "langchain",
+        "openai",
+        "autogen-extension",
+        "autogen",
+        "markdown"
+      ],
+      "language": "Python",
+      "totalStars": 199379,
+      "starsGainedToday": 4826
+    },
+    {
+      "owner": "OpenMontageInc",
+      "name": "OpenMontage",
+      "fullName": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video…",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "claude",
+        "copilot"
+      ],
+      "language": "Python",
+      "totalStars": 84994,
+      "starsGainedToday": 3434
+    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -17,64 +64,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 148132,
-      "starsGainedToday": 1120
+      "totalStars": 150508,
+      "starsGainedToday": 2376
     },
     {
-      "owner": "yt-dlp",
-      "name": "yt-dlp",
-      "fullName": "yt-dlp/yt-dlp",
-      "url": "https://github.com/yt-dlp/yt-dlp",
-      "description": "A feature-rich command-line audio/video downloader",
+      "owner": "herdrdev",
+      "name": "herdr",
+      "fullName": "herdrdev/herdr",
+      "url": "https://github.com/herdrdev/herdr",
+      "description": "the runtime your coding agents live on",
       "topics": [
-        "youtube-dl",
-        "python",
-        "sponsorblock",
-        "yt-dlp",
-        "youtube-downloader"
-      ],
-      "language": "Python",
-      "totalStars": 211985,
-      "starsGainedToday": 1075
-    },
-    {
-      "owner": "readmet3xt-lab",
-      "name": "foxhound",
-      "fullName": "readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
-      "topics": [],
-      "language": "Rust",
-      "totalStars": 2043,
-      "starsGainedToday": 969
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
+        "agent",
+        "agent-orchestration",
+        "ai",
+        "ai-agents",
         "claude-code"
       ],
-      "language": "TypeScript",
-      "totalStars": 485247,
-      "starsGainedToday": 735
-    },
-    {
-      "owner": "apple",
-      "name": "container",
-      "fullName": "apple/container",
-      "url": "https://github.com/apple/container",
-      "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
-      "topics": [],
-      "language": "Swift",
-      "totalStars": 52186,
-      "starsGainedToday": 658
+      "language": "Rust",
+      "totalStars": 53876,
+      "starsGainedToday": 1673
     }
   ]
 }
