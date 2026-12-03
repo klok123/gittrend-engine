@@ -5,62 +5,66 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:12:27 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[anthropics/skills (+6,239 stars today)]]></title>
-      <link>https://github.com/anthropics/skills</link>
-      <guid isPermaLink="false">https://github.com/anthropics/skills#2026-12-02</guid>
-      <description><![CDATA[Public repository for Agent Skills]]></description>
-      <category>agent-skills</category>
-      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+      <title><![CDATA[PaddlePaddle/PaddleOCR (+3,911 stars today)]]></title>
+      <link>https://github.com/PaddlePaddle/PaddleOCR</link>
+      <guid isPermaLink="false">https://github.com/PaddlePaddle/PaddleOCR#2026-12-03</guid>
+      <description><![CDATA[Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.]]></description>
+      <category>ocr</category>
+      <category>chineseocr</category>
+      <category>pdf2markdown</category>
+      <category>pp-ocr</category>
+      <category>pp-structure</category>
+      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[microsoft/markitdown (+4,826 stars today)]]></title>
-      <link>https://github.com/microsoft/markitdown</link>
-      <guid isPermaLink="false">https://github.com/microsoft/markitdown#2026-12-02</guid>
-      <description><![CDATA[Python tool for converting files and office documents to Markdown.]]></description>
-      <category>langchain</category>
-      <category>openai</category>
-      <category>autogen-extension</category>
-      <category>autogen</category>
-      <category>markdown</category>
-      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[OpenMontageInc/OpenMontage (+3,434 stars today)]]></title>
-      <link>https://github.com/OpenMontageInc/OpenMontage</link>
-      <guid isPermaLink="false">https://github.com/OpenMontageInc/OpenMontage#2026-12-02</guid>
-      <description><![CDATA[World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video…]]></description>
-      <category>agent</category>
-      <category>agentic-ai</category>
-      <category>ai</category>
-      <category>claude</category>
-      <category>copilot</category>
-      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+2,376 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+2,981 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-02</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-03</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[herdrdev/herdr (+1,673 stars today)]]></title>
-      <link>https://github.com/herdrdev/herdr</link>
-      <guid isPermaLink="false">https://github.com/herdrdev/herdr#2026-12-02</guid>
-      <description><![CDATA[the runtime your coding agents live on]]></description>
-      <category>agent</category>
-      <category>agent-orchestration</category>
-      <category>ai</category>
-      <category>ai-agents</category>
+      <title><![CDATA[addyosmani/agent-skills (+1,780 stars today)]]></title>
+      <link>https://github.com/addyosmani/agent-skills</link>
+      <guid isPermaLink="false">https://github.com/addyosmani/agent-skills#2026-12-03</guid>
+      <description><![CDATA[Production-grade engineering skills for AI coding agents.]]></description>
+      <category>agent-skills</category>
+      <category>antigravity</category>
       <category>claude-code</category>
-      <pubDate>Wed, 02 Dec 2026 09:50:00 GMT</pubDate>
+      <category>cursor</category>
+      <category>skills</category>
+      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[morluto/rea (+1,490 stars today)]]></title>
+      <link>https://github.com/morluto/rea</link>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-03</guid>
+      <description><![CDATA[Reverse engineer anything with agents, from app behavior down to native binaries.]]></description>
+      <category>cli</category>
+      <category>mcp</category>
+      <category>agent-skills</category>
+      <category>dsh-plugin</category>
+      <category>claude-code</category>
+      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[pingdotgg/t3code (+1,366 stars today)]]></title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <guid isPermaLink="false">https://github.com/pingdotgg/t3code#2026-12-03</guid>
+      <description><![CDATA[The best way to control Claude Code, Codex and more from any computer or phone]]></description>
+      <category>agent-orchestration</category>
+      <category>agents</category>
+      <category>ai</category>
+      <category>chatgpt</category>
+      <category>claude</category>
+      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
     </item>
   </channel>
 </rss>

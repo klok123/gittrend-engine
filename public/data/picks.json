@@ -1,54 +1,24 @@
 {
-  "generatedAt": "2026-12-02T09:50:00.651Z",
+  "generatedAt": "2026-12-03T14:12:27.299Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "anthropics",
-      "name": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
+      "owner": "PaddlePaddle",
+      "name": "PaddleOCR",
+      "fullName": "PaddlePaddle/PaddleOCR",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
       "topics": [
-        "agent-skills"
+        "ocr",
+        "chineseocr",
+        "pdf2markdown",
+        "pp-ocr",
+        "pp-structure"
       ],
       "language": "Python",
-      "totalStars": 203431,
-      "starsGainedToday": 6239
-    },
-    {
-      "owner": "microsoft",
-      "name": "markitdown",
-      "fullName": "microsoft/markitdown",
-      "url": "https://github.com/microsoft/markitdown",
-      "description": "Python tool for converting files and office documents to Markdown.",
-      "topics": [
-        "langchain",
-        "openai",
-        "autogen-extension",
-        "autogen",
-        "markdown"
-      ],
-      "language": "Python",
-      "totalStars": 199379,
-      "starsGainedToday": 4826
-    },
-    {
-      "owner": "OpenMontageInc",
-      "name": "OpenMontage",
-      "fullName": "OpenMontageInc/OpenMontage",
-      "url": "https://github.com/OpenMontageInc/OpenMontage",
-      "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video…",
-      "topics": [
-        "agent",
-        "agentic-ai",
-        "ai",
-        "claude",
-        "copilot"
-      ],
-      "language": "Python",
-      "totalStars": 84994,
-      "starsGainedToday": 3434
+      "totalStars": 93694,
+      "starsGainedToday": 3911
     },
     {
       "owner": "stablyai",
@@ -64,25 +34,59 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 150508,
-      "starsGainedToday": 2376
+      "totalStars": 153489,
+      "starsGainedToday": 2981
     },
     {
-      "owner": "herdrdev",
-      "name": "herdr",
-      "fullName": "herdrdev/herdr",
-      "url": "https://github.com/herdrdev/herdr",
-      "description": "the runtime your coding agents live on",
+      "owner": "addyosmani",
+      "name": "agent-skills",
+      "fullName": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
       "topics": [
-        "agent",
-        "agent-orchestration",
-        "ai",
-        "ai-agents",
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "skills"
+      ],
+      "language": "JavaScript",
+      "totalStars": 122333,
+      "starsGainedToday": 1780
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
         "claude-code"
       ],
-      "language": "Rust",
-      "totalStars": 53876,
-      "starsGainedToday": 1673
+      "language": "TypeScript",
+      "totalStars": 488093,
+      "starsGainedToday": 1490
+    },
+    {
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude"
+      ],
+      "language": "TypeScript",
+      "totalStars": 88105,
+      "starsGainedToday": 1366
     }
   ]
 }
