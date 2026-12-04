@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:26:11.649Z",
+  "generatedAt": "2026-12-04T20:07:43.713Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 6293,
-      "starsGainedToday": 3049
+      "totalStars": 7439,
+      "starsGainedToday": 4195
     },
     {
       "owner": "Leonxlnx",
@@ -34,8 +34,8 @@
         "ai-agents"
       ],
       "language": "JavaScript",
-      "totalStars": 125376,
-      "starsGainedToday": 2758
+      "totalStars": 125572,
+      "starsGainedToday": 2954
     },
     {
       "owner": "stablyai",
@@ -51,8 +51,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 155320,
-      "starsGainedToday": 1831
+      "totalStars": 156284,
+      "starsGainedToday": 2795
+    },
+    {
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili"
+      ],
+      "language": "Python",
+      "totalStars": 117171,
+      "starsGainedToday": 2201
     },
     {
       "owner": "morluto",
@@ -68,25 +85,8 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 488953,
-      "starsGainedToday": 860
-    },
-    {
-      "owner": "HKUDS",
-      "name": "DeepTutor",
-      "fullName": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-      "topics": [
-        "ai-tutor",
-        "deepresearch",
-        "interactive-learning",
-        "multi-agent-systems",
-        "rag"
-      ],
-      "language": "Python",
-      "totalStars": 65529,
-      "starsGainedToday": 851
+      "totalStars": 489448,
+      "starsGainedToday": 1355
     }
   ]
 }
