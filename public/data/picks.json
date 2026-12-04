@@ -1,24 +1,41 @@
 {
-  "generatedAt": "2026-12-03T14:12:27.299Z",
+  "generatedAt": "2026-12-04T09:26:11.649Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "PaddlePaddle",
-      "name": "PaddleOCR",
-      "fullName": "PaddlePaddle/PaddleOCR",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR",
-      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "owner": "wrong-nebula",
+      "name": "forma",
+      "fullName": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "topics": [
-        "ocr",
-        "chineseocr",
-        "pdf2markdown",
-        "pp-ocr",
-        "pp-structure"
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf"
       ],
-      "language": "Python",
-      "totalStars": 93694,
-      "starsGainedToday": 3911
+      "language": "Rust",
+      "totalStars": 6293,
+      "starsGainedToday": 3049
+    },
+    {
+      "owner": "Leonxlnx",
+      "name": "taste-skill",
+      "fullName": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "topics": [
+        "claude-code",
+        "codex",
+        "frontend",
+        "agent-skills",
+        "ai-agents"
+      ],
+      "language": "JavaScript",
+      "totalStars": 125376,
+      "starsGainedToday": 2758
     },
     {
       "owner": "stablyai",
@@ -34,25 +51,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 153489,
-      "starsGainedToday": 2981
-    },
-    {
-      "owner": "addyosmani",
-      "name": "agent-skills",
-      "fullName": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "cursor",
-        "skills"
-      ],
-      "language": "JavaScript",
-      "totalStars": 122333,
-      "starsGainedToday": 1780
+      "totalStars": 155320,
+      "starsGainedToday": 1831
     },
     {
       "owner": "morluto",
@@ -68,25 +68,25 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 488093,
-      "starsGainedToday": 1490
+      "totalStars": 488953,
+      "starsGainedToday": 860
     },
     {
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "owner": "HKUDS",
+      "name": "DeepTutor",
+      "fullName": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
       "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude"
+        "ai-tutor",
+        "deepresearch",
+        "interactive-learning",
+        "multi-agent-systems",
+        "rag"
       ],
-      "language": "TypeScript",
-      "totalStars": 88105,
-      "starsGainedToday": 1366
+      "language": "Python",
+      "totalStars": 65529,
+      "starsGainedToday": 851
     }
   ]
 }

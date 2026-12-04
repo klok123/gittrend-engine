@@ -5,66 +5,66 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:12:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:26:11 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[PaddlePaddle/PaddleOCR (+3,911 stars today)]]></title>
-      <link>https://github.com/PaddlePaddle/PaddleOCR</link>
-      <guid isPermaLink="false">https://github.com/PaddlePaddle/PaddleOCR#2026-12-03</guid>
-      <description><![CDATA[Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.]]></description>
-      <category>ocr</category>
-      <category>chineseocr</category>
-      <category>pdf2markdown</category>
-      <category>pp-ocr</category>
-      <category>pp-structure</category>
-      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
+      <title><![CDATA[wrong-nebula/forma (+3,049 stars today)]]></title>
+      <link>https://github.com/wrong-nebula/forma</link>
+      <guid isPermaLink="false">https://github.com/wrong-nebula/forma#2026-12-04</guid>
+      <description><![CDATA[A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server]]></description>
+      <category>3d</category>
+      <category>3mf</category>
+      <category>ai-agents</category>
+      <category>cad</category>
+      <category>gltf</category>
+      <pubDate>Fri, 04 Dec 2026 09:26:11 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+2,981 stars today)]]></title>
+      <title><![CDATA[Leonxlnx/taste-skill (+2,758 stars today)]]></title>
+      <link>https://github.com/Leonxlnx/taste-skill</link>
+      <guid isPermaLink="false">https://github.com/Leonxlnx/taste-skill#2026-12-04</guid>
+      <description><![CDATA[Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages]]></description>
+      <category>claude-code</category>
+      <category>codex</category>
+      <category>frontend</category>
+      <category>agent-skills</category>
+      <category>ai-agents</category>
+      <pubDate>Fri, 04 Dec 2026 09:26:11 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+1,831 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-03</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-04</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 09:26:11 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[addyosmani/agent-skills (+1,780 stars today)]]></title>
-      <link>https://github.com/addyosmani/agent-skills</link>
-      <guid isPermaLink="false">https://github.com/addyosmani/agent-skills#2026-12-03</guid>
-      <description><![CDATA[Production-grade engineering skills for AI coding agents.]]></description>
-      <category>agent-skills</category>
-      <category>antigravity</category>
-      <category>claude-code</category>
-      <category>cursor</category>
-      <category>skills</category>
-      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[morluto/rea (+1,490 stars today)]]></title>
+      <title><![CDATA[morluto/rea (+860 stars today)]]></title>
       <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-03</guid>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-04</guid>
       <description><![CDATA[Reverse engineer anything with agents, from app behavior down to native binaries.]]></description>
       <category>cli</category>
       <category>mcp</category>
       <category>agent-skills</category>
       <category>dsh-plugin</category>
       <category>claude-code</category>
-      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 09:26:11 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[pingdotgg/t3code (+1,366 stars today)]]></title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <guid isPermaLink="false">https://github.com/pingdotgg/t3code#2026-12-03</guid>
-      <description><![CDATA[The best way to control Claude Code, Codex and more from any computer or phone]]></description>
-      <category>agent-orchestration</category>
-      <category>agents</category>
-      <category>ai</category>
-      <category>chatgpt</category>
-      <category>claude</category>
-      <pubDate>Thu, 03 Dec 2026 14:12:27 GMT</pubDate>
+      <title><![CDATA[HKUDS/DeepTutor (+851 stars today)]]></title>
+      <link>https://github.com/HKUDS/DeepTutor</link>
+      <guid isPermaLink="false">https://github.com/HKUDS/DeepTutor#2026-12-04</guid>
+      <description><![CDATA[DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.]]></description>
+      <category>ai-tutor</category>
+      <category>deepresearch</category>
+      <category>interactive-learning</category>
+      <category>multi-agent-systems</category>
+      <category>rag</category>
+      <pubDate>Fri, 04 Dec 2026 09:26:11 GMT</pubDate>
     </item>
   </channel>
 </rss>
