@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-05T14:57:28.678Z",
+  "generatedAt": "2026-12-05T23:39:14.918Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "deepseek-ai",
-      "name": "deepseek-harness",
-      "fullName": "deepseek-ai/deepseek-harness",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "topics": [
-        "cordis",
-        "dsh",
-        "dsh-plugin",
-        "ai-agents"
-      ],
-      "language": "TypeScript",
-      "totalStars": 291183,
-      "starsGainedToday": 1992
-    },
     {
       "owner": "wrong-nebula",
       "name": "forma",
@@ -33,8 +17,24 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 8932,
-      "starsGainedToday": 1493
+      "totalStars": 9702,
+      "starsGainedToday": 2263
+    },
+    {
+      "owner": "deepseek-ai",
+      "name": "deepseek-harness",
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "topics": [
+        "cordis",
+        "dsh",
+        "dsh-plugin",
+        "ai-agents"
+      ],
+      "language": "TypeScript",
+      "totalStars": 291272,
+      "starsGainedToday": 2081
     },
     {
       "owner": "stablyai",
@@ -50,15 +50,26 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 157685,
-      "starsGainedToday": 1401
+      "totalStars": 158215,
+      "starsGainedToday": 1931
+    },
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "topics": [],
+      "language": "C++",
+      "totalStars": 51961,
+      "starsGainedToday": 1055
     },
     {
       "owner": "morluto",
       "name": "rea",
       "fullName": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/GkcryMnJDM",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "topics": [
         "cli",
         "mcp",
@@ -67,25 +78,8 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 490159,
-      "starsGainedToday": 711
-    },
-    {
-      "owner": "ashishps1",
-      "name": "awesome-system-design-resources",
-      "fullName": "ashishps1/awesome-system-design-resources",
-      "url": "https://github.com/ashishps1/awesome-system-design-resources",
-      "description": "Learn System Design concepts and prepare for interviews using free resources.",
-      "topics": [
-        "awesome",
-        "backend",
-        "computer-science",
-        "distributed-systems",
-        "high-level-design"
-      ],
-      "language": "Java",
-      "totalStars": 43750,
-      "starsGainedToday": 696
+      "totalStars": 490480,
+      "starsGainedToday": 1032
     }
   ]
 }
