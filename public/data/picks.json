@@ -1,8 +1,24 @@
 {
-  "generatedAt": "2026-12-05T05:19:43.758Z",
+  "generatedAt": "2026-12-05T14:57:28.678Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "deepseek-ai",
+      "name": "deepseek-harness",
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "topics": [
+        "cordis",
+        "dsh",
+        "dsh-plugin",
+        "ai-agents"
+      ],
+      "language": "TypeScript",
+      "totalStars": 291183,
+      "starsGainedToday": 1992
+    },
     {
       "owner": "wrong-nebula",
       "name": "forma",
@@ -17,25 +33,8 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 8041,
-      "starsGainedToday": 602
-    },
-    {
-      "owner": "tt-a1i",
-      "name": "archify",
-      "fullName": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex,…",
-      "topics": [
-        "architecture-diagram",
-        "developer-tools",
-        "system-design",
-        "agent-skills",
-        "codex"
-      ],
-      "language": "JavaScript",
-      "totalStars": 103417,
-      "starsGainedToday": 595
+      "totalStars": 8932,
+      "starsGainedToday": 1493
     },
     {
       "owner": "stablyai",
@@ -51,42 +50,42 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 156802,
-      "starsGainedToday": 518
+      "totalStars": 157685,
+      "starsGainedToday": 1401
     },
     {
-      "owner": "JuliusBrussee",
-      "name": "caveman",
-      "fullName": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/GkcryMnJDM",
       "topics": [
-        "ai",
-        "anthropic",
-        "caveman",
-        "claude",
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
         "claude-code"
       ],
-      "language": "Go",
-      "totalStars": 124942,
-      "starsGainedToday": 338
+      "language": "TypeScript",
+      "totalStars": 490159,
+      "starsGainedToday": 711
     },
     {
-      "owner": "debpalash",
-      "name": "VoiceStudio",
-      "fullName": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "owner": "ashishps1",
+      "name": "awesome-system-design-resources",
+      "fullName": "ashishps1/awesome-system-design-resources",
+      "url": "https://github.com/ashishps1/awesome-system-design-resources",
+      "description": "Learn System Design concepts and prepare for interviews using free resources.",
       "topics": [
-        "tts",
-        "voice-cloning",
-        "voice-generation",
-        "voice-ai",
-        "ai"
+        "awesome",
+        "backend",
+        "computer-science",
+        "distributed-systems",
+        "high-level-design"
       ],
-      "language": "Python",
-      "totalStars": 123047,
-      "starsGainedToday": 305
+      "language": "Java",
+      "totalStars": 43750,
+      "starsGainedToday": 696
     }
   ]
 }
