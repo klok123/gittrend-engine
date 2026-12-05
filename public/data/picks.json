@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:07:43.713Z",
+  "generatedAt": "2026-12-05T05:19:43.758Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,25 +17,25 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 7439,
-      "starsGainedToday": 4195
+      "totalStars": 8041,
+      "starsGainedToday": 602
     },
     {
-      "owner": "Leonxlnx",
-      "name": "taste-skill",
-      "fullName": "Leonxlnx/taste-skill",
-      "url": "https://github.com/Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "owner": "tt-a1i",
+      "name": "archify",
+      "fullName": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex,…",
       "topics": [
-        "claude-code",
-        "codex",
-        "frontend",
+        "architecture-diagram",
+        "developer-tools",
+        "system-design",
         "agent-skills",
-        "ai-agents"
+        "codex"
       ],
       "language": "JavaScript",
-      "totalStars": 125572,
-      "starsGainedToday": 2954
+      "totalStars": 103417,
+      "starsGainedToday": 595
     },
     {
       "owner": "stablyai",
@@ -51,42 +51,42 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 156284,
-      "starsGainedToday": 2795
+      "totalStars": 156802,
+      "starsGainedToday": 518
     },
     {
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "fullName": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "owner": "JuliusBrussee",
+      "name": "caveman",
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili"
-      ],
-      "language": "Python",
-      "totalStars": 117171,
-      "starsGainedToday": 2201
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
         "claude-code"
       ],
-      "language": "TypeScript",
-      "totalStars": 489448,
-      "starsGainedToday": 1355
+      "language": "Go",
+      "totalStars": 124942,
+      "starsGainedToday": 338
+    },
+    {
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "topics": [
+        "tts",
+        "voice-cloning",
+        "voice-generation",
+        "voice-ai",
+        "ai"
+      ],
+      "language": "Python",
+      "totalStars": 123047,
+      "starsGainedToday": 305
     }
   ]
 }

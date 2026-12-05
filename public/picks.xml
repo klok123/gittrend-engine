@@ -5,66 +5,66 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:07:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:19:43 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[wrong-nebula/forma (+4,195 stars today)]]></title>
+      <title><![CDATA[wrong-nebula/forma (+602 stars today)]]></title>
       <link>https://github.com/wrong-nebula/forma</link>
-      <guid isPermaLink="false">https://github.com/wrong-nebula/forma#2026-12-04</guid>
+      <guid isPermaLink="false">https://github.com/wrong-nebula/forma#2026-12-05</guid>
       <description><![CDATA[A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server]]></description>
       <category>3d</category>
       <category>3mf</category>
       <category>ai-agents</category>
       <category>cad</category>
       <category>gltf</category>
-      <pubDate>Fri, 04 Dec 2026 20:07:43 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:19:43 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Leonxlnx/taste-skill (+2,954 stars today)]]></title>
-      <link>https://github.com/Leonxlnx/taste-skill</link>
-      <guid isPermaLink="false">https://github.com/Leonxlnx/taste-skill#2026-12-04</guid>
-      <description><![CDATA[Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages]]></description>
-      <category>claude-code</category>
-      <category>codex</category>
-      <category>frontend</category>
+      <title><![CDATA[tt-a1i/archify (+595 stars today)]]></title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <guid isPermaLink="false">https://github.com/tt-a1i/archify#2026-12-05</guid>
+      <description><![CDATA[Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex,…]]></description>
+      <category>architecture-diagram</category>
+      <category>developer-tools</category>
+      <category>system-design</category>
       <category>agent-skills</category>
-      <category>ai-agents</category>
-      <pubDate>Fri, 04 Dec 2026 20:07:43 GMT</pubDate>
+      <category>codex</category>
+      <pubDate>Sat, 05 Dec 2026 05:19:43 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+2,795 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+518 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-04</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-05</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Fri, 04 Dec 2026 20:07:43 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:19:43 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Panniantong/Agent-Reach (+2,201 stars today)]]></title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <guid isPermaLink="false">https://github.com/Panniantong/Agent-Reach#2026-12-04</guid>
-      <description><![CDATA[Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.]]></description>
-      <category>agent-infrastructure</category>
-      <category>ai-agent</category>
-      <category>ai-search</category>
-      <category>automation</category>
-      <category>bilibili</category>
-      <pubDate>Fri, 04 Dec 2026 20:07:43 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[morluto/rea (+1,355 stars today)]]></title>
-      <link>https://github.com/morluto/rea</link>
-      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-04</guid>
-      <description><![CDATA[Reverse engineer anything with agents, from app behavior down to native binaries.]]></description>
-      <category>cli</category>
-      <category>mcp</category>
-      <category>agent-skills</category>
-      <category>dsh-plugin</category>
+      <title><![CDATA[JuliusBrussee/caveman (+338 stars today)]]></title>
+      <link>https://github.com/JuliusBrussee/caveman</link>
+      <guid isPermaLink="false">https://github.com/JuliusBrussee/caveman#2026-12-05</guid>
+      <description><![CDATA[why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.]]></description>
+      <category>ai</category>
+      <category>anthropic</category>
+      <category>caveman</category>
+      <category>claude</category>
       <category>claude-code</category>
-      <pubDate>Fri, 04 Dec 2026 20:07:43 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:19:43 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[debpalash/VoiceStudio (+305 stars today)]]></title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid isPermaLink="false">https://github.com/debpalash/VoiceStudio#2026-12-05</guid>
+      <description><![CDATA[VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.]]></description>
+      <category>tts</category>
+      <category>voice-cloning</category>
+      <category>voice-generation</category>
+      <category>voice-ai</category>
+      <category>ai</category>
+      <pubDate>Sat, 05 Dec 2026 05:19:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
