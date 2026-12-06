@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-06T04:57:00.303Z",
+  "generatedAt": "2026-12-06T14:55:49.065Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "ayghri",
-      "name": "i-have-adhd",
-      "fullName": "ayghri/i-have-adhd",
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "topics": [
-        "adhd",
-        "claude-",
-        "claude-code-plugin",
-        "claude-skills",
-        "developer-tools"
-      ],
-      "language": "Python",
-      "totalStars": 64706,
-      "starsGainedToday": 1658
-    },
     {
       "owner": "gamingwithhomie",
       "name": "larp",
@@ -28,41 +11,8 @@
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "topics": [],
       "language": "HLSL",
-      "totalStars": 2770,
-      "starsGainedToday": 1059
-    },
-    {
-      "owner": "hindsightai",
-      "name": "hindsight",
-      "fullName": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "topics": [
-        "agentic-ai",
-        "memory",
-        "agents",
-        "ai-memory"
-      ],
-      "language": "Python",
-      "totalStars": 65156,
-      "starsGainedToday": 806
-    },
-    {
-      "owner": "wrong-nebula",
-      "name": "forma",
-      "fullName": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf"
-      ],
-      "language": "Rust",
-      "totalStars": 10089,
-      "starsGainedToday": 387
+      "totalStars": 4265,
+      "starsGainedToday": 2554
     },
     {
       "owner": "stablyai",
@@ -78,8 +28,52 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 158582,
-      "starsGainedToday": 367
+      "totalStars": 159593,
+      "starsGainedToday": 1378
+    },
+    {
+      "owner": "wrong-nebula",
+      "name": "forma",
+      "fullName": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf"
+      ],
+      "language": "Rust",
+      "totalStars": 10797,
+      "starsGainedToday": 1095
+    },
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "topics": [],
+      "language": "C++",
+      "totalStars": 52964,
+      "starsGainedToday": 1003
+    },
+    {
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "memory",
+        "agents",
+        "ai-memory"
+      ],
+      "language": "Python",
+      "totalStars": 65212,
+      "starsGainedToday": 862
     }
   ]
 }
