@@ -1,8 +1,52 @@
 {
-  "generatedAt": "2026-12-05T23:39:14.918Z",
+  "generatedAt": "2026-12-06T04:57:00.303Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "ayghri",
+      "name": "i-have-adhd",
+      "fullName": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "topics": [
+        "adhd",
+        "claude-",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools"
+      ],
+      "language": "Python",
+      "totalStars": 64706,
+      "starsGainedToday": 1658
+    },
+    {
+      "owner": "gamingwithhomie",
+      "name": "larp",
+      "fullName": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "topics": [],
+      "language": "HLSL",
+      "totalStars": 2770,
+      "starsGainedToday": 1059
+    },
+    {
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "memory",
+        "agents",
+        "ai-memory"
+      ],
+      "language": "Python",
+      "totalStars": 65156,
+      "starsGainedToday": 806
+    },
     {
       "owner": "wrong-nebula",
       "name": "forma",
@@ -17,24 +61,8 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 9702,
-      "starsGainedToday": 2263
-    },
-    {
-      "owner": "deepseek-ai",
-      "name": "deepseek-harness",
-      "fullName": "deepseek-ai/deepseek-harness",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
-      "topics": [
-        "cordis",
-        "dsh",
-        "dsh-plugin",
-        "ai-agents"
-      ],
-      "language": "TypeScript",
-      "totalStars": 291272,
-      "starsGainedToday": 2081
+      "totalStars": 10089,
+      "starsGainedToday": 387
     },
     {
       "owner": "stablyai",
@@ -50,36 +78,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 158215,
-      "starsGainedToday": 1931
-    },
-    {
-      "owner": "Niko1221",
-      "name": "Strata",
-      "fullName": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "topics": [],
-      "language": "C++",
-      "totalStars": 51961,
-      "starsGainedToday": 1055
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
-      ],
-      "language": "TypeScript",
-      "totalStars": 490480,
-      "starsGainedToday": 1032
+      "totalStars": 158582,
+      "starsGainedToday": 367
     }
   ]
 }
