@@ -1,18 +1,75 @@
 {
-  "generatedAt": "2026-12-06T23:47:15.751Z",
+  "generatedAt": "2026-12-07T05:20:20.641Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "gamingwithhomie",
-      "name": "larp",
-      "fullName": "gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "topics": [],
-      "language": "HLSL",
-      "totalStars": 5700,
-      "starsGainedToday": 3989
+      "owner": "jamiepine",
+      "name": "voicebox",
+      "fullName": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
+      "topics": [
+        "ai",
+        "voice-clone",
+        "qwen3-tts",
+        "voice-ai",
+        "whisper"
+      ],
+      "language": "Python",
+      "totalStars": 61909,
+      "starsGainedToday": 5526
+    },
+    {
+      "owner": "affaan-m",
+      "name": "ECC",
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools"
+      ],
+      "language": "JavaScript",
+      "totalStars": 317813,
+      "starsGainedToday": 2173
+    },
+    {
+      "owner": "Gathin23",
+      "name": "cleanyourtv",
+      "fullName": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "topics": [
+        "adb",
+        "android-tv",
+        "claude-code",
+        "debloat",
+        "launcher"
+      ],
+      "language": "Python",
+      "totalStars": 63585,
+      "starsGainedToday": 1618
+    },
+    {
+      "owner": "MemPalace",
+      "name": "mempalace",
+      "fullName": "MemPalace/mempalace",
+      "url": "https://github.com/MemPalace/mempalace",
+      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "topics": [
+        "ai",
+        "chromadb",
+        "llm",
+        "mcp",
+        "memory"
+      ],
+      "language": "Python",
+      "totalStars": 60856,
+      "starsGainedToday": 1118
     },
     {
       "owner": "stablyai",
@@ -28,49 +85,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 160121,
-      "starsGainedToday": 1906
-    },
-    {
-      "owner": "Niko1221",
-      "name": "Strata",
-      "fullName": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "topics": [],
-      "language": "C++",
-      "totalStars": 53754,
-      "starsGainedToday": 1793
-    },
-    {
-      "owner": "wrong-nebula",
-      "name": "forma",
-      "fullName": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf"
-      ],
-      "language": "Rust",
-      "totalStars": 11179,
-      "starsGainedToday": 1477
-    },
-    {
-      "owner": "ibelick",
-      "name": "skills",
-      "fullName": "ibelick/skills",
-      "url": "https://github.com/ibelick/skills",
-      "description": "Making things with agents.",
-      "topics": [
-        "skills"
-      ],
-      "language": "Markdown",
-      "totalStars": 1710,
-      "starsGainedToday": 1257
+      "totalStars": 161006,
+      "starsGainedToday": 885
     }
   ]
 }

@@ -5,54 +5,66 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:47:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:20:20 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[gamingwithhomie/larp (+3,989 stars today)]]></title>
-      <link>https://github.com/gamingwithhomie/larp</link>
-      <guid isPermaLink="false">https://github.com/gamingwithhomie/larp#2026-12-06</guid>
-      <description><![CDATA[larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.]]></description>
-      
-      <pubDate>Sun, 06 Dec 2026 23:47:15 GMT</pubDate>
+      <title><![CDATA[jamiepine/voicebox (+5,526 stars today)]]></title>
+      <link>https://github.com/jamiepine/voicebox</link>
+      <guid isPermaLink="false">https://github.com/jamiepine/voicebox#2026-12-07</guid>
+      <description><![CDATA[The open-source AI voice studio. Clone, dictate, create.]]></description>
+      <category>ai</category>
+      <category>voice-clone</category>
+      <category>qwen3-tts</category>
+      <category>voice-ai</category>
+      <category>whisper</category>
+      <pubDate>Mon, 07 Dec 2026 05:20:20 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+1,906 stars today)]]></title>
+      <title><![CDATA[affaan-m/ECC (+2,173 stars today)]]></title>
+      <link>https://github.com/affaan-m/ECC</link>
+      <guid isPermaLink="false">https://github.com/affaan-m/ECC#2026-12-07</guid>
+      <description><![CDATA[The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.]]></description>
+      <category>ai-agents</category>
+      <category>anthropic</category>
+      <category>claude</category>
+      <category>claude-code</category>
+      <category>developer-tools</category>
+      <pubDate>Mon, 07 Dec 2026 05:20:20 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Gathin23/cleanyourtv (+1,618 stars today)]]></title>
+      <link>https://github.com/Gathin23/cleanyourtv</link>
+      <guid isPermaLink="false">https://github.com/Gathin23/cleanyourtv#2026-12-07</guid>
+      <description><![CDATA[Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.]]></description>
+      <category>adb</category>
+      <category>android-tv</category>
+      <category>claude-code</category>
+      <category>debloat</category>
+      <category>launcher</category>
+      <pubDate>Mon, 07 Dec 2026 05:20:20 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[MemPalace/mempalace (+1,118 stars today)]]></title>
+      <link>https://github.com/MemPalace/mempalace</link>
+      <guid isPermaLink="false">https://github.com/MemPalace/mempalace#2026-12-07</guid>
+      <description><![CDATA[The best-benchmarked open-source AI memory system. And it's free.]]></description>
+      <category>ai</category>
+      <category>chromadb</category>
+      <category>llm</category>
+      <category>mcp</category>
+      <category>memory</category>
+      <pubDate>Mon, 07 Dec 2026 05:20:20 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+885 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-06</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-07</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Sun, 06 Dec 2026 23:47:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Niko1221/Strata (+1,793 stars today)]]></title>
-      <link>https://github.com/Niko1221/Strata</link>
-      <guid isPermaLink="false">https://github.com/Niko1221/Strata#2026-12-06</guid>
-      <description><![CDATA[Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.]]></description>
-      
-      <pubDate>Sun, 06 Dec 2026 23:47:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[wrong-nebula/forma (+1,477 stars today)]]></title>
-      <link>https://github.com/wrong-nebula/forma</link>
-      <guid isPermaLink="false">https://github.com/wrong-nebula/forma#2026-12-06</guid>
-      <description><![CDATA[A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server]]></description>
-      <category>3d</category>
-      <category>3mf</category>
-      <category>ai-agents</category>
-      <category>cad</category>
-      <category>gltf</category>
-      <pubDate>Sun, 06 Dec 2026 23:47:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[ibelick/skills (+1,257 stars today)]]></title>
-      <link>https://github.com/ibelick/skills</link>
-      <guid isPermaLink="false">https://github.com/ibelick/skills#2026-12-06</guid>
-      <description><![CDATA[Making things with agents.]]></description>
-      <category>skills</category>
-      <pubDate>Sun, 06 Dec 2026 23:47:15 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:20:20 GMT</pubDate>
     </item>
   </channel>
 </rss>
