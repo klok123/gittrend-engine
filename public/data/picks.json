@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:57:11.506Z",
+  "generatedAt": "2026-12-08T17:30:18.470Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 164181,
-      "starsGainedToday": 1343
+      "totalStars": 166031,
+      "starsGainedToday": 3193
     },
     {
       "owner": "larpcity",
@@ -28,8 +28,8 @@
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "topics": [],
       "language": "HLSL",
-      "totalStars": 9844,
-      "starsGainedToday": 1249
+      "totalStars": 11389,
+      "starsGainedToday": 2794
     },
     {
       "owner": "Niko1221",
@@ -39,8 +39,24 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "topics": [],
       "language": "C++",
-      "totalStars": 56642,
-      "starsGainedToday": 792
+      "totalStars": 57531,
+      "starsGainedToday": 1681
+    },
+    {
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "memory",
+        "agents",
+        "ai-memory"
+      ],
+      "language": "Python",
+      "totalStars": 66812,
+      "starsGainedToday": 1462
     },
     {
       "owner": "HKUDS",
@@ -56,25 +72,8 @@
         "game-based-learning"
       ],
       "language": "JavaScript",
-      "totalStars": 2784,
-      "starsGainedToday": 710
-    },
-    {
-      "owner": "wrong-nebula",
-      "name": "sculta",
-      "fullName": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf"
-      ],
-      "language": "Rust",
-      "totalStars": 13054,
-      "starsGainedToday": 582
+      "totalStars": 3439,
+      "starsGainedToday": 1365
     }
   ]
 }
