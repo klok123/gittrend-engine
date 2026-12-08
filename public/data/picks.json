@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-07T17:57:15.562Z",
+  "generatedAt": "2026-12-08T05:57:11.506Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "larpcity",
-      "name": "larp",
-      "fullName": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "topics": [],
-      "language": "HLSL",
-      "totalStars": 8595,
-      "starsGainedToday": 2895
-    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -28,25 +17,19 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 162838,
-      "starsGainedToday": 2717
+      "totalStars": 164181,
+      "starsGainedToday": 1343
     },
     {
-      "owner": "affaan-m",
-      "name": "ECC",
-      "fullName": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools"
-      ],
-      "language": "JavaScript",
-      "totalStars": 318204,
-      "starsGainedToday": 2564
+      "owner": "larpcity",
+      "name": "larp",
+      "fullName": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "topics": [],
+      "language": "HLSL",
+      "totalStars": 9844,
+      "starsGainedToday": 1249
     },
     {
       "owner": "Niko1221",
@@ -56,8 +39,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "topics": [],
       "language": "C++",
-      "totalStars": 55850,
-      "starsGainedToday": 2096
+      "totalStars": 56642,
+      "starsGainedToday": 792
     },
     {
       "owner": "HKUDS",
@@ -73,8 +56,25 @@
         "game-based-learning"
       ],
       "language": "JavaScript",
-      "totalStars": 2074,
-      "starsGainedToday": 1432
+      "totalStars": 2784,
+      "starsGainedToday": 710
+    },
+    {
+      "owner": "wrong-nebula",
+      "name": "sculta",
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf"
+      ],
+      "language": "Rust",
+      "totalStars": 13054,
+      "starsGainedToday": 582
     }
   ]
 }
