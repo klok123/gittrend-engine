@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-08T17:30:18.470Z",
+  "generatedAt": "2026-12-09T03:05:53.392Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "larpcity",
+      "name": "larp",
+      "fullName": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "topics": [],
+      "language": "HLSL",
+      "totalStars": 12282,
+      "starsGainedToday": 893
+    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -17,19 +28,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 166031,
-      "starsGainedToday": 3193
-    },
-    {
-      "owner": "larpcity",
-      "name": "larp",
-      "fullName": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "topics": [],
-      "language": "HLSL",
-      "totalStars": 11389,
-      "starsGainedToday": 2794
+      "totalStars": 166882,
+      "starsGainedToday": 851
     },
     {
       "owner": "Niko1221",
@@ -39,41 +39,42 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "topics": [],
       "language": "C++",
-      "totalStars": 57531,
-      "starsGainedToday": 1681
+      "totalStars": 57918,
+      "starsGainedToday": 387
     },
     {
-      "owner": "hindsightai",
-      "name": "hindsight",
-      "fullName": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "topics": [
-        "agentic-ai",
-        "memory",
+        "agent-orchestration",
         "agents",
-        "ai-memory"
+        "ai",
+        "chatgpt",
+        "claude"
       ],
-      "language": "Python",
-      "totalStars": 66812,
-      "starsGainedToday": 1462
+      "language": "TypeScript",
+      "totalStars": 93672,
+      "starsGainedToday": 375
     },
     {
-      "owner": "HKUDS",
-      "name": "Game-Anything",
-      "fullName": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning"
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
       ],
-      "language": "JavaScript",
-      "totalStars": 3439,
-      "starsGainedToday": 1365
+      "language": "TypeScript",
+      "totalStars": 493797,
+      "starsGainedToday": 344
     }
   ]
 }
