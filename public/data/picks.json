@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-09T03:05:53.392Z",
+  "generatedAt": "2026-12-09T19:44:38.334Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "larpcity",
-      "name": "larp",
-      "fullName": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "topics": [],
-      "language": "HLSL",
-      "totalStars": 12282,
-      "starsGainedToday": 893
-    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -28,19 +17,35 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 166882,
-      "starsGainedToday": 851
+      "totalStars": 169128,
+      "starsGainedToday": 3097
     },
     {
-      "owner": "Niko1221",
-      "name": "Strata",
-      "fullName": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "owner": "larpcity",
+      "name": "larp",
+      "fullName": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "topics": [],
-      "language": "C++",
-      "totalStars": 57918,
-      "starsGainedToday": 387
+      "language": "HLSL",
+      "totalStars": 13827,
+      "starsGainedToday": 2438
+    },
+    {
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "memory",
+        "agents",
+        "ai-memory"
+      ],
+      "language": "Python",
+      "totalStars": 68236,
+      "starsGainedToday": 1424
     },
     {
       "owner": "pingdotgg",
@@ -56,25 +61,19 @@
         "claude"
       ],
       "language": "TypeScript",
-      "totalStars": 93672,
-      "starsGainedToday": 375
+      "totalStars": 94532,
+      "starsGainedToday": 1235
     },
     {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
-      ],
-      "language": "TypeScript",
-      "totalStars": 493797,
-      "starsGainedToday": 344
+      "owner": "Niko1221",
+      "name": "Strata",
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "topics": [],
+      "language": "C++",
+      "totalStars": 58714,
+      "starsGainedToday": 1183
     }
   ]
 }
