@@ -1,8 +1,57 @@
 {
-  "generatedAt": "2026-12-09T19:44:38.334Z",
+  "generatedAt": "2026-12-10T12:10:32.170Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "DietrichGebert",
+      "name": "ponytail",
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "language": "JavaScript",
+      "totalStars": 208212,
+      "starsGainedToday": 10291
+    },
+    {
+      "owner": "tiann",
+      "name": "iDroid",
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "language": "C++",
+      "totalStars": 3406,
+      "starsGainedToday": 2370
+    },
+    {
+      "owner": "termux",
+      "name": "termux-app",
+      "fullName": "termux/termux-app",
+      "url": "https://github.com/termux/termux-app",
+      "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "topics": [
+        "android",
+        "terminal",
+        "termux",
+        "linux",
+        "hacktoberfest"
+      ],
+      "language": "Java",
+      "totalStars": 66695,
+      "starsGainedToday": 2349
+    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -17,8 +66,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 169128,
-      "starsGainedToday": 3097
+      "totalStars": 171464,
+      "starsGainedToday": 2336
     },
     {
       "owner": "larpcity",
@@ -28,52 +77,8 @@
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "topics": [],
       "language": "HLSL",
-      "totalStars": 13827,
-      "starsGainedToday": 2438
-    },
-    {
-      "owner": "hindsightai",
-      "name": "hindsight",
-      "fullName": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "topics": [
-        "agentic-ai",
-        "memory",
-        "agents",
-        "ai-memory"
-      ],
-      "language": "Python",
-      "totalStars": 68236,
-      "starsGainedToday": 1424
-    },
-    {
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude"
-      ],
-      "language": "TypeScript",
-      "totalStars": 94532,
-      "starsGainedToday": 1235
-    },
-    {
-      "owner": "Niko1221",
-      "name": "Strata",
-      "fullName": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "topics": [],
-      "language": "C++",
-      "totalStars": 58714,
-      "starsGainedToday": 1183
+      "totalStars": 15071,
+      "starsGainedToday": 1244
     }
   ]
 }
