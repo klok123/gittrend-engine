@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:50:48.183Z",
+  "generatedAt": "2026-12-12T21:19:55.337Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,25 +17,8 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 38256,
-      "starsGainedToday": 4689
-    },
-    {
-      "owner": "51bodila",
-      "name": "all-uncensored-ai",
-      "fullName": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai"
-      ],
-      "language": "Python",
-      "totalStars": 5176,
-      "starsGainedToday": 2511
+      "totalStars": 39033,
+      "starsGainedToday": 5466
     },
     {
       "owner": "tiann",
@@ -49,8 +32,19 @@
         "virtual-machine"
       ],
       "language": "C++",
-      "totalStars": 8456,
-      "starsGainedToday": 2377
+      "totalStars": 9940,
+      "starsGainedToday": 3861
+    },
+    {
+      "owner": "skuza-oss",
+      "name": "vodka",
+      "fullName": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "topics": [],
+      "language": "HLSL",
+      "totalStars": 5531,
+      "starsGainedToday": 3562
     },
     {
       "owner": "stablyai",
@@ -66,19 +60,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 176151,
-      "starsGainedToday": 1890
+      "totalStars": 177603,
+      "starsGainedToday": 3342
     },
     {
-      "owner": "skuza-oss",
-      "name": "vodka",
-      "fullName": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "topics": [],
-      "language": "HLSL",
-      "totalStars": 3807,
-      "starsGainedToday": 1838
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "fullName": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai"
+      ],
+      "language": "Python",
+      "totalStars": 5711,
+      "starsGainedToday": 3046
     }
   ]
 }
