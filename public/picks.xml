@@ -5,60 +5,60 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:46:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:50:48 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[stablyai/orca (+2,797 stars today)]]></title>
+      <title><![CDATA[BaaRai/ARTEX (+4,689 stars today)]]></title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="false">https://github.com/BaaRai/ARTEX#2026-12-12</guid>
+      <description><![CDATA[ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.]]></description>
+      <category>rea</category>
+      <category>ai</category>
+      <category>ai-agents</category>
+      <category>autonomous-agents</category>
+      <category>bug-bounty</category>
+      <pubDate>Sat, 12 Dec 2026 04:50:48 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[51bodila/all-uncensored-ai (+2,511 stars today)]]></title>
+      <link>https://github.com/51bodila/all-uncensored-ai</link>
+      <guid isPermaLink="false">https://github.com/51bodila/all-uncensored-ai#2026-12-12</guid>
+      <description><![CDATA[Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.]]></description>
+      <category>abliterated</category>
+      <category>cli</category>
+      <category>gguf</category>
+      <category>llm</category>
+      <category>local-ai</category>
+      <pubDate>Sat, 12 Dec 2026 04:50:48 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[tiann/iDroid (+2,377 stars today)]]></title>
+      <link>https://github.com/tiann/iDroid</link>
+      <guid isPermaLink="false">https://github.com/tiann/iDroid#2026-12-12</guid>
+      <description><![CDATA[Open an app. You're in iOS.]]></description>
+      <category>android</category>
+      <category>ios</category>
+      <category>virtual-machine</category>
+      <pubDate>Sat, 12 Dec 2026 04:50:48 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+1,890 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-11</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-12</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Fri, 11 Dec 2026 08:46:48 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 04:50:48 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[tiann/iDroid (+2,673 stars today)]]></title>
-      <link>https://github.com/tiann/iDroid</link>
-      <guid isPermaLink="false">https://github.com/tiann/iDroid#2026-12-11</guid>
-      <description><![CDATA[Open an app. You're in iOS.]]></description>
-      <category>android</category>
-      <category>ios</category>
-      <category>virtual-machine</category>
-      <pubDate>Fri, 11 Dec 2026 08:46:48 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Leonxlnx/taste-skill (+1,699 stars today)]]></title>
-      <link>https://github.com/Leonxlnx/taste-skill</link>
-      <guid isPermaLink="false">https://github.com/Leonxlnx/taste-skill#2026-12-11</guid>
-      <description><![CDATA[Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages]]></description>
-      <category>claude-code</category>
-      <category>codex</category>
-      <category>frontend</category>
-      <category>agent-skills</category>
-      <category>ai-agents</category>
-      <pubDate>Fri, 11 Dec 2026 08:46:48 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[skuza-oss/vodka (+1,311 stars today)]]></title>
+      <title><![CDATA[skuza-oss/vodka (+1,838 stars today)]]></title>
       <link>https://github.com/skuza-oss/vodka</link>
-      <guid isPermaLink="false">https://github.com/skuza-oss/vodka#2026-12-11</guid>
+      <guid isPermaLink="false">https://github.com/skuza-oss/vodka#2026-12-12</guid>
       <description><![CDATA[VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9]]></description>
       
-      <pubDate>Fri, 11 Dec 2026 08:46:48 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[51bodila/quant-trading-math (+1,246 stars today)]]></title>
-      <link>https://github.com/51bodila/quant-trading-math</link>
-      <guid isPermaLink="false">https://github.com/51bodila/quant-trading-math#2026-12-11</guid>
-      <description><![CDATA[The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.]]></description>
-      <category>algorithmic-trading</category>
-      <category>black-scholes</category>
-      <category>python</category>
-      <category>quant</category>
-      <category>quant-interview</category>
-      <pubDate>Fri, 11 Dec 2026 08:46:48 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 04:50:48 GMT</pubDate>
     </item>
   </channel>
 </rss>

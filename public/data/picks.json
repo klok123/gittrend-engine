@@ -1,8 +1,57 @@
 {
-  "generatedAt": "2026-12-11T08:46:48.764Z",
+  "generatedAt": "2026-12-12T04:50:48.183Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "topics": [
+        "rea",
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty"
+      ],
+      "language": "Go",
+      "totalStars": 38256,
+      "starsGainedToday": 4689
+    },
+    {
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "fullName": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai"
+      ],
+      "language": "Python",
+      "totalStars": 5176,
+      "starsGainedToday": 2511
+    },
+    {
+      "owner": "tiann",
+      "name": "iDroid",
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "language": "C++",
+      "totalStars": 8456,
+      "starsGainedToday": 2377
+    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -17,40 +66,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 174261,
-      "starsGainedToday": 2797
-    },
-    {
-      "owner": "tiann",
-      "name": "iDroid",
-      "fullName": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
-      ],
-      "language": "C++",
-      "totalStars": 6079,
-      "starsGainedToday": 2673
-    },
-    {
-      "owner": "Leonxlnx",
-      "name": "taste-skill",
-      "fullName": "Leonxlnx/taste-skill",
-      "url": "https://github.com/Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "topics": [
-        "claude-code",
-        "codex",
-        "frontend",
-        "agent-skills",
-        "ai-agents"
-      ],
-      "language": "JavaScript",
-      "totalStars": 128106,
-      "starsGainedToday": 1699
+      "totalStars": 176151,
+      "starsGainedToday": 1890
     },
     {
       "owner": "skuza-oss",
@@ -60,25 +77,8 @@
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "topics": [],
       "language": "HLSL",
-      "totalStars": 1969,
-      "starsGainedToday": 1311
-    },
-    {
-      "owner": "51bodila",
-      "name": "quant-trading-math",
-      "fullName": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview"
-      ],
-      "language": "Python",
-      "totalStars": 3101,
-      "starsGainedToday": 1246
+      "totalStars": 3807,
+      "starsGainedToday": 1838
     }
   ]
 }
