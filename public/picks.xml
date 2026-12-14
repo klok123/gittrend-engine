@@ -5,59 +5,66 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:54:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:58:30 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[blader/humanizer (+8,126 stars today)]]></title>
-      <link>https://github.com/blader/humanizer</link>
-      <guid isPermaLink="false">https://github.com/blader/humanizer#2026-12-13</guid>
-      <description><![CDATA[Agent skill that removes signs of AI-generated writing from text]]></description>
-      <category>agent-skills</category>
-      <category>ai-writing</category>
+      <title><![CDATA[jackwener/OpenCLI (+1,617 stars today)]]></title>
+      <link>https://github.com/jackwener/OpenCLI</link>
+      <guid isPermaLink="false">https://github.com/jackwener/OpenCLI#2026-12-14</guid>
+      <description><![CDATA[Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.]]></description>
+      <category>ai-agent</category>
+      <category>ai-agents</category>
+      <category>ai-tools</category>
+      <category>cli</category>
+      <category>browser-automation</category>
+      <pubDate>Mon, 14 Dec 2026 02:58:30 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+1,555 stars today)]]></title>
+      <link>https://github.com/stablyai/orca</link>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-14</guid>
+      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
-      <category>cursor</category>
-      <pubDate>Sun, 13 Dec 2026 10:54:51 GMT</pubDate>
+      <category>ghostty</category>
+      <category>terminal</category>
+      <category>opencode</category>
+      <pubDate>Mon, 14 Dec 2026 02:58:30 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Eynnzerr/TelemetryCleaner (+7,358 stars today)]]></title>
-      <link>https://github.com/Eynnzerr/TelemetryCleaner</link>
-      <guid isPermaLink="false">https://github.com/Eynnzerr/TelemetryCleaner#2026-12-13</guid>
-      <description><![CDATA[基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块]]></description>
-      
-      <pubDate>Sun, 13 Dec 2026 10:54:51 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[jingyaogong/minimind (+4,197 stars today)]]></title>
-      <link>https://github.com/jingyaogong/minimind</link>
-      <guid isPermaLink="false">https://github.com/jingyaogong/minimind#2026-12-13</guid>
-      <description><![CDATA[🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.]]></description>
-      <category>artificial-intelligence</category>
-      <category>large-language-model</category>
-      <pubDate>Sun, 13 Dec 2026 10:54:51 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[heygen-com/hyperframes (+1,919 stars today)]]></title>
+      <title><![CDATA[heygen-com/hyperframes (+1,136 stars today)]]></title>
       <link>https://github.com/heygen-com/hyperframes</link>
-      <guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-13</guid>
+      <guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-14</guid>
       <description><![CDATA[Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.]]></description>
       <category>ai</category>
       <category>animation</category>
       <category>ffmpeg</category>
       <category>gsap</category>
       <category>html</category>
-      <pubDate>Sun, 13 Dec 2026 10:54:51 GMT</pubDate>
+      <pubDate>Mon, 14 Dec 2026 02:58:30 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[xtool-org/xtool (+1,240 stars today)]]></title>
-      <link>https://github.com/xtool-org/xtool</link>
-      <guid isPermaLink="false">https://github.com/xtool-org/xtool#2026-12-13</guid>
-      <description><![CDATA[Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.]]></description>
-      <category>ios</category>
-      <category>linux</category>
-      <category>swift</category>
-      <category>swift-package-manager</category>
-      <category>windows</category>
-      <pubDate>Sun, 13 Dec 2026 10:54:51 GMT</pubDate>
+      <title><![CDATA[DietrichGebert/ponytail (+1,009 stars today)]]></title>
+      <link>https://github.com/DietrichGebert/ponytail</link>
+      <guid isPermaLink="false">https://github.com/DietrichGebert/ponytail#2026-12-14</guid>
+      <description><![CDATA[Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.]]></description>
+      <category>agent-skills</category>
+      <category>ai-agents</category>
+      <category>claude</category>
+      <category>claude-code</category>
+      <category>claude-code-plugin</category>
+      <pubDate>Mon, 14 Dec 2026 02:58:30 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[mksglu/context-mode (+887 stars today)]]></title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <guid isPermaLink="false">https://github.com/mksglu/context-mode#2026-12-14</guid>
+      <description><![CDATA[Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,…]]></description>
+      <category>claude</category>
+      <category>claude-code</category>
+      <category>claude-code-plugins</category>
+      <category>mcp</category>
+      <category>skills</category>
+      <pubDate>Mon, 14 Dec 2026 02:58:30 GMT</pubDate>
     </item>
   </channel>
 </rss>
