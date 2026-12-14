@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-14T02:58:30.438Z",
+  "generatedAt": "2026-12-14T23:58:30.410Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "jackwener",
-      "name": "OpenCLI",
-      "fullName": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "topics": [
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "cli",
-        "browser-automation"
-      ],
-      "language": "JavaScript",
-      "totalStars": 33343,
-      "starsGainedToday": 1617
-    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -34,8 +17,19 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 180165,
-      "starsGainedToday": 1555
+      "totalStars": 182864,
+      "starsGainedToday": 4254
+    },
+    {
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "topics": [],
+      "language": "JavaScript",
+      "totalStars": 87655,
+      "starsGainedToday": 3320
     },
     {
       "owner": "heygen-com",
@@ -51,42 +45,40 @@
         "html"
       ],
       "language": "TypeScript",
-      "totalStars": 102135,
-      "starsGainedToday": 1136
+      "totalStars": 104095,
+      "starsGainedToday": 3096
     },
     {
-      "owner": "DietrichGebert",
-      "name": "ponytail",
-      "fullName": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "owner": "tiann",
+      "name": "iDroid",
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin"
+        "android",
+        "ios",
+        "virtual-machine"
       ],
-      "language": "JavaScript",
-      "totalStars": 212142,
-      "starsGainedToday": 1009
+      "language": "C++",
+      "totalStars": 12967,
+      "starsGainedToday": 2169
     },
     {
-      "owner": "mksglu",
-      "name": "context-mode",
-      "fullName": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode,…",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "topics": [
-        "claude",
-        "claude-code",
-        "claude-code-plugins",
-        "mcp",
-        "skills"
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude"
       ],
-      "language": "JavaScript",
-      "totalStars": 39227,
-      "starsGainedToday": 887
+      "language": "TypeScript",
+      "totalStars": 100651,
+      "starsGainedToday": 2057
     }
   ]
 }
