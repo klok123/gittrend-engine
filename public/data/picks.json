@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:58:30.410Z",
+  "generatedAt": "2026-12-15T18:02:05.959Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,19 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 182864,
-      "starsGainedToday": 4254
-    },
-    {
-      "owner": "cloudflare",
-      "name": "security-audit-skill",
-      "fullName": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "topics": [],
-      "language": "JavaScript",
-      "totalStars": 87655,
-      "starsGainedToday": 3320
+      "totalStars": 185545,
+      "starsGainedToday": 2681
     },
     {
       "owner": "heygen-com",
@@ -45,23 +34,25 @@
         "html"
       ],
       "language": "TypeScript",
-      "totalStars": 104095,
-      "starsGainedToday": 3096
+      "totalStars": 106313,
+      "starsGainedToday": 2218
     },
     {
-      "owner": "tiann",
-      "name": "iDroid",
-      "fullName": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
+        "rea",
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty"
       ],
-      "language": "C++",
-      "totalStars": 12967,
-      "starsGainedToday": 2169
+      "language": "Go",
+      "totalStars": 42590,
+      "starsGainedToday": 1015
     },
     {
       "owner": "pingdotgg",
@@ -77,8 +68,25 @@
         "claude"
       ],
       "language": "TypeScript",
-      "totalStars": 100651,
-      "starsGainedToday": 2057
+      "totalStars": 101584,
+      "starsGainedToday": 933
+    },
+    {
+      "owner": "OpenMontageInc",
+      "name": "OpenMontage",
+      "fullName": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing…",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "claude",
+        "copilot"
+      ],
+      "language": "Python",
+      "totalStars": 88518,
+      "starsGainedToday": 865
     }
   ]
 }
