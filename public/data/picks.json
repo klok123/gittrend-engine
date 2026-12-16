@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:26:30.130Z",
+  "generatedAt": "2026-12-16T20:38:17.787Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 11270,
-      "starsGainedToday": 6780
+      "totalStars": 17418,
+      "starsGainedToday": 12928
     },
     {
       "owner": "stablyai",
@@ -34,8 +34,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 187259,
-      "starsGainedToday": 1714
+      "totalStars": 188563,
+      "starsGainedToday": 3018
     },
     {
       "owner": "heygen-com",
@@ -51,25 +51,8 @@
         "html"
       ],
       "language": "TypeScript",
-      "totalStars": 107482,
-      "starsGainedToday": 1169
-    },
-    {
-      "owner": "JuliusBrussee",
-      "name": "caveman",
-      "fullName": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "topics": [
-        "ai",
-        "anthropic",
-        "caveman",
-        "claude",
-        "claude-code"
-      ],
-      "language": "Go",
-      "totalStars": 126965,
-      "starsGainedToday": 1013
+      "totalStars": 108370,
+      "starsGainedToday": 2057
     },
     {
       "owner": "saadkamal",
@@ -85,8 +68,25 @@
         "linux"
       ],
       "language": "JavaScript",
-      "totalStars": 1408,
-      "starsGainedToday": 767
+      "totalStars": 2538,
+      "starsGainedToday": 1897
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 501689,
+      "starsGainedToday": 1343
     }
   ]
 }

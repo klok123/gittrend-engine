@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:26:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:38:17 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[walidboulanouar/freefall (+6,780 stars today)]]></title>
+      <title><![CDATA[walidboulanouar/freefall (+12,928 stars today)]]></title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-16</guid>
       <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
@@ -16,10 +16,10 @@
       <category>computer-use</category>
       <category>gemini</category>
       <category>llm</category>
-      <pubDate>Wed, 16 Dec 2026 08:26:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 20:38:17 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+1,714 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+3,018 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-16</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -28,10 +28,10 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Wed, 16 Dec 2026 08:26:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 20:38:17 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[heygen-com/hyperframes (+1,169 stars today)]]></title>
+      <title><![CDATA[heygen-com/hyperframes (+2,057 stars today)]]></title>
       <link>https://github.com/heygen-com/hyperframes</link>
       <guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-16</guid>
       <description><![CDATA[Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.]]></description>
@@ -40,22 +40,10 @@
       <category>ffmpeg</category>
       <category>gsap</category>
       <category>html</category>
-      <pubDate>Wed, 16 Dec 2026 08:26:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 20:38:17 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[JuliusBrussee/caveman (+1,013 stars today)]]></title>
-      <link>https://github.com/JuliusBrussee/caveman</link>
-      <guid isPermaLink="false">https://github.com/JuliusBrussee/caveman#2026-12-16</guid>
-      <description><![CDATA[why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.]]></description>
-      <category>ai</category>
-      <category>anthropic</category>
-      <category>caveman</category>
-      <category>claude</category>
-      <category>claude-code</category>
-      <pubDate>Wed, 16 Dec 2026 08:26:30 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[saadkamal/opensky (+767 stars today)]]></title>
+      <title><![CDATA[saadkamal/opensky (+1,897 stars today)]]></title>
       <link>https://github.com/saadkamal/opensky</link>
       <guid isPermaLink="false">https://github.com/saadkamal/opensky#2026-12-16</guid>
       <description><![CDATA[The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.]]></description>
@@ -64,7 +52,19 @@
       <category>electron</category>
       <category>hyprland</category>
       <category>linux</category>
-      <pubDate>Wed, 16 Dec 2026 08:26:30 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 20:38:17 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[morluto/rea (+1,343 stars today)]]></title>
+      <link>https://github.com/morluto/rea</link>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-16</guid>
+      <description><![CDATA[Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools]]></description>
+      <category>cli</category>
+      <category>mcp</category>
+      <category>agent-skills</category>
+      <category>dsh-plugin</category>
+      <category>claude-code</category>
+      <pubDate>Wed, 16 Dec 2026 20:38:17 GMT</pubDate>
     </item>
   </channel>
 </rss>
