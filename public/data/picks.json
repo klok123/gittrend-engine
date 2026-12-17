@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:38:17.787Z",
+  "generatedAt": "2026-12-17T03:58:53.145Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 17418,
-      "starsGainedToday": 12928
+      "totalStars": 19821,
+      "starsGainedToday": 2403
     },
     {
       "owner": "stablyai",
@@ -34,25 +34,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 188563,
-      "starsGainedToday": 3018
-    },
-    {
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "fullName": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "topics": [
-        "ai",
-        "animation",
-        "ffmpeg",
-        "gsap",
-        "html"
-      ],
-      "language": "TypeScript",
-      "totalStars": 108370,
-      "starsGainedToday": 2057
+      "totalStars": 189462,
+      "starsGainedToday": 899
     },
     {
       "owner": "saadkamal",
@@ -68,25 +51,36 @@
         "linux"
       ],
       "language": "JavaScript",
-      "totalStars": 2538,
-      "starsGainedToday": 1897
+      "totalStars": 3272,
+      "starsGainedToday": 734
     },
     {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
+        "ai",
+        "animation",
+        "ffmpeg",
+        "gsap",
+        "html"
       ],
       "language": "TypeScript",
-      "totalStars": 501689,
-      "starsGainedToday": 1343
+      "totalStars": 108815,
+      "starsGainedToday": 445
+    },
+    {
+      "owner": "azakhary",
+      "name": "humanoit",
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "topics": [],
+      "language": "JavaScript",
+      "totalStars": 819,
+      "starsGainedToday": 386
     }
   ]
 }
