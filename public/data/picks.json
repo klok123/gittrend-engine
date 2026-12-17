@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:07:59.128Z",
+  "generatedAt": "2026-12-17T21:39:57.987Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,21 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 22865,
-      "starsGainedToday": 5447
+      "totalStars": 25339,
+      "starsGainedToday": 7921
+    },
+    {
+      "owner": "anthropics",
+      "name": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "topics": [
+        "agent-skills"
+      ],
+      "language": "Python",
+      "totalStars": 209048,
+      "starsGainedToday": 3914
     },
     {
       "owner": "stablyai",
@@ -34,8 +47,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 190787,
-      "starsGainedToday": 2224
+      "totalStars": 191703,
+      "starsGainedToday": 3140
     },
     {
       "owner": "saadkamal",
@@ -51,25 +64,8 @@
         "linux"
       ],
       "language": "JavaScript",
-      "totalStars": 4108,
-      "starsGainedToday": 1570
-    },
-    {
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "fullName": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "topics": [
-        "ai",
-        "animation",
-        "ffmpeg",
-        "gsap",
-        "html"
-      ],
-      "language": "TypeScript",
-      "totalStars": 109380,
-      "starsGainedToday": 1010
+      "totalStars": 4680,
+      "starsGainedToday": 2142
     },
     {
       "owner": "lymvista",
@@ -85,8 +81,8 @@
         "desktop-agent"
       ],
       "language": "Rust",
-      "totalStars": 1790,
-      "starsGainedToday": 836
+      "totalStars": 2171,
+      "starsGainedToday": 1217
     }
   ]
 }

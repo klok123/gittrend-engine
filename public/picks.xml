@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:07:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:39:57 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[walidboulanouar/freefall (+5,447 stars today)]]></title>
+      <title><![CDATA[walidboulanouar/freefall (+7,921 stars today)]]></title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-17</guid>
       <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
@@ -16,10 +16,18 @@
       <category>computer-use</category>
       <category>gemini</category>
       <category>llm</category>
-      <pubDate>Thu, 17 Dec 2026 12:07:59 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+2,224 stars today)]]></title>
+      <title><![CDATA[anthropics/skills (+3,914 stars today)]]></title>
+      <link>https://github.com/anthropics/skills</link>
+      <guid isPermaLink="false">https://github.com/anthropics/skills#2026-12-17</guid>
+      <description><![CDATA[Public repository for Agent Skills]]></description>
+      <category>agent-skills</category>
+      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+3,140 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-17</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -28,10 +36,10 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Thu, 17 Dec 2026 12:07:59 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[saadkamal/opensky (+1,570 stars today)]]></title>
+      <title><![CDATA[saadkamal/opensky (+2,142 stars today)]]></title>
       <link>https://github.com/saadkamal/opensky</link>
       <guid isPermaLink="false">https://github.com/saadkamal/opensky#2026-12-17</guid>
       <description><![CDATA[The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.]]></description>
@@ -40,22 +48,10 @@
       <category>electron</category>
       <category>hyprland</category>
       <category>linux</category>
-      <pubDate>Thu, 17 Dec 2026 12:07:59 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[heygen-com/hyperframes (+1,010 stars today)]]></title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <guid isPermaLink="false">https://github.com/heygen-com/hyperframes#2026-12-17</guid>
-      <description><![CDATA[Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.]]></description>
-      <category>ai</category>
-      <category>animation</category>
-      <category>ffmpeg</category>
-      <category>gsap</category>
-      <category>html</category>
-      <pubDate>Thu, 17 Dec 2026 12:07:59 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[lymvista/DeskDive (+836 stars today)]]></title>
+      <title><![CDATA[lymvista/DeskDive (+1,217 stars today)]]></title>
       <link>https://github.com/lymvista/DeskDive</link>
       <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-17</guid>
       <description><![CDATA[Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
@@ -64,7 +60,7 @@
       <category>computer-use-agent</category>
       <category>deepseek</category>
       <category>desktop-agent</category>
-      <pubDate>Thu, 17 Dec 2026 12:07:59 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
     </item>
   </channel>
 </rss>
