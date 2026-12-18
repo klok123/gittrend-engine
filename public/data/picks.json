@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:09:29.703Z",
+  "generatedAt": "2026-12-18T21:28:15.511Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 29651,
-      "starsGainedToday": 4312
+      "totalStars": 30253,
+      "starsGainedToday": 4914
     },
     {
       "owner": "stablyai",
@@ -34,25 +34,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 194085,
-      "starsGainedToday": 2382
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
-      ],
-      "language": "TypeScript",
-      "totalStars": 503779,
-      "starsGainedToday": 931
+      "totalStars": 194328,
+      "starsGainedToday": 2625
     },
     {
       "owner": "BaaRai",
@@ -68,8 +51,25 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 45902,
-      "starsGainedToday": 886
+      "totalStars": 46076,
+      "starsGainedToday": 1060
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 503899,
+      "starsGainedToday": 1051
     },
     {
       "owner": "lymvista",
@@ -85,8 +85,8 @@
         "desktop-agent"
       ],
       "language": "Rust",
-      "totalStars": 3025,
-      "starsGainedToday": 854
+      "totalStars": 3195,
+      "starsGainedToday": 1024
     }
   ]
 }
