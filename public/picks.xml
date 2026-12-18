@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:49:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:09:29 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[walidboulanouar/freefall (+3,021 stars today)]]></title>
+      <title><![CDATA[walidboulanouar/freefall (+4,312 stars today)]]></title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-18</guid>
       <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
@@ -16,10 +16,10 @@
       <category>computer-use</category>
       <category>gemini</category>
       <category>llm</category>
-      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 17:09:29 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+1,839 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+2,382 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-18</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -28,10 +28,10 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 17:09:29 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[morluto/rea (+648 stars today)]]></title>
+      <title><![CDATA[morluto/rea (+931 stars today)]]></title>
       <link>https://github.com/morluto/rea</link>
       <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-18</guid>
       <description><![CDATA[Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools]]></description>
@@ -40,22 +40,10 @@
       <category>agent-skills</category>
       <category>dsh-plugin</category>
       <category>claude-code</category>
-      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 17:09:29 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[trycua/cua (+632 stars today)]]></title>
-      <link>https://github.com/trycua/cua</link>
-      <guid isPermaLink="false">https://github.com/trycua/cua#2026-12-18</guid>
-      <description><![CDATA[Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.]]></description>
-      <category>apple</category>
-      <category>cua</category>
-      <category>lume</category>
-      <category>macos</category>
-      <category>virtualization</category>
-      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[BaaRai/ARTEX (+625 stars today)]]></title>
+      <title><![CDATA[BaaRai/ARTEX (+886 stars today)]]></title>
       <link>https://github.com/BaaRai/ARTEX</link>
       <guid isPermaLink="false">https://github.com/BaaRai/ARTEX#2026-12-18</guid>
       <description><![CDATA[ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.]]></description>
@@ -64,7 +52,19 @@
       <category>ai-agents</category>
       <category>autonomous-agents</category>
       <category>bug-bounty</category>
-      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 17:09:29 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[lymvista/DeskDive (+854 stars today)]]></title>
+      <link>https://github.com/lymvista/DeskDive</link>
+      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-18</guid>
+      <description><![CDATA[Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
+      <category>codex</category>
+      <category>computer-use</category>
+      <category>computer-use-agent</category>
+      <category>deepseek</category>
+      <category>desktop-agent</category>
+      <pubDate>Fri, 18 Dec 2026 17:09:29 GMT</pubDate>
     </item>
   </channel>
 </rss>

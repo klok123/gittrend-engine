@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:49:02.758Z",
+  "generatedAt": "2026-12-18T17:09:29.703Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 28360,
-      "starsGainedToday": 3021
+      "totalStars": 29651,
+      "starsGainedToday": 4312
     },
     {
       "owner": "stablyai",
@@ -34,8 +34,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 193542,
-      "starsGainedToday": 1839
+      "totalStars": 194085,
+      "starsGainedToday": 2382
     },
     {
       "owner": "morluto",
@@ -51,25 +51,8 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 503496,
-      "starsGainedToday": 648
-    },
-    {
-      "owner": "trycua",
-      "name": "cua",
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "topics": [
-        "apple",
-        "cua",
-        "lume",
-        "macos",
-        "virtualization"
-      ],
-      "language": "Rust",
-      "totalStars": 36291,
-      "starsGainedToday": 632
+      "totalStars": 503779,
+      "starsGainedToday": 931
     },
     {
       "owner": "BaaRai",
@@ -85,8 +68,25 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 45641,
-      "starsGainedToday": 625
+      "totalStars": 45902,
+      "starsGainedToday": 886
+    },
+    {
+      "owner": "lymvista",
+      "name": "DeskDive",
+      "fullName": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent"
+      ],
+      "language": "Rust",
+      "totalStars": 3025,
+      "starsGainedToday": 854
     }
   ]
 }
