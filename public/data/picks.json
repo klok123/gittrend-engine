@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:18:14.184Z",
+  "generatedAt": "2026-12-18T11:49:02.758Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 26511,
-      "starsGainedToday": 1172
+      "totalStars": 28360,
+      "starsGainedToday": 3021
     },
     {
       "owner": "stablyai",
@@ -34,8 +34,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 192296,
-      "starsGainedToday": 593
+      "totalStars": 193542,
+      "starsGainedToday": 1839
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 503496,
+      "starsGainedToday": 648
     },
     {
       "owner": "trycua",
@@ -51,41 +68,25 @@
         "virtualization"
       ],
       "language": "Rust",
-      "totalStars": 36244,
-      "starsGainedToday": 585
+      "totalStars": 36291,
+      "starsGainedToday": 632
     },
     {
-      "owner": "Shubhamsaboo",
-      "name": "awesome-llm-apps",
-      "fullName": "Shubhamsaboo/awesome-llm-apps",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "topics": [
-        "llms",
-        "rag",
-        "python",
-        "agents"
+        "rea",
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty"
       ],
-      "language": "Python",
-      "totalStars": 148370,
-      "starsGainedToday": 464
-    },
-    {
-      "owner": "samolego",
-      "name": "Canta",
-      "fullName": "samolego/Canta",
-      "url": "https://github.com/samolego/Canta",
-      "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
-      "topics": [
-        "android",
-        "shizuku",
-        "app-manager",
-        "debloater",
-        "no-root"
-      ],
-      "language": "Kotlin",
-      "totalStars": 8612,
-      "starsGainedToday": 344
+      "language": "Go",
+      "totalStars": 45641,
+      "starsGainedToday": 625
     }
   ]
 }

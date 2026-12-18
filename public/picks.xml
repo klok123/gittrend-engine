@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:18:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:49:02 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[walidboulanouar/freefall (+1,172 stars today)]]></title>
+      <title><![CDATA[walidboulanouar/freefall (+3,021 stars today)]]></title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-18</guid>
       <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
@@ -16,10 +16,10 @@
       <category>computer-use</category>
       <category>gemini</category>
       <category>llm</category>
-      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+593 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+1,839 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-18</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -28,10 +28,22 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[trycua/cua (+585 stars today)]]></title>
+      <title><![CDATA[morluto/rea (+648 stars today)]]></title>
+      <link>https://github.com/morluto/rea</link>
+      <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-18</guid>
+      <description><![CDATA[Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools]]></description>
+      <category>cli</category>
+      <category>mcp</category>
+      <category>agent-skills</category>
+      <category>dsh-plugin</category>
+      <category>claude-code</category>
+      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[trycua/cua (+632 stars today)]]></title>
       <link>https://github.com/trycua/cua</link>
       <guid isPermaLink="false">https://github.com/trycua/cua#2026-12-18</guid>
       <description><![CDATA[Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.]]></description>
@@ -40,30 +52,19 @@
       <category>lume</category>
       <category>macos</category>
       <category>virtualization</category>
-      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Shubhamsaboo/awesome-llm-apps (+464 stars today)]]></title>
-      <link>https://github.com/Shubhamsaboo/awesome-llm-apps</link>
-      <guid isPermaLink="false">https://github.com/Shubhamsaboo/awesome-llm-apps#2026-12-18</guid>
-      <description><![CDATA[100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.]]></description>
-      <category>llms</category>
-      <category>rag</category>
-      <category>python</category>
-      <category>agents</category>
-      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[samolego/Canta (+344 stars today)]]></title>
-      <link>https://github.com/samolego/Canta</link>
-      <guid isPermaLink="false">https://github.com/samolego/Canta#2026-12-18</guid>
-      <description><![CDATA[Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!]]></description>
-      <category>android</category>
-      <category>shizuku</category>
-      <category>app-manager</category>
-      <category>debloater</category>
-      <category>no-root</category>
-      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
+      <title><![CDATA[BaaRai/ARTEX (+625 stars today)]]></title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="false">https://github.com/BaaRai/ARTEX#2026-12-18</guid>
+      <description><![CDATA[ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.]]></description>
+      <category>rea</category>
+      <category>ai</category>
+      <category>ai-agents</category>
+      <category>autonomous-agents</category>
+      <category>bug-bounty</category>
+      <pubDate>Fri, 18 Dec 2026 11:49:02 GMT</pubDate>
     </item>
   </channel>
 </rss>
