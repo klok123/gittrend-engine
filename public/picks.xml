@@ -5,62 +5,65 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:39:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:18:14 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[walidboulanouar/freefall (+7,921 stars today)]]></title>
+      <title><![CDATA[walidboulanouar/freefall (+1,172 stars today)]]></title>
       <link>https://github.com/walidboulanouar/freefall</link>
-      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-17</guid>
+      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-18</guid>
       <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
       <category>ai-agent</category>
       <category>claude</category>
       <category>computer-use</category>
       <category>gemini</category>
       <category>llm</category>
-      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[anthropics/skills (+3,914 stars today)]]></title>
-      <link>https://github.com/anthropics/skills</link>
-      <guid isPermaLink="false">https://github.com/anthropics/skills#2026-12-17</guid>
-      <description><![CDATA[Public repository for Agent Skills]]></description>
-      <category>agent-skills</category>
-      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+3,140 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+593 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-17</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-18</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[saadkamal/opensky (+2,142 stars today)]]></title>
-      <link>https://github.com/saadkamal/opensky</link>
-      <guid isPermaLink="false">https://github.com/saadkamal/opensky#2026-12-17</guid>
-      <description><![CDATA[The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.]]></description>
-      <category>chatgpt</category>
-      <category>desktop-automation</category>
-      <category>electron</category>
-      <category>hyprland</category>
-      <category>linux</category>
-      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
+      <title><![CDATA[trycua/cua (+585 stars today)]]></title>
+      <link>https://github.com/trycua/cua</link>
+      <guid isPermaLink="false">https://github.com/trycua/cua#2026-12-18</guid>
+      <description><![CDATA[Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.]]></description>
+      <category>apple</category>
+      <category>cua</category>
+      <category>lume</category>
+      <category>macos</category>
+      <category>virtualization</category>
+      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[lymvista/DeskDive (+1,217 stars today)]]></title>
-      <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">https://github.com/lymvista/DeskDive#2026-12-17</guid>
-      <description><![CDATA[Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.]]></description>
-      <category>codex</category>
-      <category>computer-use</category>
-      <category>computer-use-agent</category>
-      <category>deepseek</category>
-      <category>desktop-agent</category>
-      <pubDate>Thu, 17 Dec 2026 21:39:57 GMT</pubDate>
+      <title><![CDATA[Shubhamsaboo/awesome-llm-apps (+464 stars today)]]></title>
+      <link>https://github.com/Shubhamsaboo/awesome-llm-apps</link>
+      <guid isPermaLink="false">https://github.com/Shubhamsaboo/awesome-llm-apps#2026-12-18</guid>
+      <description><![CDATA[100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.]]></description>
+      <category>llms</category>
+      <category>rag</category>
+      <category>python</category>
+      <category>agents</category>
+      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[samolego/Canta (+344 stars today)]]></title>
+      <link>https://github.com/samolego/Canta</link>
+      <guid isPermaLink="false">https://github.com/samolego/Canta#2026-12-18</guid>
+      <description><![CDATA[Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!]]></description>
+      <category>android</category>
+      <category>shizuku</category>
+      <category>app-manager</category>
+      <category>debloater</category>
+      <category>no-root</category>
+      <pubDate>Fri, 18 Dec 2026 03:18:14 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:39:57.987Z",
+  "generatedAt": "2026-12-18T03:18:14.184Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,21 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 25339,
-      "starsGainedToday": 7921
-    },
-    {
-      "owner": "anthropics",
-      "name": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
-      ],
-      "language": "Python",
-      "totalStars": 209048,
-      "starsGainedToday": 3914
+      "totalStars": 26511,
+      "starsGainedToday": 1172
     },
     {
       "owner": "stablyai",
@@ -47,42 +34,58 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 191703,
-      "starsGainedToday": 3140
+      "totalStars": 192296,
+      "starsGainedToday": 593
     },
     {
-      "owner": "saadkamal",
-      "name": "opensky",
-      "fullName": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "owner": "trycua",
+      "name": "cua",
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "topics": [
-        "chatgpt",
-        "desktop-automation",
-        "electron",
-        "hyprland",
-        "linux"
-      ],
-      "language": "JavaScript",
-      "totalStars": 4680,
-      "starsGainedToday": 2142
-    },
-    {
-      "owner": "lymvista",
-      "name": "DeskDive",
-      "fullName": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "topics": [
-        "codex",
-        "computer-use",
-        "computer-use-agent",
-        "deepseek",
-        "desktop-agent"
+        "apple",
+        "cua",
+        "lume",
+        "macos",
+        "virtualization"
       ],
       "language": "Rust",
-      "totalStars": 2171,
-      "starsGainedToday": 1217
+      "totalStars": 36244,
+      "starsGainedToday": 585
+    },
+    {
+      "owner": "Shubhamsaboo",
+      "name": "awesome-llm-apps",
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "topics": [
+        "llms",
+        "rag",
+        "python",
+        "agents"
+      ],
+      "language": "Python",
+      "totalStars": 148370,
+      "starsGainedToday": 464
+    },
+    {
+      "owner": "samolego",
+      "name": "Canta",
+      "fullName": "samolego/Canta",
+      "url": "https://github.com/samolego/Canta",
+      "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
+      "topics": [
+        "android",
+        "shizuku",
+        "app-manager",
+        "debloater",
+        "no-root"
+      ],
+      "language": "Kotlin",
+      "totalStars": 8612,
+      "starsGainedToday": 344
     }
   ]
 }
