@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:16:29.353Z",
+  "generatedAt": "2026-12-19T16:18:00.445Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 32141,
-      "starsGainedToday": 1888
+      "totalStars": 32957,
+      "starsGainedToday": 2704
     },
     {
       "owner": "jonathanmuller",
@@ -28,25 +28,8 @@
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "topics": [],
       "language": "C",
-      "totalStars": 3595,
-      "starsGainedToday": 1644
-    },
-    {
-      "owner": "vinta",
-      "name": "awesome-python",
-      "fullName": "vinta/awesome-python",
-      "url": "https://github.com/vinta/awesome-python",
-      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "topics": [
-        "awesome",
-        "python",
-        "python-frameworks",
-        "python-libraries",
-        "python-tools"
-      ],
-      "language": "Python",
-      "totalStars": 340958,
-      "starsGainedToday": 1279
+      "totalStars": 4260,
+      "starsGainedToday": 2309
     },
     {
       "owner": "stablyai",
@@ -62,8 +45,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 195527,
-      "starsGainedToday": 1199
+      "totalStars": 196152,
+      "starsGainedToday": 1824
     },
     {
       "owner": "azakhary",
@@ -73,8 +56,25 @@
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "topics": [],
       "language": "JavaScript",
-      "totalStars": 3222,
-      "starsGainedToday": 1111
+      "totalStars": 3715,
+      "starsGainedToday": 1604
+    },
+    {
+      "owner": "vinta",
+      "name": "awesome-python",
+      "fullName": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "topics": [
+        "awesome",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "language": "Python",
+      "totalStars": 341006,
+      "starsGainedToday": 1327
     }
   ]
 }
