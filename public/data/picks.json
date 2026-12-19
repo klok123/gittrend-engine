@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:18:00.445Z",
+  "generatedAt": "2026-12-19T20:45:06.769Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 32957,
-      "starsGainedToday": 2704
+      "totalStars": 33519,
+      "starsGainedToday": 3266
     },
     {
       "owner": "jonathanmuller",
@@ -28,8 +28,25 @@
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "topics": [],
       "language": "C",
-      "totalStars": 4260,
-      "starsGainedToday": 2309
+      "totalStars": 5022,
+      "starsGainedToday": 3071
+    },
+    {
+      "owner": "addyosmani",
+      "name": "agent-skills",
+      "fullName": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "skills"
+      ],
+      "language": "JavaScript",
+      "totalStars": 125777,
+      "starsGainedToday": 2899
     },
     {
       "owner": "stablyai",
@@ -45,8 +62,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 196152,
-      "starsGainedToday": 1824
+      "totalStars": 196485,
+      "starsGainedToday": 2157
     },
     {
       "owner": "azakhary",
@@ -56,25 +73,8 @@
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "topics": [],
       "language": "JavaScript",
-      "totalStars": 3715,
-      "starsGainedToday": 1604
-    },
-    {
-      "owner": "vinta",
-      "name": "awesome-python",
-      "fullName": "vinta/awesome-python",
-      "url": "https://github.com/vinta/awesome-python",
-      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "topics": [
-        "awesome",
-        "python",
-        "python-frameworks",
-        "python-libraries",
-        "python-tools"
-      ],
-      "language": "Python",
-      "totalStars": 341006,
-      "starsGainedToday": 1327
+      "totalStars": 3998,
+      "starsGainedToday": 1887
     }
   ]
 }
