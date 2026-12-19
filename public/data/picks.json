@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-18T21:28:15.511Z",
+  "generatedAt": "2026-12-19T03:12:14.026Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "jonathanmuller",
+      "name": "NoModem",
+      "fullName": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "topics": [],
+      "language": "C",
+      "totalStars": 2672,
+      "starsGainedToday": 721
+    },
     {
       "owner": "walidboulanouar",
       "name": "freefall",
@@ -17,8 +28,8 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 30253,
-      "starsGainedToday": 4914
+      "totalStars": 30945,
+      "starsGainedToday": 692
     },
     {
       "owner": "stablyai",
@@ -34,59 +45,36 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 194328,
-      "starsGainedToday": 2625
+      "totalStars": 194669,
+      "starsGainedToday": 341
     },
     {
-      "owner": "BaaRai",
-      "name": "ARTEX",
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "owner": "caddyserver",
+      "name": "caddy",
+      "fullName": "caddyserver/caddy",
+      "url": "https://github.com/caddyserver/caddy",
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
       "topics": [
-        "rea",
-        "ai",
-        "ai-agents",
-        "autonomous-agents",
-        "bug-bounty"
+        "go",
+        "web-server",
+        "caddyfile",
+        "http",
+        "http-server"
       ],
       "language": "Go",
-      "totalStars": 46076,
-      "starsGainedToday": 1060
+      "totalStars": 80226,
+      "starsGainedToday": 253
     },
     {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
-      ],
-      "language": "TypeScript",
-      "totalStars": 503899,
-      "starsGainedToday": 1051
-    },
-    {
-      "owner": "lymvista",
-      "name": "DeskDive",
-      "fullName": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "topics": [
-        "codex",
-        "computer-use",
-        "computer-use-agent",
-        "deepseek",
-        "desktop-agent"
-      ],
-      "language": "Rust",
-      "totalStars": 3195,
-      "starsGainedToday": 1024
+      "owner": "azakhary",
+      "name": "humanoit",
+      "fullName": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "topics": [],
+      "language": "JavaScript",
+      "totalStars": 2348,
+      "starsGainedToday": 237
     }
   ]
 }
