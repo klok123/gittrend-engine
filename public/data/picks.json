@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-19T03:12:14.026Z",
+  "generatedAt": "2026-12-19T11:16:29.353Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "jonathanmuller",
-      "name": "NoModem",
-      "fullName": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "topics": [],
-      "language": "C",
-      "totalStars": 2672,
-      "starsGainedToday": 721
-    },
     {
       "owner": "walidboulanouar",
       "name": "freefall",
@@ -28,8 +17,36 @@
         "llm"
       ],
       "language": "Python",
-      "totalStars": 30945,
-      "starsGainedToday": 692
+      "totalStars": 32141,
+      "starsGainedToday": 1888
+    },
+    {
+      "owner": "jonathanmuller",
+      "name": "NoModem",
+      "fullName": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "topics": [],
+      "language": "C",
+      "totalStars": 3595,
+      "starsGainedToday": 1644
+    },
+    {
+      "owner": "vinta",
+      "name": "awesome-python",
+      "fullName": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "topics": [
+        "awesome",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ],
+      "language": "Python",
+      "totalStars": 340958,
+      "starsGainedToday": 1279
     },
     {
       "owner": "stablyai",
@@ -45,25 +62,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 194669,
-      "starsGainedToday": 341
-    },
-    {
-      "owner": "caddyserver",
-      "name": "caddy",
-      "fullName": "caddyserver/caddy",
-      "url": "https://github.com/caddyserver/caddy",
-      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-      "topics": [
-        "go",
-        "web-server",
-        "caddyfile",
-        "http",
-        "http-server"
-      ],
-      "language": "Go",
-      "totalStars": 80226,
-      "starsGainedToday": 253
+      "totalStars": 195527,
+      "starsGainedToday": 1199
     },
     {
       "owner": "azakhary",
@@ -73,8 +73,8 @@
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "topics": [],
       "language": "JavaScript",
-      "totalStars": 2348,
-      "starsGainedToday": 237
+      "totalStars": 3222,
+      "starsGainedToday": 1111
     }
   ]
 }

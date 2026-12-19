@@ -5,17 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:12:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:16:29 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[jonathanmuller/NoModem (+721 stars today)]]></title>
-      <link>https://github.com/jonathanmuller/NoModem</link>
-      <guid isPermaLink="false">https://github.com/jonathanmuller/NoModem#2026-12-19</guid>
-      <description><![CDATA[LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.]]></description>
-      
-      <pubDate>Sat, 19 Dec 2026 03:12:14 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[walidboulanouar/freefall (+692 stars today)]]></title>
+      <title><![CDATA[walidboulanouar/freefall (+1,888 stars today)]]></title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-19</guid>
       <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
@@ -24,10 +16,30 @@
       <category>computer-use</category>
       <category>gemini</category>
       <category>llm</category>
-      <pubDate>Sat, 19 Dec 2026 03:12:14 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 11:16:29 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+341 stars today)]]></title>
+      <title><![CDATA[jonathanmuller/NoModem (+1,644 stars today)]]></title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <guid isPermaLink="false">https://github.com/jonathanmuller/NoModem#2026-12-19</guid>
+      <description><![CDATA[LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.]]></description>
+      
+      <pubDate>Sat, 19 Dec 2026 11:16:29 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[vinta/awesome-python (+1,279 stars today)]]></title>
+      <link>https://github.com/vinta/awesome-python</link>
+      <guid isPermaLink="false">https://github.com/vinta/awesome-python#2026-12-19</guid>
+      <description><![CDATA[The definitive list that answers "I want to do X in Python, which tool should I use?"]]></description>
+      <category>awesome</category>
+      <category>python</category>
+      <category>python-frameworks</category>
+      <category>python-libraries</category>
+      <category>python-tools</category>
+      <pubDate>Sat, 19 Dec 2026 11:16:29 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+1,199 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-19</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -36,27 +48,15 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Sat, 19 Dec 2026 03:12:14 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 11:16:29 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[caddyserver/caddy (+253 stars today)]]></title>
-      <link>https://github.com/caddyserver/caddy</link>
-      <guid isPermaLink="false">https://github.com/caddyserver/caddy#2026-12-19</guid>
-      <description><![CDATA[Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS]]></description>
-      <category>go</category>
-      <category>web-server</category>
-      <category>caddyfile</category>
-      <category>http</category>
-      <category>http-server</category>
-      <pubDate>Sat, 19 Dec 2026 03:12:14 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[azakhary/humanoit (+237 stars today)]]></title>
+      <title><![CDATA[azakhary/humanoit (+1,111 stars today)]]></title>
       <link>https://github.com/azakhary/humanoit</link>
       <guid isPermaLink="false">https://github.com/azakhary/humanoit#2026-12-19</guid>
       <description><![CDATA[Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.]]></description>
       
-      <pubDate>Sat, 19 Dec 2026 03:12:14 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 11:16:29 GMT</pubDate>
     </item>
   </channel>
 </rss>
