@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-20T02:55:36.472Z",
+  "generatedAt": "2026-12-20T11:25:46.325Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "heydamir",
-      "name": "unslop",
-      "fullName": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "owner": "the-shop",
+      "name": "mitnc",
+      "fullName": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "topics": [],
-      "language": "JavaScript",
-      "totalStars": 31980,
-      "starsGainedToday": 23356
+      "language": "Unknown",
+      "totalStars": 6632,
+      "starsGainedToday": 5700
     },
     {
       "owner": "commaai",
@@ -26,8 +26,8 @@
         "advanced-driver-assistance-systems"
       ],
       "language": "Python",
-      "totalStars": 66228,
-      "starsGainedToday": 1837
+      "totalStars": 66323,
+      "starsGainedToday": 1932
     },
     {
       "owner": "blader",
@@ -43,19 +43,8 @@
         "cursor"
       ],
       "language": "Python",
-      "totalStars": 82555,
-      "starsGainedToday": 1491
-    },
-    {
-      "owner": "the-shop",
-      "name": "mitnc",
-      "fullName": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "topics": [],
-      "language": "Unknown",
-      "totalStars": 2408,
-      "starsGainedToday": 1476
+      "totalStars": 82666,
+      "starsGainedToday": 1602
     },
     {
       "owner": "jonathanmuller",
@@ -65,8 +54,25 @@
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "topics": [],
       "language": "C",
-      "totalStars": 5667,
-      "starsGainedToday": 645
+      "totalStars": 6577,
+      "starsGainedToday": 1555
+    },
+    {
+      "owner": "walidboulanouar",
+      "name": "freefall",
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm"
+      ],
+      "language": "Python",
+      "totalStars": 34955,
+      "starsGainedToday": 1436
     }
   ]
 }
