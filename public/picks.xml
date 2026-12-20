@@ -5,58 +5,52 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:45:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:55:36 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[walidboulanouar/freefall (+3,266 stars today)]]></title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <guid isPermaLink="false">https://github.com/walidboulanouar/freefall#2026-12-19</guid>
-      <description><![CDATA[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.]]></description>
-      <category>ai-agent</category>
-      <category>claude</category>
-      <category>computer-use</category>
-      <category>gemini</category>
-      <category>llm</category>
-      <pubDate>Sat, 19 Dec 2026 20:45:06 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[jonathanmuller/NoModem (+3,071 stars today)]]></title>
-      <link>https://github.com/jonathanmuller/NoModem</link>
-      <guid isPermaLink="false">https://github.com/jonathanmuller/NoModem#2026-12-19</guid>
-      <description><![CDATA[LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.]]></description>
+      <title><![CDATA[heydamir/unslop (+23,356 stars today)]]></title>
+      <link>https://github.com/heydamir/unslop</link>
+      <guid isPermaLink="false">https://github.com/heydamir/unslop#2026-12-20</guid>
+      <description><![CDATA[A Claude skill that turns vibecoded, AI-looking UI into a designed interface]]></description>
       
-      <pubDate>Sat, 19 Dec 2026 20:45:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 02:55:36 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[addyosmani/agent-skills (+2,899 stars today)]]></title>
-      <link>https://github.com/addyosmani/agent-skills</link>
-      <guid isPermaLink="false">https://github.com/addyosmani/agent-skills#2026-12-19</guid>
-      <description><![CDATA[Production-grade engineering skills for AI coding agents.]]></description>
+      <title><![CDATA[commaai/openpilot (+1,837 stars today)]]></title>
+      <link>https://github.com/commaai/openpilot</link>
+      <guid isPermaLink="false">https://github.com/commaai/openpilot#2026-12-20</guid>
+      <description><![CDATA[openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.]]></description>
+      <category>driver-assistance-systems</category>
+      <category>robotics</category>
+      <category>advanced-driver-assistance-systems</category>
+      <pubDate>Sun, 20 Dec 2026 02:55:36 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[blader/humanizer (+1,491 stars today)]]></title>
+      <link>https://github.com/blader/humanizer</link>
+      <guid isPermaLink="false">https://github.com/blader/humanizer#2026-12-20</guid>
+      <description><![CDATA[Agent skill that removes signs of AI-generated writing from text]]></description>
       <category>agent-skills</category>
-      <category>antigravity</category>
-      <category>claude-code</category>
-      <category>cursor</category>
-      <category>skills</category>
-      <pubDate>Sat, 19 Dec 2026 20:45:06 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+2,157 stars today)]]></title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-19</guid>
-      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
+      <category>ai-writing</category>
       <category>claude-code</category>
       <category>codex</category>
-      <category>ghostty</category>
-      <category>terminal</category>
-      <category>opencode</category>
-      <pubDate>Sat, 19 Dec 2026 20:45:06 GMT</pubDate>
+      <category>cursor</category>
+      <pubDate>Sun, 20 Dec 2026 02:55:36 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[azakhary/humanoit (+1,887 stars today)]]></title>
-      <link>https://github.com/azakhary/humanoit</link>
-      <guid isPermaLink="false">https://github.com/azakhary/humanoit#2026-12-19</guid>
-      <description><![CDATA[Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.]]></description>
+      <title><![CDATA[the-shop/mitnc (+1,476 stars today)]]></title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="false">https://github.com/the-shop/mitnc#2026-12-20</guid>
+      <description><![CDATA[MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC]]></description>
       
-      <pubDate>Sat, 19 Dec 2026 20:45:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 02:55:36 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[jonathanmuller/NoModem (+645 stars today)]]></title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <guid isPermaLink="false">https://github.com/jonathanmuller/NoModem#2026-12-20</guid>
+      <description><![CDATA[LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.]]></description>
+      
+      <pubDate>Sun, 20 Dec 2026 02:55:36 GMT</pubDate>
     </item>
   </channel>
 </rss>

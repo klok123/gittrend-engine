@@ -1,24 +1,61 @@
 {
-  "generatedAt": "2026-12-19T20:45:06.769Z",
+  "generatedAt": "2026-12-20T02:55:36.472Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "walidboulanouar",
-      "name": "freefall",
-      "fullName": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "owner": "heydamir",
+      "name": "unslop",
+      "fullName": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "topics": [],
+      "language": "JavaScript",
+      "totalStars": 31980,
+      "starsGainedToday": 23356
+    },
+    {
+      "owner": "commaai",
+      "name": "openpilot",
+      "fullName": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm"
+        "driver-assistance-systems",
+        "robotics",
+        "advanced-driver-assistance-systems"
       ],
       "language": "Python",
-      "totalStars": 33519,
-      "starsGainedToday": 3266
+      "totalStars": 66228,
+      "starsGainedToday": 1837
+    },
+    {
+      "owner": "blader",
+      "name": "humanizer",
+      "fullName": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "language": "Python",
+      "totalStars": 82555,
+      "starsGainedToday": 1491
+    },
+    {
+      "owner": "the-shop",
+      "name": "mitnc",
+      "fullName": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "topics": [],
+      "language": "Unknown",
+      "totalStars": 2408,
+      "starsGainedToday": 1476
     },
     {
       "owner": "jonathanmuller",
@@ -28,53 +65,8 @@
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "topics": [],
       "language": "C",
-      "totalStars": 5022,
-      "starsGainedToday": 3071
-    },
-    {
-      "owner": "addyosmani",
-      "name": "agent-skills",
-      "fullName": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "cursor",
-        "skills"
-      ],
-      "language": "JavaScript",
-      "totalStars": 125777,
-      "starsGainedToday": 2899
-    },
-    {
-      "owner": "stablyai",
-      "name": "orca",
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "topics": [
-        "claude-code",
-        "codex",
-        "ghostty",
-        "terminal",
-        "opencode"
-      ],
-      "language": "TypeScript",
-      "totalStars": 196485,
-      "starsGainedToday": 2157
-    },
-    {
-      "owner": "azakhary",
-      "name": "humanoit",
-      "fullName": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "topics": [],
-      "language": "JavaScript",
-      "totalStars": 3998,
-      "starsGainedToday": 1887
+      "totalStars": 5667,
+      "starsGainedToday": 645
     }
   ]
 }
