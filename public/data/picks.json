@@ -1,41 +1,8 @@
 {
-  "generatedAt": "2026-12-22T04:56:08.605Z",
+  "generatedAt": "2026-12-22T13:14:37.421Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
-    {
-      "owner": "cjpais",
-      "name": "Handy",
-      "fullName": "cjpais/Handy",
-      "url": "https://github.com/cjpais/Handy",
-      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-      "topics": [
-        "speech-to-text",
-        "tauri-v2",
-        "accessibility",
-        "cross-platform"
-      ],
-      "language": "Rust",
-      "totalStars": 43443,
-      "starsGainedToday": 1299
-    },
-    {
-      "owner": "Gathin23",
-      "name": "cleanyourtv",
-      "fullName": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "topics": [
-        "adb",
-        "android-tv",
-        "claude-code",
-        "debloat",
-        "launcher"
-      ],
-      "language": "Python",
-      "totalStars": 65890,
-      "starsGainedToday": 1228
-    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -50,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 202763,
-      "starsGainedToday": 802
+      "totalStars": 204012,
+      "starsGainedToday": 2051
     },
     {
       "owner": "the-shop",
@@ -61,8 +28,24 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "topics": [],
       "language": "Unknown",
-      "totalStars": 20123,
-      "starsGainedToday": 647
+      "totalStars": 21225,
+      "starsGainedToday": 1749
+    },
+    {
+      "owner": "cjpais",
+      "name": "Handy",
+      "fullName": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "topics": [
+        "speech-to-text",
+        "tauri-v2",
+        "accessibility",
+        "cross-platform"
+      ],
+      "language": "Rust",
+      "totalStars": 43477,
+      "starsGainedToday": 1333
     },
     {
       "owner": "ruvnet",
@@ -78,8 +61,25 @@
         "wifi-security"
       ],
       "language": "Rust",
-      "totalStars": 108817,
-      "starsGainedToday": 467
+      "totalStars": 109335,
+      "starsGainedToday": 985
+    },
+    {
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "topics": [
+        "tts",
+        "voice-cloning",
+        "voice-generation",
+        "voice-ai",
+        "ai"
+      ],
+      "language": "Python",
+      "totalStars": 133920,
+      "starsGainedToday": 810
     }
   ]
 }
