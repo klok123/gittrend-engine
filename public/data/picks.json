@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:14:37.421Z",
+  "generatedAt": "2026-12-22T22:39:38.933Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 204012,
-      "starsGainedToday": 2051
+      "totalStars": 204788,
+      "starsGainedToday": 2827
     },
     {
       "owner": "the-shop",
@@ -28,8 +28,8 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "topics": [],
       "language": "Unknown",
-      "totalStars": 21225,
-      "starsGainedToday": 1749
+      "totalStars": 21908,
+      "starsGainedToday": 2432
     },
     {
       "owner": "cjpais",
@@ -44,8 +44,8 @@
         "cross-platform"
       ],
       "language": "Rust",
-      "totalStars": 43477,
-      "starsGainedToday": 1333
+      "totalStars": 43532,
+      "starsGainedToday": 1388
     },
     {
       "owner": "ruvnet",
@@ -61,25 +61,21 @@
         "wifi-security"
       ],
       "language": "Rust",
-      "totalStars": 109335,
-      "starsGainedToday": 985
+      "totalStars": 109625,
+      "starsGainedToday": 1275
     },
     {
-      "owner": "debpalash",
-      "name": "VoiceStudio",
-      "fullName": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "owner": "anthropics",
+      "name": "skills",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
       "topics": [
-        "tts",
-        "voice-cloning",
-        "voice-generation",
-        "voice-ai",
-        "ai"
+        "agent-skills"
       ],
       "language": "Python",
-      "totalStars": 133920,
-      "starsGainedToday": 810
+      "totalStars": 210903,
+      "starsGainedToday": 1058
     }
   ]
 }
