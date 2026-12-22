@@ -1,18 +1,40 @@
 {
-  "generatedAt": "2026-12-21T23:57:06.252Z",
+  "generatedAt": "2026-12-22T04:56:08.605Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "the-shop",
-      "name": "mitnc",
-      "fullName": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "topics": [],
-      "language": "Unknown",
-      "totalStars": 19476,
-      "starsGainedToday": 8036
+      "owner": "cjpais",
+      "name": "Handy",
+      "fullName": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "topics": [
+        "speech-to-text",
+        "tauri-v2",
+        "accessibility",
+        "cross-platform"
+      ],
+      "language": "Rust",
+      "totalStars": 43443,
+      "starsGainedToday": 1299
+    },
+    {
+      "owner": "Gathin23",
+      "name": "cleanyourtv",
+      "fullName": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "topics": [
+        "adb",
+        "android-tv",
+        "claude-code",
+        "debloat",
+        "launcher"
+      ],
+      "language": "Python",
+      "totalStars": 65890,
+      "starsGainedToday": 1228
     },
     {
       "owner": "stablyai",
@@ -28,53 +50,36 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 201961,
-      "starsGainedToday": 3294
+      "totalStars": 202763,
+      "starsGainedToday": 802
     },
     {
-      "owner": "walidboulanouar",
-      "name": "freefall",
-      "fullName": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm"
-      ],
-      "language": "Python",
-      "totalStars": 38494,
-      "starsGainedToday": 2602
-    },
-    {
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "fullName": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili"
-      ],
-      "language": "Python",
-      "totalStars": 122744,
-      "starsGainedToday": 2399
-    },
-    {
-      "owner": "jonathanmuller",
-      "name": "NoModem",
-      "fullName": "jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "owner": "the-shop",
+      "name": "mitnc",
+      "fullName": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "topics": [],
-      "language": "C",
-      "totalStars": 9496,
-      "starsGainedToday": 2104
+      "language": "Unknown",
+      "totalStars": 20123,
+      "starsGainedToday": 647
+    },
+    {
+      "owner": "ruvnet",
+      "name": "RuView",
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "topics": [
+        "wifi",
+        "esp32",
+        "monitoring",
+        "rf",
+        "wifi-security"
+      ],
+      "language": "Rust",
+      "totalStars": 108817,
+      "starsGainedToday": 467
     }
   ]
 }
