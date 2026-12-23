@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:06:51.841Z",
+  "generatedAt": "2026-12-23T12:55:46.667Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,24 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 205529,
-      "starsGainedToday": 741
+      "totalStars": 206879,
+      "starsGainedToday": 2091
+    },
+    {
+      "owner": "deepseek-ai",
+      "name": "deepseek-harness",
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "topics": [
+        "cordis",
+        "dsh",
+        "dsh-plugin",
+        "ai-agents"
+      ],
+      "language": "TypeScript",
+      "totalStars": 299097,
+      "starsGainedToday": 1518
     },
     {
       "owner": "the-shop",
@@ -28,8 +44,8 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "topics": [],
       "language": "Unknown",
-      "totalStars": 22278,
-      "starsGainedToday": 370
+      "totalStars": 23011,
+      "starsGainedToday": 1103
     },
     {
       "owner": "nextlevelbuilder",
@@ -45,19 +61,8 @@
         "command-line"
       ],
       "language": "Python",
-      "totalStars": 167523,
-      "starsGainedToday": 285
-    },
-    {
-      "owner": "huami1314",
-      "name": "GestaltX",
-      "fullName": "huami1314/GestaltX",
-      "url": "https://github.com/huami1314/GestaltX",
-      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
-      "topics": [],
-      "language": "Swift",
-      "totalStars": 10625,
-      "starsGainedToday": 241
+      "totalStars": 167983,
+      "starsGainedToday": 745
     },
     {
       "owner": "morluto",
@@ -73,8 +78,8 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 508054,
-      "starsGainedToday": 222
+      "totalStars": 508479,
+      "starsGainedToday": 647
     }
   ]
 }
