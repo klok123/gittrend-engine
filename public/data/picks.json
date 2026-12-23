@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:39:38.933Z",
+  "generatedAt": "2026-12-23T04:06:51.841Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 204788,
-      "starsGainedToday": 2827
+      "totalStars": 205529,
+      "starsGainedToday": 741
     },
     {
       "owner": "the-shop",
@@ -28,54 +28,53 @@
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "topics": [],
       "language": "Unknown",
-      "totalStars": 21908,
-      "starsGainedToday": 2432
+      "totalStars": 22278,
+      "starsGainedToday": 370
     },
     {
-      "owner": "cjpais",
-      "name": "Handy",
-      "fullName": "cjpais/Handy",
-      "url": "https://github.com/cjpais/Handy",
-      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "topics": [
-        "speech-to-text",
-        "tauri-v2",
-        "accessibility",
-        "cross-platform"
-      ],
-      "language": "Rust",
-      "totalStars": 43532,
-      "starsGainedToday": 1388
-    },
-    {
-      "owner": "ruvnet",
-      "name": "RuView",
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "topics": [
-        "wifi",
-        "esp32",
-        "monitoring",
-        "rf",
-        "wifi-security"
-      ],
-      "language": "Rust",
-      "totalStars": 109625,
-      "starsGainedToday": 1275
-    },
-    {
-      "owner": "anthropics",
-      "name": "skills",
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "topics": [
-        "agent-skills"
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "command-line"
       ],
       "language": "Python",
-      "totalStars": 210903,
-      "starsGainedToday": 1058
+      "totalStars": 167523,
+      "starsGainedToday": 285
+    },
+    {
+      "owner": "huami1314",
+      "name": "GestaltX",
+      "fullName": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "topics": [],
+      "language": "Swift",
+      "totalStars": 10625,
+      "starsGainedToday": 241
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 508054,
+      "starsGainedToday": 222
     }
   ]
 }
