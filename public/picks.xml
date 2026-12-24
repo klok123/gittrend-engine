@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:13:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:59:44 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[stablyai/orca (+818 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+2,152 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-24</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -16,30 +16,34 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Thu, 24 Dec 2026 04:13:46 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 12:59:44 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Graphify-Labs/graphify (+421 stars today)]]></title>
-      <link>https://github.com/Graphify-Labs/graphify</link>
-      <guid isPermaLink="false">https://github.com/Graphify-Labs/graphify#2026-12-24</guid>
-      <description><![CDATA[Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing,…]]></description>
+      <title><![CDATA[blader/humanizer (+824 stars today)]]></title>
+      <link>https://github.com/blader/humanizer</link>
+      <guid isPermaLink="false">https://github.com/blader/humanizer#2026-12-24</guid>
+      <description><![CDATA[Agent skill that removes signs of AI-generated writing from text]]></description>
+      <category>agent-skills</category>
+      <category>ai-writing</category>
       <category>claude-code</category>
-      <category>graphrag</category>
-      <category>knowledge-graph</category>
       <category>codex</category>
-      <category>openclaw</category>
-      <pubDate>Thu, 24 Dec 2026 04:13:46 GMT</pubDate>
+      <category>cursor</category>
+      <pubDate>Thu, 24 Dec 2026 12:59:44 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[PycKamil/skyfall (+302 stars today)]]></title>
-      <link>https://github.com/PycKamil/skyfall</link>
-      <guid isPermaLink="false">https://github.com/PycKamil/skyfall#2026-12-24</guid>
-      <description><![CDATA[A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.]]></description>
-      
-      <pubDate>Thu, 24 Dec 2026 04:13:46 GMT</pubDate>
+      <title><![CDATA[OpenMontageInc/OpenMontage (+809 stars today)]]></title>
+      <link>https://github.com/OpenMontageInc/OpenMontage</link>
+      <guid isPermaLink="false">https://github.com/OpenMontageInc/OpenMontage#2026-12-24</guid>
+      <description><![CDATA[Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing…]]></description>
+      <category>agent</category>
+      <category>agentic-ai</category>
+      <category>ai</category>
+      <category>claude</category>
+      <category>copilot</category>
+      <pubDate>Thu, 24 Dec 2026 12:59:44 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[nextlevelbuilder/ui-ux-pro-max-skill (+297 stars today)]]></title>
+      <title><![CDATA[nextlevelbuilder/ui-ux-pro-max-skill (+776 stars today)]]></title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-24</guid>
       <description><![CDATA[An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.]]></description>
@@ -48,19 +52,15 @@
       <category>claude</category>
       <category>claude-code</category>
       <category>command-line</category>
-      <pubDate>Thu, 24 Dec 2026 04:13:46 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 12:59:44 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[restic/restic (+277 stars today)]]></title>
-      <link>https://github.com/restic/restic</link>
-      <guid isPermaLink="false">https://github.com/restic/restic#2026-12-24</guid>
-      <description><![CDATA[Fast, secure, efficient backup program]]></description>
-      <category>go</category>
-      <category>restic</category>
-      <category>backup</category>
-      <category>deduplication</category>
-      <category>dedupe</category>
-      <pubDate>Thu, 24 Dec 2026 04:13:46 GMT</pubDate>
+      <title><![CDATA[PycKamil/skyfall (+655 stars today)]]></title>
+      <link>https://github.com/PycKamil/skyfall</link>
+      <guid isPermaLink="false">https://github.com/PycKamil/skyfall#2026-12-24</guid>
+      <description><![CDATA[A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.]]></description>
+      
+      <pubDate>Thu, 24 Dec 2026 12:59:44 GMT</pubDate>
     </item>
   </channel>
 </rss>
