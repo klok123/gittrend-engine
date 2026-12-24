@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:27:28.757Z",
+  "generatedAt": "2026-12-24T04:13:46.855Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,35 +17,36 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 207656,
-      "starsGainedToday": 2868
+      "totalStars": 208474,
+      "starsGainedToday": 818
     },
     {
-      "owner": "deepseek-ai",
-      "name": "deepseek-harness",
-      "fullName": "deepseek-ai/deepseek-harness",
-      "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "owner": "Graphify-Labs",
+      "name": "graphify",
+      "fullName": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing,…",
       "topics": [
-        "cordis",
-        "dsh",
-        "dsh-plugin",
-        "ai-agents"
+        "claude-code",
+        "graphrag",
+        "knowledge-graph",
+        "codex",
+        "openclaw"
       ],
-      "language": "TypeScript",
-      "totalStars": 299275,
-      "starsGainedToday": 1696
+      "language": "Python",
+      "totalStars": 164410,
+      "starsGainedToday": 421
     },
     {
-      "owner": "the-shop",
-      "name": "mitnc",
-      "fullName": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "owner": "PycKamil",
+      "name": "skyfall",
+      "fullName": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "topics": [],
-      "language": "Unknown",
-      "totalStars": 23406,
-      "starsGainedToday": 1498
+      "language": "Swift",
+      "totalStars": 2070,
+      "starsGainedToday": 302
     },
     {
       "owner": "nextlevelbuilder",
@@ -61,25 +62,25 @@
         "command-line"
       ],
       "language": "Python",
-      "totalStars": 168446,
-      "starsGainedToday": 1208
+      "totalStars": 168743,
+      "starsGainedToday": 297
     },
     {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "owner": "restic",
+      "name": "restic",
+      "fullName": "restic/restic",
+      "url": "https://github.com/restic/restic",
+      "description": "Fast, secure, efficient backup program",
       "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
+        "go",
+        "restic",
+        "backup",
+        "deduplication",
+        "dedupe"
       ],
-      "language": "TypeScript",
-      "totalStars": 508893,
-      "starsGainedToday": 1061
+      "language": "Go",
+      "totalStars": 38137,
+      "starsGainedToday": 277
     }
   ]
 }
