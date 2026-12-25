@@ -1,8 +1,36 @@
 {
-  "generatedAt": "2026-12-24T22:22:41.862Z",
+  "generatedAt": "2026-12-25T03:56:28.409Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "wrong-nebula",
+      "name": "sculta",
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf"
+      ],
+      "language": "Rust",
+      "totalStars": 37669,
+      "starsGainedToday": 24005
+    },
+    {
+      "owner": "yetone",
+      "name": "alma",
+      "fullName": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "topics": [],
+      "language": "Go",
+      "totalStars": 2001,
+      "starsGainedToday": 1287
+    },
     {
       "owner": "stablyai",
       "name": "orca",
@@ -17,8 +45,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 210635,
-      "starsGainedToday": 2979
+      "totalStars": 211349,
+      "starsGainedToday": 714
     },
     {
       "owner": "nextlevelbuilder",
@@ -34,59 +62,25 @@
         "command-line"
       ],
       "language": "Python",
-      "totalStars": 169894,
-      "starsGainedToday": 1448
+      "totalStars": 170344,
+      "starsGainedToday": 450
     },
     {
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "owner": "HKUDS",
+      "name": "DeepTutor",
+      "fullName": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
       "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude"
-      ],
-      "language": "TypeScript",
-      "totalStars": 110901,
-      "starsGainedToday": 1090
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
-      ],
-      "language": "TypeScript",
-      "totalStars": 509875,
-      "starsGainedToday": 982
-    },
-    {
-      "owner": "blader",
-      "name": "humanizer",
-      "fullName": "blader/humanizer",
-      "url": "https://github.com/blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "topics": [
-        "agent-skills",
-        "ai-writing",
-        "claude-code",
-        "codex",
-        "cursor"
+        "ai-tutor",
+        "deepresearch",
+        "interactive-learning",
+        "multi-agent-systems",
+        "rag"
       ],
       "language": "Python",
-      "totalStars": 84174,
-      "starsGainedToday": 918
+      "totalStars": 69104,
+      "starsGainedToday": 395
     }
   ]
 }
