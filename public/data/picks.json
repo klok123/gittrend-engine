@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:56:28.409Z",
+  "generatedAt": "2026-12-25T12:52:35.551Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 37669,
-      "starsGainedToday": 24005
+      "totalStars": 37976,
+      "starsGainedToday": 24312
     },
     {
       "owner": "yetone",
@@ -28,8 +28,8 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "topics": [],
       "language": "Go",
-      "totalStars": 2001,
-      "starsGainedToday": 1287
+      "totalStars": 3612,
+      "starsGainedToday": 2898
     },
     {
       "owner": "stablyai",
@@ -45,8 +45,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 211349,
-      "starsGainedToday": 714
+      "totalStars": 212633,
+      "starsGainedToday": 1998
     },
     {
       "owner": "nextlevelbuilder",
@@ -62,25 +62,25 @@
         "command-line"
       ],
       "language": "Python",
-      "totalStars": 170344,
-      "starsGainedToday": 450
+      "totalStars": 171115,
+      "starsGainedToday": 1221
     },
     {
-      "owner": "HKUDS",
-      "name": "DeepTutor",
-      "fullName": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "topics": [
-        "ai-tutor",
-        "deepresearch",
-        "interactive-learning",
-        "multi-agent-systems",
-        "rag"
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude"
       ],
-      "language": "Python",
-      "totalStars": 69104,
-      "starsGainedToday": 395
+      "language": "TypeScript",
+      "totalStars": 111633,
+      "starsGainedToday": 732
     }
   ]
 }
