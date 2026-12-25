@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:52:35.551Z",
+  "generatedAt": "2026-12-25T22:20:52.608Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "gltf"
       ],
       "language": "Rust",
-      "totalStars": 37976,
-      "starsGainedToday": 24312
+      "totalStars": 38367,
+      "starsGainedToday": 24703
     },
     {
       "owner": "yetone",
@@ -28,8 +28,8 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "topics": [],
       "language": "Go",
-      "totalStars": 3612,
-      "starsGainedToday": 2898
+      "totalStars": 4751,
+      "starsGainedToday": 4037
     },
     {
       "owner": "stablyai",
@@ -45,8 +45,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 212633,
-      "starsGainedToday": 1998
+      "totalStars": 213274,
+      "starsGainedToday": 2639
     },
     {
       "owner": "nextlevelbuilder",
@@ -62,8 +62,8 @@
         "command-line"
       ],
       "language": "Python",
-      "totalStars": 171115,
-      "starsGainedToday": 1221
+      "totalStars": 171656,
+      "starsGainedToday": 1762
     },
     {
       "owner": "pingdotgg",
@@ -79,8 +79,8 @@
         "claude"
       ],
       "language": "TypeScript",
-      "totalStars": 111633,
-      "starsGainedToday": 732
+      "totalStars": 112159,
+      "starsGainedToday": 1258
     }
   ]
 }
