@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:55:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:10:55 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[imputnet/helium (+2,637 stars today)]]></title>
+      <title><![CDATA[imputnet/helium (+2,645 stars today)]]></title>
       <link>https://github.com/imputnet/helium</link>
       <guid isPermaLink="false">https://github.com/imputnet/helium#2026-12-26</guid>
       <description><![CDATA[Private, fast, and honest web browser]]></description>
@@ -15,47 +15,47 @@
       <category>chromium</category>
       <category>privacy</category>
       <category>web-browser</category>
-      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 12:10:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Gathin23/cleanyourtv (+796 stars today)]]></title>
-      <link>https://github.com/Gathin23/cleanyourtv</link>
-      <guid isPermaLink="false">https://github.com/Gathin23/cleanyourtv#2026-12-26</guid>
-      <description><![CDATA[Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.]]></description>
-      <category>adb</category>
-      <category>android-tv</category>
-      <category>claude-code</category>
-      <category>debloat</category>
-      <category>launcher</category>
-      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[fursonek/smooth (+705 stars today)]]></title>
+      <title><![CDATA[fursonek/smooth (+2,167 stars today)]]></title>
       <link>https://github.com/fursonek/smooth</link>
       <guid isPermaLink="false">https://github.com/fursonek/smooth#2026-12-26</guid>
       <description><![CDATA[A bar, home panel, Start and window switcher for Windows 11, written in Rust]]></description>
       
-      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 12:10:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[PixelPlayerHQ/PixelPlayer (+670 stars today)]]></title>
-      <link>https://github.com/PixelPlayerHQ/PixelPlayer</link>
-      <guid isPermaLink="false">https://github.com/PixelPlayerHQ/PixelPlayer#2026-12-26</guid>
-      <description><![CDATA[privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your devices.]]></description>
+      <title><![CDATA[stablyai/orca (+1,143 stars today)]]></title>
+      <link>https://github.com/stablyai/orca</link>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-26</guid>
+      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
+      <category>claude-code</category>
+      <category>codex</category>
+      <category>ghostty</category>
+      <category>terminal</category>
+      <category>opencode</category>
+      <pubDate>Sat, 26 Dec 2026 12:10:55 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[yetone/alma (+1,014 stars today)]]></title>
+      <link>https://github.com/yetone/alma</link>
+      <guid isPermaLink="false">https://github.com/yetone/alma#2026-12-26</guid>
+      <description><![CDATA[AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
       
-      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 12:10:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[LawnchairLauncher/lawnchair (+598 stars today)]]></title>
-      <link>https://github.com/LawnchairLauncher/lawnchair</link>
-      <guid isPermaLink="false">https://github.com/LawnchairLauncher/lawnchair#2026-12-26</guid>
-      <description><![CDATA[No clever tagline needed.]]></description>
+      <title><![CDATA[komi-store/komi-store (+878 stars today)]]></title>
+      <link>https://github.com/komi-store/komi-store</link>
+      <guid isPermaLink="false">https://github.com/komi-store/komi-store#2026-12-26</guid>
+      <description><![CDATA[🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.]]></description>
       <category>android</category>
-      <category>launcher</category>
-      <category>launcher3</category>
-      <category>app</category>
       <category>kotlin</category>
-      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
+      <category>kotlin-multiplatform</category>
+      <category>linux</category>
+      <category>macos</category>
+      <pubDate>Sat, 26 Dec 2026 12:10:55 GMT</pubDate>
     </item>
   </channel>
 </rss>

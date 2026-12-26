@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:55:04.984Z",
+  "generatedAt": "2026-12-26T12:10:55.541Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -16,25 +16,8 @@
         "web-browser"
       ],
       "language": "C++",
-      "totalStars": 24331,
-      "starsGainedToday": 2637
-    },
-    {
-      "owner": "Gathin23",
-      "name": "cleanyourtv",
-      "fullName": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "topics": [
-        "adb",
-        "android-tv",
-        "claude-code",
-        "debloat",
-        "launcher"
-      ],
-      "language": "Python",
-      "totalStars": 66686,
-      "starsGainedToday": 796
+      "totalStars": 24339,
+      "starsGainedToday": 2645
     },
     {
       "owner": "fursonek",
@@ -44,36 +27,53 @@
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "topics": [],
       "language": "Rust",
-      "totalStars": 3155,
-      "starsGainedToday": 705
+      "totalStars": 4617,
+      "starsGainedToday": 2167
     },
     {
-      "owner": "PixelPlayerHQ",
-      "name": "PixelPlayer",
-      "fullName": "PixelPlayerHQ/PixelPlayer",
-      "url": "https://github.com/PixelPlayerHQ/PixelPlayer",
-      "description": "privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your devices.",
+      "owner": "stablyai",
+      "name": "orca",
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "topics": [
+        "claude-code",
+        "codex",
+        "ghostty",
+        "terminal",
+        "opencode"
+      ],
+      "language": "TypeScript",
+      "totalStars": 214417,
+      "starsGainedToday": 1143
+    },
+    {
+      "owner": "yetone",
+      "name": "alma",
+      "fullName": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "topics": [],
-      "language": "Kotlin",
-      "totalStars": 7164,
-      "starsGainedToday": 670
+      "language": "Go",
+      "totalStars": 5765,
+      "starsGainedToday": 1014
     },
     {
-      "owner": "LawnchairLauncher",
-      "name": "lawnchair",
-      "fullName": "LawnchairLauncher/lawnchair",
-      "url": "https://github.com/LawnchairLauncher/lawnchair",
-      "description": "No clever tagline needed.",
+      "owner": "komi-store",
+      "name": "komi-store",
+      "fullName": "komi-store/komi-store",
+      "url": "https://github.com/komi-store/komi-store",
+      "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "topics": [
         "android",
-        "launcher",
-        "launcher3",
-        "app",
-        "kotlin"
+        "kotlin",
+        "kotlin-multiplatform",
+        "linux",
+        "macos"
       ],
-      "language": "Java",
-      "totalStars": 14328,
-      "starsGainedToday": 598
+      "language": "Kotlin",
+      "totalStars": 26979,
+      "starsGainedToday": 878
     }
   ]
 }
