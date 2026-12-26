@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-26T12:10:55.541Z",
+  "generatedAt": "2026-12-26T21:15:52.064Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
+    {
+      "owner": "fursonek",
+      "name": "smooth",
+      "fullName": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "topics": [],
+      "language": "Rust",
+      "totalStars": 5942,
+      "starsGainedToday": 3492
+    },
     {
       "owner": "imputnet",
       "name": "helium",
@@ -16,19 +27,8 @@
         "web-browser"
       ],
       "language": "C++",
-      "totalStars": 24339,
-      "starsGainedToday": 2645
-    },
-    {
-      "owner": "fursonek",
-      "name": "smooth",
-      "fullName": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "topics": [],
-      "language": "Rust",
-      "totalStars": 4617,
-      "starsGainedToday": 2167
+      "totalStars": 24348,
+      "starsGainedToday": 2654
     },
     {
       "owner": "stablyai",
@@ -44,8 +44,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 214417,
-      "starsGainedToday": 1143
+      "totalStars": 215140,
+      "starsGainedToday": 1866
+    },
+    {
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili"
+      ],
+      "language": "Python",
+      "totalStars": 125019,
+      "starsGainedToday": 1387
     },
     {
       "owner": "yetone",
@@ -55,25 +72,8 @@
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "topics": [],
       "language": "Go",
-      "totalStars": 5765,
-      "starsGainedToday": 1014
-    },
-    {
-      "owner": "komi-store",
-      "name": "komi-store",
-      "fullName": "komi-store/komi-store",
-      "url": "https://github.com/komi-store/komi-store",
-      "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
-      "topics": [
-        "android",
-        "kotlin",
-        "kotlin-multiplatform",
-        "linux",
-        "macos"
-      ],
-      "language": "Kotlin",
-      "totalStars": 26979,
-      "starsGainedToday": 878
+      "totalStars": 6114,
+      "starsGainedToday": 1363
     }
   ]
 }
