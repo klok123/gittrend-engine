@@ -1,86 +1,79 @@
 {
-  "generatedAt": "2026-12-25T22:20:52.608Z",
+  "generatedAt": "2026-12-26T03:55:04.984Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "wrong-nebula",
-      "name": "sculta",
-      "fullName": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "owner": "imputnet",
+      "name": "helium",
+      "fullName": "imputnet/helium",
+      "url": "https://github.com/imputnet/helium",
+      "description": "Private, fast, and honest web browser",
       "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf"
+        "browser",
+        "chromium",
+        "privacy",
+        "web-browser"
       ],
-      "language": "Rust",
-      "totalStars": 38367,
-      "starsGainedToday": 24703
+      "language": "C++",
+      "totalStars": 24331,
+      "starsGainedToday": 2637
     },
     {
-      "owner": "yetone",
-      "name": "alma",
-      "fullName": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "topics": [],
-      "language": "Go",
-      "totalStars": 4751,
-      "starsGainedToday": 4037
-    },
-    {
-      "owner": "stablyai",
-      "name": "orca",
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "owner": "Gathin23",
+      "name": "cleanyourtv",
+      "fullName": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
       "topics": [
+        "adb",
+        "android-tv",
         "claude-code",
-        "codex",
-        "ghostty",
-        "terminal",
-        "opencode"
-      ],
-      "language": "TypeScript",
-      "totalStars": 213274,
-      "starsGainedToday": 2639
-    },
-    {
-      "owner": "nextlevelbuilder",
-      "name": "ui-ux-pro-max-skill",
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "topics": [
-        "ai-skills",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "command-line"
+        "debloat",
+        "launcher"
       ],
       "language": "Python",
-      "totalStars": 171656,
-      "starsGainedToday": 1762
+      "totalStars": 66686,
+      "starsGainedToday": 796
     },
     {
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "owner": "fursonek",
+      "name": "smooth",
+      "fullName": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "topics": [],
+      "language": "Rust",
+      "totalStars": 3155,
+      "starsGainedToday": 705
+    },
+    {
+      "owner": "PixelPlayerHQ",
+      "name": "PixelPlayer",
+      "fullName": "PixelPlayerHQ/PixelPlayer",
+      "url": "https://github.com/PixelPlayerHQ/PixelPlayer",
+      "description": "privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your devices.",
+      "topics": [],
+      "language": "Kotlin",
+      "totalStars": 7164,
+      "starsGainedToday": 670
+    },
+    {
+      "owner": "LawnchairLauncher",
+      "name": "lawnchair",
+      "fullName": "LawnchairLauncher/lawnchair",
+      "url": "https://github.com/LawnchairLauncher/lawnchair",
+      "description": "No clever tagline needed.",
       "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude"
+        "android",
+        "launcher",
+        "launcher3",
+        "app",
+        "kotlin"
       ],
-      "language": "TypeScript",
-      "totalStars": 112159,
-      "starsGainedToday": 1258
+      "language": "Java",
+      "totalStars": 14328,
+      "starsGainedToday": 598
     }
   ]
 }

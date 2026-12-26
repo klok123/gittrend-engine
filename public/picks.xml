@@ -5,62 +5,57 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:20:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:55:04 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[wrong-nebula/sculta (+24,703 stars today)]]></title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <guid isPermaLink="false">https://github.com/wrong-nebula/sculta#2026-12-25</guid>
-      <description><![CDATA[A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server]]></description>
-      <category>3d</category>
-      <category>3mf</category>
-      <category>ai-agents</category>
-      <category>cad</category>
-      <category>gltf</category>
-      <pubDate>Fri, 25 Dec 2026 22:20:52 GMT</pubDate>
+      <title><![CDATA[imputnet/helium (+2,637 stars today)]]></title>
+      <link>https://github.com/imputnet/helium</link>
+      <guid isPermaLink="false">https://github.com/imputnet/helium#2026-12-26</guid>
+      <description><![CDATA[Private, fast, and honest web browser]]></description>
+      <category>browser</category>
+      <category>chromium</category>
+      <category>privacy</category>
+      <category>web-browser</category>
+      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[yetone/alma (+4,037 stars today)]]></title>
-      <link>https://github.com/yetone/alma</link>
-      <guid isPermaLink="false">https://github.com/yetone/alma#2026-12-25</guid>
-      <description><![CDATA[AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android]]></description>
+      <title><![CDATA[Gathin23/cleanyourtv (+796 stars today)]]></title>
+      <link>https://github.com/Gathin23/cleanyourtv</link>
+      <guid isPermaLink="false">https://github.com/Gathin23/cleanyourtv#2026-12-26</guid>
+      <description><![CDATA[Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.]]></description>
+      <category>adb</category>
+      <category>android-tv</category>
+      <category>claude-code</category>
+      <category>debloat</category>
+      <category>launcher</category>
+      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[fursonek/smooth (+705 stars today)]]></title>
+      <link>https://github.com/fursonek/smooth</link>
+      <guid isPermaLink="false">https://github.com/fursonek/smooth#2026-12-26</guid>
+      <description><![CDATA[A bar, home panel, Start and window switcher for Windows 11, written in Rust]]></description>
       
-      <pubDate>Fri, 25 Dec 2026 22:20:52 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[stablyai/orca (+2,639 stars today)]]></title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-25</guid>
-      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
-      <category>claude-code</category>
-      <category>codex</category>
-      <category>ghostty</category>
-      <category>terminal</category>
-      <category>opencode</category>
-      <pubDate>Fri, 25 Dec 2026 22:20:52 GMT</pubDate>
+      <title><![CDATA[PixelPlayerHQ/PixelPlayer (+670 stars today)]]></title>
+      <link>https://github.com/PixelPlayerHQ/PixelPlayer</link>
+      <guid isPermaLink="false">https://github.com/PixelPlayerHQ/PixelPlayer#2026-12-26</guid>
+      <description><![CDATA[privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your devices.]]></description>
+      
+      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[nextlevelbuilder/ui-ux-pro-max-skill (+1,762 stars today)]]></title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid isPermaLink="false">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#2026-12-25</guid>
-      <description><![CDATA[An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.]]></description>
-      <category>ai-skills</category>
-      <category>antigravity</category>
-      <category>claude</category>
-      <category>claude-code</category>
-      <category>command-line</category>
-      <pubDate>Fri, 25 Dec 2026 22:20:52 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[pingdotgg/t3code (+1,258 stars today)]]></title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <guid isPermaLink="false">https://github.com/pingdotgg/t3code#2026-12-25</guid>
-      <description><![CDATA[The best way to control Claude Code, Codex and more from any computer or phone]]></description>
-      <category>agent-orchestration</category>
-      <category>agents</category>
-      <category>ai</category>
-      <category>chatgpt</category>
-      <category>claude</category>
-      <pubDate>Fri, 25 Dec 2026 22:20:52 GMT</pubDate>
+      <title><![CDATA[LawnchairLauncher/lawnchair (+598 stars today)]]></title>
+      <link>https://github.com/LawnchairLauncher/lawnchair</link>
+      <guid isPermaLink="false">https://github.com/LawnchairLauncher/lawnchair#2026-12-26</guid>
+      <description><![CDATA[No clever tagline needed.]]></description>
+      <category>android</category>
+      <category>launcher</category>
+      <category>launcher3</category>
+      <category>app</category>
+      <category>kotlin</category>
+      <pubDate>Sat, 26 Dec 2026 03:55:04 GMT</pubDate>
     </item>
   </channel>
 </rss>
