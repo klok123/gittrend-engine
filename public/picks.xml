@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:24:55 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[tiann/iDroid (+7,835 stars today)]]></title>
+      <title><![CDATA[tiann/iDroid (+8,031 stars today)]]></title>
       <link>https://github.com/tiann/iDroid</link>
       <guid isPermaLink="false">https://github.com/tiann/iDroid#2026-12-27</guid>
       <description><![CDATA[Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.]]></description>
@@ -16,47 +16,47 @@
       <category>ios-on-android</category>
       <category>homeview</category>
       <category>ipados</category>
-      <pubDate>Sun, 27 Dec 2026 03:33:21 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[heydamir/unslop (+2,149 stars today)]]></title>
-      <link>https://github.com/heydamir/unslop</link>
-      <guid isPermaLink="false">https://github.com/heydamir/unslop#2026-12-27</guid>
-      <description><![CDATA[A Claude skill that turns vibecoded, AI-looking UI into a designed interface]]></description>
-      
-      <pubDate>Sun, 27 Dec 2026 03:33:21 GMT</pubDate>
+      <title><![CDATA[hacksider/Deep-Live-Cam (+1,956 stars today)]]></title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid isPermaLink="false">https://github.com/hacksider/Deep-Live-Cam#2026-12-27</guid>
+      <description><![CDATA[real time face swap and one-click video deepfake with only a single image]]></description>
+      <category>ai-face</category>
+      <category>deepfake</category>
+      <category>video-deepfake</category>
+      <category>deepfake-webcam</category>
+      <category>fake-webcam</category>
+      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Imbad0202/academic-research-skills (+589 stars today)]]></title>
-      <link>https://github.com/Imbad0202/academic-research-skills</link>
-      <guid isPermaLink="false">https://github.com/Imbad0202/academic-research-skills#2026-12-27</guid>
-      <description><![CDATA[Academic Research Skills for Claude Code: research → write → review → revise → finalize]]></description>
-      <category>academic-writing</category>
-      <category>ai-research</category>
-      <category>claude</category>
-      <category>claude-code</category>
-      <category>literature-review</category>
-      <pubDate>Sun, 27 Dec 2026 03:33:21 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[yt-dlp/yt-dlp (+561 stars today)]]></title>
-      <link>https://github.com/yt-dlp/yt-dlp</link>
-      <guid isPermaLink="false">https://github.com/yt-dlp/yt-dlp#2026-12-27</guid>
-      <description><![CDATA[A feature-rich command-line audio/video downloader]]></description>
-      <category>youtube-dl</category>
-      <category>python</category>
-      <category>sponsorblock</category>
-      <category>yt-dlp</category>
-      <category>youtube-downloader</category>
-      <pubDate>Sun, 27 Dec 2026 03:33:21 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[fursonek/smooth (+552 stars today)]]></title>
+      <title><![CDATA[fursonek/smooth (+1,526 stars today)]]></title>
       <link>https://github.com/fursonek/smooth</link>
       <guid isPermaLink="false">https://github.com/fursonek/smooth#2026-12-27</guid>
       <description><![CDATA[A bar, home panel, Start and window switcher for Windows 11, written in Rust]]></description>
       
-      <pubDate>Sun, 27 Dec 2026 03:33:21 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[anomalyco/bloodshot (+1,051 stars today)]]></title>
+      <link>https://github.com/anomalyco/bloodshot</link>
+      <guid isPermaLink="false">https://github.com/anomalyco/bloodshot#2026-12-27</guid>
+      <description><![CDATA[A code-first film studio written in Blood]]></description>
+      
+      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+1,045 stars today)]]></title>
+      <link>https://github.com/stablyai/orca</link>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-27</guid>
+      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
+      <category>claude-code</category>
+      <category>codex</category>
+      <category>ghostty</category>
+      <category>terminal</category>
+      <category>opencode</category>
+      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
     </item>
   </channel>
 </rss>
