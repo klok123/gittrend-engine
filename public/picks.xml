@@ -5,21 +5,25 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:24:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:44:17 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[tiann/iDroid (+8,031 stars today)]]></title>
-      <link>https://github.com/tiann/iDroid</link>
-      <guid isPermaLink="false">https://github.com/tiann/iDroid#2026-12-27</guid>
-      <description><![CDATA[Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.]]></description>
-      <category>android</category>
-      <category>ios</category>
-      <category>ios-on-android</category>
-      <category>homeview</category>
-      <category>ipados</category>
-      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
+      <title><![CDATA[fursonek/smooth (+2,586 stars today)]]></title>
+      <link>https://github.com/fursonek/smooth</link>
+      <guid isPermaLink="false">https://github.com/fursonek/smooth#2026-12-27</guid>
+      <description><![CDATA[A bar, home panel, Start and window switcher for Windows 11, written in Rust]]></description>
+      
+      <pubDate>Sun, 27 Dec 2026 21:44:17 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[hacksider/Deep-Live-Cam (+1,956 stars today)]]></title>
+      <title><![CDATA[heydamir/unslop (+2,374 stars today)]]></title>
+      <link>https://github.com/heydamir/unslop</link>
+      <guid isPermaLink="false">https://github.com/heydamir/unslop#2026-12-27</guid>
+      <description><![CDATA[A Claude skill that turns vibecoded, AI-looking UI into a designed interface]]></description>
+      
+      <pubDate>Sun, 27 Dec 2026 21:44:17 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[hacksider/Deep-Live-Cam (+2,036 stars today)]]></title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
       <guid isPermaLink="false">https://github.com/hacksider/Deep-Live-Cam#2026-12-27</guid>
       <description><![CDATA[real time face swap and one-click video deepfake with only a single image]]></description>
@@ -28,26 +32,10 @@
       <category>video-deepfake</category>
       <category>deepfake-webcam</category>
       <category>fake-webcam</category>
-      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 21:44:17 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[fursonek/smooth (+1,526 stars today)]]></title>
-      <link>https://github.com/fursonek/smooth</link>
-      <guid isPermaLink="false">https://github.com/fursonek/smooth#2026-12-27</guid>
-      <description><![CDATA[A bar, home panel, Start and window switcher for Windows 11, written in Rust]]></description>
-      
-      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[anomalyco/bloodshot (+1,051 stars today)]]></title>
-      <link>https://github.com/anomalyco/bloodshot</link>
-      <guid isPermaLink="false">https://github.com/anomalyco/bloodshot#2026-12-27</guid>
-      <description><![CDATA[A code-first film studio written in Blood]]></description>
-      
-      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+1,045 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+1,778 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-27</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -56,7 +44,15 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Sun, 27 Dec 2026 12:24:55 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 21:44:17 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[anomalyco/bloodshot (+1,761 stars today)]]></title>
+      <link>https://github.com/anomalyco/bloodshot</link>
+      <guid isPermaLink="false">https://github.com/anomalyco/bloodshot#2026-12-27</guid>
+      <description><![CDATA[A code-first film studio written in Blood]]></description>
+      
+      <pubDate>Sun, 27 Dec 2026 21:44:17 GMT</pubDate>
     </item>
   </channel>
 </rss>

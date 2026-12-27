@@ -1,24 +1,29 @@
 {
-  "generatedAt": "2026-12-27T12:24:55.622Z",
+  "generatedAt": "2026-12-27T21:44:17.495Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "tiann",
-      "name": "iDroid",
-      "fullName": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-      "topics": [
-        "android",
-        "ios",
-        "ios-on-android",
-        "homeview",
-        "ipados"
-      ],
-      "language": "C++",
-      "totalStars": 21847,
-      "starsGainedToday": 8031
+      "owner": "fursonek",
+      "name": "smooth",
+      "fullName": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "topics": [],
+      "language": "Rust",
+      "totalStars": 8528,
+      "starsGainedToday": 2586
+    },
+    {
+      "owner": "heydamir",
+      "name": "unslop",
+      "fullName": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "topics": [],
+      "language": "JavaScript",
+      "totalStars": 34354,
+      "starsGainedToday": 2374
     },
     {
       "owner": "hacksider",
@@ -34,30 +39,8 @@
         "fake-webcam"
       ],
       "language": "Python",
-      "totalStars": 102555,
-      "starsGainedToday": 1956
-    },
-    {
-      "owner": "fursonek",
-      "name": "smooth",
-      "fullName": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "topics": [],
-      "language": "Rust",
-      "totalStars": 7468,
-      "starsGainedToday": 1526
-    },
-    {
-      "owner": "anomalyco",
-      "name": "bloodshot",
-      "fullName": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "description": "A code-first film studio written in Blood",
-      "topics": [],
-      "language": "C",
-      "totalStars": 3708,
-      "starsGainedToday": 1051
+      "totalStars": 102635,
+      "starsGainedToday": 2036
     },
     {
       "owner": "stablyai",
@@ -73,8 +56,19 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 216185,
-      "starsGainedToday": 1045
+      "totalStars": 216918,
+      "starsGainedToday": 1778
+    },
+    {
+      "owner": "anomalyco",
+      "name": "bloodshot",
+      "fullName": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "topics": [],
+      "language": "C",
+      "totalStars": 4418,
+      "starsGainedToday": 1761
     }
   ]
 }
