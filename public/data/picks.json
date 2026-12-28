@@ -1,46 +1,23 @@
 {
-  "generatedAt": "2026-12-27T21:44:17.495Z",
+  "generatedAt": "2026-12-28T03:58:42.103Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "fursonek",
-      "name": "smooth",
-      "fullName": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "topics": [],
-      "language": "Rust",
-      "totalStars": 8528,
-      "starsGainedToday": 2586
-    },
-    {
-      "owner": "heydamir",
-      "name": "unslop",
-      "fullName": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "topics": [],
-      "language": "JavaScript",
-      "totalStars": 34354,
-      "starsGainedToday": 2374
-    },
-    {
-      "owner": "hacksider",
-      "name": "Deep-Live-Cam",
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "owner": "521xueweihan",
+      "name": "HelloGitHub",
+      "fullName": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
       "topics": [
-        "ai-face",
-        "deepfake",
-        "video-deepfake",
-        "deepfake-webcam",
-        "fake-webcam"
+        "github",
+        "hellogithub",
+        "python",
+        "awesome"
       ],
       "language": "Python",
-      "totalStars": 102635,
-      "starsGainedToday": 2036
+      "totalStars": 198862,
+      "starsGainedToday": 6902
     },
     {
       "owner": "stablyai",
@@ -56,19 +33,53 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 216918,
-      "starsGainedToday": 1778
+      "totalStars": 217717,
+      "starsGainedToday": 799
     },
     {
-      "owner": "anomalyco",
-      "name": "bloodshot",
-      "fullName": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "description": "A code-first film studio written in Blood",
+      "owner": "4ian",
+      "name": "GDevelop",
+      "fullName": "4ian/GDevelop",
+      "url": "https://github.com/4ian/GDevelop",
+      "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+      "topics": [
+        "game",
+        "javascript",
+        "gamedev",
+        "game-development",
+        "game-engine"
+      ],
+      "language": "JavaScript",
+      "totalStars": 30643,
+      "starsGainedToday": 651
+    },
+    {
+      "owner": "fursonek",
+      "name": "smooth",
+      "fullName": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "topics": [],
-      "language": "C",
-      "totalStars": 4418,
-      "starsGainedToday": 1761
+      "language": "Rust",
+      "totalStars": 9062,
+      "starsGainedToday": 534
+    },
+    {
+      "owner": "Ray-lea",
+      "name": "Argus",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "topics": [
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows"
+      ],
+      "language": "Rust",
+      "totalStars": 40239,
+      "starsGainedToday": 395
     }
   ]
 }
