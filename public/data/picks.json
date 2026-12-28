@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:58:42.103Z",
+  "generatedAt": "2026-12-28T15:11:07.450Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -16,8 +16,25 @@
         "awesome"
       ],
       "language": "Python",
-      "totalStars": 198862,
-      "starsGainedToday": 6902
+      "totalStars": 199031,
+      "starsGainedToday": 7071
+    },
+    {
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili"
+      ],
+      "language": "Python",
+      "totalStars": 128130,
+      "starsGainedToday": 3111
     },
     {
       "owner": "stablyai",
@@ -33,25 +50,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 217717,
-      "starsGainedToday": 799
+      "totalStars": 219349,
+      "starsGainedToday": 2431
     },
     {
-      "owner": "4ian",
-      "name": "GDevelop",
-      "fullName": "4ian/GDevelop",
-      "url": "https://github.com/4ian/GDevelop",
-      "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+      "owner": "affaan-m",
+      "name": "ECC",
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "topics": [
-        "game",
-        "javascript",
-        "gamedev",
-        "game-development",
-        "game-engine"
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools"
       ],
       "language": "JavaScript",
-      "totalStars": 30643,
-      "starsGainedToday": 651
+      "totalStars": 330801,
+      "starsGainedToday": 1945
     },
     {
       "owner": "fursonek",
@@ -61,25 +78,8 @@
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "topics": [],
       "language": "Rust",
-      "totalStars": 9062,
-      "starsGainedToday": 534
-    },
-    {
-      "owner": "Ray-lea",
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "topics": [
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows"
-      ],
-      "language": "Rust",
-      "totalStars": 40239,
-      "starsGainedToday": 395
+      "totalStars": 10151,
+      "starsGainedToday": 1623
     }
   ]
 }
