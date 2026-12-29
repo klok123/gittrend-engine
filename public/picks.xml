@@ -5,61 +5,58 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:11:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:23:54 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[521xueweihan/HelloGitHub (+7,071 stars today)]]></title>
-      <link>https://github.com/521xueweihan/HelloGitHub</link>
-      <guid isPermaLink="false">https://github.com/521xueweihan/HelloGitHub#2026-12-28</guid>
-      <description><![CDATA[:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.]]></description>
-      <category>github</category>
-      <category>hellogithub</category>
-      <category>python</category>
-      <category>awesome</category>
-      <pubDate>Mon, 28 Dec 2026 15:11:07 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[Panniantong/Agent-Reach (+3,111 stars today)]]></title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <guid isPermaLink="false">https://github.com/Panniantong/Agent-Reach#2026-12-28</guid>
-      <description><![CDATA[Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.]]></description>
-      <category>agent-infrastructure</category>
-      <category>ai-agent</category>
-      <category>ai-search</category>
-      <category>automation</category>
-      <category>bilibili</category>
-      <pubDate>Mon, 28 Dec 2026 15:11:07 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+2,431 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+784 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-28</guid>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-29</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
       <category>codex</category>
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Mon, 28 Dec 2026 15:11:07 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 01:23:54 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[affaan-m/ECC (+1,945 stars today)]]></title>
-      <link>https://github.com/affaan-m/ECC</link>
-      <guid isPermaLink="false">https://github.com/affaan-m/ECC#2026-12-28</guid>
-      <description><![CDATA[The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.]]></description>
-      <category>ai-agents</category>
-      <category>anthropic</category>
-      <category>claude</category>
-      <category>claude-code</category>
-      <category>developer-tools</category>
-      <pubDate>Mon, 28 Dec 2026 15:11:07 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[fursonek/smooth (+1,623 stars today)]]></title>
-      <link>https://github.com/fursonek/smooth</link>
-      <guid isPermaLink="false">https://github.com/fursonek/smooth#2026-12-28</guid>
-      <description><![CDATA[A bar, home panel, Start and window switcher for Windows 11, written in Rust]]></description>
+      <title><![CDATA[vercel-labs/agent-skills (+611 stars today)]]></title>
+      <link>https://github.com/vercel-labs/agent-skills</link>
+      <guid isPermaLink="false">https://github.com/vercel-labs/agent-skills#2026-12-29</guid>
+      <description><![CDATA[Vercel's official collection of agent skills]]></description>
       
-      <pubDate>Mon, 28 Dec 2026 15:11:07 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 01:23:54 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Ray-lea/Argus (+580 stars today)]]></title>
+      <link>https://github.com/Ray-lea/Argus</link>
+      <guid isPermaLink="false">https://github.com/Ray-lea/Argus#2026-12-29</guid>
+      <description><![CDATA[现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.]]></description>
+      <category>process-manager</category>
+      <category>rust</category>
+      <category>system-monitor</category>
+      <category>task-manager</category>
+      <category>windows</category>
+      <pubDate>Tue, 29 Dec 2026 01:23:54 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[anomalyco/bloodshot (+570 stars today)]]></title>
+      <link>https://github.com/anomalyco/bloodshot</link>
+      <guid isPermaLink="false">https://github.com/anomalyco/bloodshot#2026-12-29</guid>
+      <description><![CDATA[A code-first film studio written in Blood]]></description>
+      
+      <pubDate>Tue, 29 Dec 2026 01:23:54 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Panniantong/Agent-Reach (+538 stars today)]]></title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="false">https://github.com/Panniantong/Agent-Reach#2026-12-29</guid>
+      <description><![CDATA[Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.]]></description>
+      <category>agent-infrastructure</category>
+      <category>ai-agent</category>
+      <category>ai-search</category>
+      <category>automation</category>
+      <category>bilibili</category>
+      <pubDate>Tue, 29 Dec 2026 01:23:54 GMT</pubDate>
     </item>
   </channel>
 </rss>
