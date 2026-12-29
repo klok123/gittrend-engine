@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:23:54.142Z",
+  "generatedAt": "2026-12-29T14:17:07.722Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,19 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 220133,
-      "starsGainedToday": 784
-    },
-    {
-      "owner": "vercel-labs",
-      "name": "agent-skills",
-      "fullName": "vercel-labs/agent-skills",
-      "url": "https://github.com/vercel-labs/agent-skills",
-      "description": "Vercel's official collection of agent skills",
-      "topics": [],
-      "language": "JavaScript",
-      "totalStars": 36488,
-      "starsGainedToday": 611
+      "totalStars": 222212,
+      "starsGainedToday": 2863
     },
     {
       "owner": "Ray-lea",
@@ -45,19 +34,8 @@
         "windows"
       ],
       "language": "Rust",
-      "totalStars": 41880,
-      "starsGainedToday": 580
-    },
-    {
-      "owner": "anomalyco",
-      "name": "bloodshot",
-      "fullName": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "description": "A code-first film studio written in Blood",
-      "topics": [],
-      "language": "C",
-      "totalStars": 5941,
-      "starsGainedToday": 570
+      "totalStars": 43101,
+      "starsGainedToday": 1801
     },
     {
       "owner": "Panniantong",
@@ -73,8 +51,42 @@
         "bilibili"
       ],
       "language": "Python",
-      "totalStars": 128668,
-      "starsGainedToday": 538
+      "totalStars": 129712,
+      "starsGainedToday": 1582
+    },
+    {
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "topics": [
+        "rea",
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty"
+      ],
+      "language": "Go",
+      "totalStars": 57494,
+      "starsGainedToday": 1542
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 515110,
+      "starsGainedToday": 1460
     }
   ]
 }
