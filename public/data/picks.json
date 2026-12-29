@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:17:07.722Z",
+  "generatedAt": "2026-12-29T22:58:20.123Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 222212,
-      "starsGainedToday": 2863
+      "totalStars": 222873,
+      "starsGainedToday": 3524
     },
     {
       "owner": "Ray-lea",
@@ -34,25 +34,8 @@
         "windows"
       ],
       "language": "Rust",
-      "totalStars": 43101,
-      "starsGainedToday": 1801
-    },
-    {
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "fullName": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili"
-      ],
-      "language": "Python",
-      "totalStars": 129712,
-      "starsGainedToday": 1582
+      "totalStars": 43557,
+      "starsGainedToday": 2257
     },
     {
       "owner": "BaaRai",
@@ -68,25 +51,42 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 57494,
-      "starsGainedToday": 1542
+      "totalStars": 58152,
+      "starsGainedToday": 2200
     },
     {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili"
+      ],
+      "language": "Python",
+      "totalStars": 130178,
+      "starsGainedToday": 2048
+    },
+    {
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude"
       ],
       "language": "TypeScript",
-      "totalStars": 515110,
-      "starsGainedToday": 1460
+      "totalStars": 117027,
+      "starsGainedToday": 1943
     }
   ]
 }
