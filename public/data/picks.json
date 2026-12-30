@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:27:33.391Z",
+  "generatedAt": "2026-12-30T23:08:13.918Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 225021,
-      "starsGainedToday": 2148
+      "totalStars": 225798,
+      "starsGainedToday": 2925
     },
     {
       "owner": "Ray-lea",
@@ -34,8 +34,8 @@
         "windows"
       ],
       "language": "Rust",
-      "totalStars": 44830,
-      "starsGainedToday": 1273
+      "totalStars": 45289,
+      "starsGainedToday": 1732
     },
     {
       "owner": "morluto",
@@ -51,25 +51,8 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 516615,
-      "starsGainedToday": 1057
-    },
-    {
-      "owner": "zhinea",
-      "name": "tinydroid",
-      "fullName": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "topics": [
-        "adb",
-        "android",
-        "android-emulator",
-        "arm64",
-        "emulator"
-      ],
-      "language": "C",
-      "totalStars": 3219,
-      "starsGainedToday": 1032
+      "totalStars": 517141,
+      "starsGainedToday": 1583
     },
     {
       "owner": "BaaRai",
@@ -85,8 +68,25 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 59131,
-      "starsGainedToday": 979
+      "totalStars": 59712,
+      "starsGainedToday": 1560
+    },
+    {
+      "owner": "zhinea",
+      "name": "tinydroid",
+      "fullName": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator"
+      ],
+      "language": "Rust",
+      "totalStars": 3612,
+      "starsGainedToday": 1425
     }
   ]
 }

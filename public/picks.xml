@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:27:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:08:13 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[stablyai/orca (+2,148 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+2,925 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-30</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -16,10 +16,10 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Wed, 30 Dec 2026 13:27:33 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:08:13 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Ray-lea/Argus (+1,273 stars today)]]></title>
+      <title><![CDATA[Ray-lea/Argus (+1,732 stars today)]]></title>
       <link>https://github.com/Ray-lea/Argus</link>
       <guid isPermaLink="false">https://github.com/Ray-lea/Argus#2026-12-30</guid>
       <description><![CDATA[现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.]]></description>
@@ -28,10 +28,10 @@
       <category>system-monitor</category>
       <category>task-manager</category>
       <category>windows</category>
-      <pubDate>Wed, 30 Dec 2026 13:27:33 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:08:13 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[morluto/rea (+1,057 stars today)]]></title>
+      <title><![CDATA[morluto/rea (+1,583 stars today)]]></title>
       <link>https://github.com/morluto/rea</link>
       <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-30</guid>
       <description><![CDATA[Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools]]></description>
@@ -40,22 +40,10 @@
       <category>agent-skills</category>
       <category>dsh-plugin</category>
       <category>claude-code</category>
-      <pubDate>Wed, 30 Dec 2026 13:27:33 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:08:13 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[zhinea/tinydroid (+1,032 stars today)]]></title>
-      <link>https://github.com/zhinea/tinydroid</link>
-      <guid isPermaLink="false">https://github.com/zhinea/tinydroid#2026-12-30</guid>
-      <description><![CDATA[An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.]]></description>
-      <category>adb</category>
-      <category>android</category>
-      <category>android-emulator</category>
-      <category>arm64</category>
-      <category>emulator</category>
-      <pubDate>Wed, 30 Dec 2026 13:27:33 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[BaaRai/ARTEX (+979 stars today)]]></title>
+      <title><![CDATA[BaaRai/ARTEX (+1,560 stars today)]]></title>
       <link>https://github.com/BaaRai/ARTEX</link>
       <guid isPermaLink="false">https://github.com/BaaRai/ARTEX#2026-12-30</guid>
       <description><![CDATA[ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.]]></description>
@@ -64,7 +52,19 @@
       <category>ai-agents</category>
       <category>autonomous-agents</category>
       <category>bug-bounty</category>
-      <pubDate>Wed, 30 Dec 2026 13:27:33 GMT</pubDate>
+      <pubDate>Wed, 30 Dec 2026 23:08:13 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[zhinea/tinydroid (+1,425 stars today)]]></title>
+      <link>https://github.com/zhinea/tinydroid</link>
+      <guid isPermaLink="false">https://github.com/zhinea/tinydroid#2026-12-30</guid>
+      <description><![CDATA[An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.]]></description>
+      <category>adb</category>
+      <category>android</category>
+      <category>android-emulator</category>
+      <category>arm64</category>
+      <category>emulator</category>
+      <pubDate>Wed, 30 Dec 2026 23:08:13 GMT</pubDate>
     </item>
   </channel>
 </rss>
