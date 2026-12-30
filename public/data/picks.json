@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:15:19.465Z",
+  "generatedAt": "2026-12-30T13:27:33.391Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,25 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 223634,
-      "starsGainedToday": 761
-    },
-    {
-      "owner": "addyosmani",
-      "name": "agent-skills",
-      "fullName": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "cursor",
-        "skills"
-      ],
-      "language": "JavaScript",
-      "totalStars": 127460,
-      "starsGainedToday": 708
+      "totalStars": 225021,
+      "starsGainedToday": 2148
     },
     {
       "owner": "Ray-lea",
@@ -51,25 +34,25 @@
         "windows"
       ],
       "language": "Rust",
-      "totalStars": 43992,
-      "starsGainedToday": 435
+      "totalStars": 44830,
+      "starsGainedToday": 1273
     },
     {
-      "owner": "Gathin23",
-      "name": "cleanyourtv",
-      "fullName": "Gathin23/cleanyourtv",
-      "url": "https://github.com/Gathin23/cleanyourtv",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "topics": [
-        "adb",
-        "android-tv",
-        "claude-code",
-        "debloat",
-        "launcher"
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
       ],
-      "language": "Python",
-      "totalStars": 67564,
-      "starsGainedToday": 433
+      "language": "TypeScript",
+      "totalStars": 516615,
+      "starsGainedToday": 1057
     },
     {
       "owner": "zhinea",
@@ -85,8 +68,25 @@
         "emulator"
       ],
       "language": "C",
-      "totalStars": 2557,
-      "starsGainedToday": 370
+      "totalStars": 3219,
+      "starsGainedToday": 1032
+    },
+    {
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "topics": [
+        "rea",
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty"
+      ],
+      "language": "Go",
+      "totalStars": 59131,
+      "starsGainedToday": 979
     }
   ]
 }
