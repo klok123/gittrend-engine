@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:58:20.123Z",
+  "generatedAt": "2026-12-30T04:15:19.465Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,25 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 222873,
-      "starsGainedToday": 3524
+      "totalStars": 223634,
+      "starsGainedToday": 761
+    },
+    {
+      "owner": "addyosmani",
+      "name": "agent-skills",
+      "fullName": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "skills"
+      ],
+      "language": "JavaScript",
+      "totalStars": 127460,
+      "starsGainedToday": 708
     },
     {
       "owner": "Ray-lea",
@@ -34,59 +51,42 @@
         "windows"
       ],
       "language": "Rust",
-      "totalStars": 43557,
-      "starsGainedToday": 2257
+      "totalStars": 43992,
+      "starsGainedToday": 435
     },
     {
-      "owner": "BaaRai",
-      "name": "ARTEX",
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "owner": "Gathin23",
+      "name": "cleanyourtv",
+      "fullName": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
       "topics": [
-        "rea",
-        "ai",
-        "ai-agents",
-        "autonomous-agents",
-        "bug-bounty"
-      ],
-      "language": "Go",
-      "totalStars": 58152,
-      "starsGainedToday": 2200
-    },
-    {
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "fullName": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili"
+        "adb",
+        "android-tv",
+        "claude-code",
+        "debloat",
+        "launcher"
       ],
       "language": "Python",
-      "totalStars": 130178,
-      "starsGainedToday": 2048
+      "totalStars": 67564,
+      "starsGainedToday": 433
     },
     {
-      "owner": "pingdotgg",
-      "name": "t3code",
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "owner": "zhinea",
+      "name": "tinydroid",
+      "fullName": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude"
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator"
       ],
-      "language": "TypeScript",
-      "totalStars": 117027,
-      "starsGainedToday": 1943
+      "language": "C",
+      "totalStars": 2557,
+      "starsGainedToday": 370
     }
   ]
 }
