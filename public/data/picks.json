@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:26:45.604Z",
+  "generatedAt": "2026-12-31T13:42:53.429Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 226536,
-      "starsGainedToday": 738
+      "totalStars": 227687,
+      "starsGainedToday": 1889
     },
     {
       "owner": "DeadInternetStudios",
@@ -34,42 +34,8 @@
         "claude-code"
       ],
       "language": "Python",
-      "totalStars": 2422,
-      "starsGainedToday": 704
-    },
-    {
-      "owner": "hacksider",
-      "name": "Deep-Live-Cam",
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "topics": [
-        "ai-face",
-        "deepfake",
-        "video-deepfake",
-        "deepfake-webcam",
-        "fake-webcam"
-      ],
-      "language": "Python",
-      "totalStars": 103606,
-      "starsGainedToday": 375
-    },
-    {
-      "owner": "BaaRai",
-      "name": "ARTEX",
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "topics": [
-        "rea",
-        "ai",
-        "ai-agents",
-        "autonomous-agents",
-        "bug-bounty"
-      ],
-      "language": "Go",
-      "totalStars": 60012,
-      "starsGainedToday": 300
+      "totalStars": 3367,
+      "starsGainedToday": 1649
     },
     {
       "owner": "Ray-lea",
@@ -85,8 +51,42 @@
         "windows"
       ],
       "language": "Rust",
-      "totalStars": 45587,
-      "starsGainedToday": 298
+      "totalStars": 46181,
+      "starsGainedToday": 892
+    },
+    {
+      "owner": "BaaRai",
+      "name": "ARTEX",
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "topics": [
+        "rea",
+        "ai",
+        "ai-agents",
+        "autonomous-agents",
+        "bug-bounty"
+      ],
+      "language": "Go",
+      "totalStars": 60552,
+      "starsGainedToday": 840
+    },
+    {
+      "owner": "morluto",
+      "name": "rea",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "topics": [
+        "cli",
+        "mcp",
+        "agent-skills",
+        "dsh-plugin",
+        "claude-code"
+      ],
+      "language": "TypeScript",
+      "totalStars": 517968,
+      "starsGainedToday": 827
     }
   ]
 }
