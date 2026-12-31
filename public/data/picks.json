@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:08:13.918Z",
+  "generatedAt": "2026-12-31T04:26:45.604Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,42 +17,42 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 225798,
-      "starsGainedToday": 2925
+      "totalStars": 226536,
+      "starsGainedToday": 738
     },
     {
-      "owner": "Ray-lea",
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "owner": "DeadInternetStudios",
+      "name": "wet-pixels",
+      "fullName": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "topics": [
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows"
-      ],
-      "language": "Rust",
-      "totalStars": 45289,
-      "starsGainedToday": 1732
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
+        "2d-graphics",
         "agent-skills",
-        "dsh-plugin",
+        "ai-agents",
+        "aseprite",
         "claude-code"
       ],
-      "language": "TypeScript",
-      "totalStars": 517141,
-      "starsGainedToday": 1583
+      "language": "Python",
+      "totalStars": 2422,
+      "starsGainedToday": 704
+    },
+    {
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "fullName": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "topics": [
+        "ai-face",
+        "deepfake",
+        "video-deepfake",
+        "deepfake-webcam",
+        "fake-webcam"
+      ],
+      "language": "Python",
+      "totalStars": 103606,
+      "starsGainedToday": 375
     },
     {
       "owner": "BaaRai",
@@ -68,25 +68,25 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 59712,
-      "starsGainedToday": 1560
+      "totalStars": 60012,
+      "starsGainedToday": 300
     },
     {
-      "owner": "zhinea",
-      "name": "tinydroid",
-      "fullName": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "owner": "Ray-lea",
+      "name": "Argus",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "topics": [
-        "adb",
-        "android",
-        "android-emulator",
-        "arm64",
-        "emulator"
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows"
       ],
       "language": "Rust",
-      "totalStars": 3612,
-      "starsGainedToday": 1425
+      "totalStars": 45587,
+      "starsGainedToday": 298
     }
   ]
 }
