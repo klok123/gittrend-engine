@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:42:53.429Z",
+  "generatedAt": "2026-12-31T22:59:33.995Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 227687,
-      "starsGainedToday": 1889
+      "totalStars": 228232,
+      "starsGainedToday": 2434
     },
     {
       "owner": "DeadInternetStudios",
@@ -34,25 +34,8 @@
         "claude-code"
       ],
       "language": "Python",
-      "totalStars": 3367,
-      "starsGainedToday": 1649
-    },
-    {
-      "owner": "Ray-lea",
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "topics": [
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows"
-      ],
-      "language": "Rust",
-      "totalStars": 46181,
-      "starsGainedToday": 892
+      "totalStars": 3786,
+      "starsGainedToday": 2068
     },
     {
       "owner": "BaaRai",
@@ -68,8 +51,25 @@
         "bug-bounty"
       ],
       "language": "Go",
-      "totalStars": 60552,
-      "starsGainedToday": 840
+      "totalStars": 60959,
+      "starsGainedToday": 1247
+    },
+    {
+      "owner": "Ray-lea",
+      "name": "Argus",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "topics": [
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows"
+      ],
+      "language": "Rust",
+      "totalStars": 46502,
+      "starsGainedToday": 1213
     },
     {
       "owner": "morluto",
@@ -85,8 +85,8 @@
         "claude-code"
       ],
       "language": "TypeScript",
-      "totalStars": 517968,
-      "starsGainedToday": 827
+      "totalStars": 518325,
+      "starsGainedToday": 1184
     }
   ]
 }

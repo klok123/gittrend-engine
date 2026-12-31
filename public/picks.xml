@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:42:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:59:33 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[stablyai/orca (+1,889 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+2,434 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2026-12-31</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -16,10 +16,10 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Thu, 31 Dec 2026 13:42:53 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:59:33 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[DeadInternetStudios/wet-pixels (+1,649 stars today)]]></title>
+      <title><![CDATA[DeadInternetStudios/wet-pixels (+2,068 stars today)]]></title>
       <link>https://github.com/DeadInternetStudios/wet-pixels</link>
       <guid isPermaLink="false">https://github.com/DeadInternetStudios/wet-pixels#2026-12-31</guid>
       <description><![CDATA[Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.]]></description>
@@ -28,22 +28,10 @@
       <category>ai-agents</category>
       <category>aseprite</category>
       <category>claude-code</category>
-      <pubDate>Thu, 31 Dec 2026 13:42:53 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:59:33 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[Ray-lea/Argus (+892 stars today)]]></title>
-      <link>https://github.com/Ray-lea/Argus</link>
-      <guid isPermaLink="false">https://github.com/Ray-lea/Argus#2026-12-31</guid>
-      <description><![CDATA[现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.]]></description>
-      <category>process-manager</category>
-      <category>rust</category>
-      <category>system-monitor</category>
-      <category>task-manager</category>
-      <category>windows</category>
-      <pubDate>Thu, 31 Dec 2026 13:42:53 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[BaaRai/ARTEX (+840 stars today)]]></title>
+      <title><![CDATA[BaaRai/ARTEX (+1,247 stars today)]]></title>
       <link>https://github.com/BaaRai/ARTEX</link>
       <guid isPermaLink="false">https://github.com/BaaRai/ARTEX#2026-12-31</guid>
       <description><![CDATA[ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.]]></description>
@@ -52,10 +40,22 @@
       <category>ai-agents</category>
       <category>autonomous-agents</category>
       <category>bug-bounty</category>
-      <pubDate>Thu, 31 Dec 2026 13:42:53 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:59:33 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[morluto/rea (+827 stars today)]]></title>
+      <title><![CDATA[Ray-lea/Argus (+1,213 stars today)]]></title>
+      <link>https://github.com/Ray-lea/Argus</link>
+      <guid isPermaLink="false">https://github.com/Ray-lea/Argus#2026-12-31</guid>
+      <description><![CDATA[现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.]]></description>
+      <category>process-manager</category>
+      <category>rust</category>
+      <category>system-monitor</category>
+      <category>task-manager</category>
+      <category>windows</category>
+      <pubDate>Thu, 31 Dec 2026 22:59:33 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[morluto/rea (+1,184 stars today)]]></title>
       <link>https://github.com/morluto/rea</link>
       <guid isPermaLink="false">https://github.com/morluto/rea#2026-12-31</guid>
       <description><![CDATA[Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools]]></description>
@@ -64,7 +64,7 @@
       <category>agent-skills</category>
       <category>dsh-plugin</category>
       <category>claude-code</category>
-      <pubDate>Thu, 31 Dec 2026 13:42:53 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 22:59:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
