@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:43:52.139Z",
+  "generatedAt": "2027-01-01T14:14:15.648Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,53 +17,58 @@
         "ipados"
       ],
       "language": "C++",
-      "totalStars": 24999,
-      "starsGainedToday": 2316
+      "totalStars": 25301,
+      "starsGainedToday": 2618
     },
     {
-      "owner": "trycua",
-      "name": "cua",
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "owner": "herdrdev",
+      "name": "herdr",
+      "fullName": "herdrdev/herdr",
+      "url": "https://github.com/herdrdev/herdr",
+      "description": "the runtime your coding agents live on",
       "topics": [
-        "apple",
-        "cua",
-        "lume",
-        "macos",
-        "virtualization"
-      ],
-      "language": "Rust",
-      "totalStars": 37578,
-      "starsGainedToday": 338
-    },
-    {
-      "owner": "mino-minomushi",
-      "name": "NatuPy",
-      "fullName": "mino-minomushi/NatuPy",
-      "url": "https://github.com/mino-minomushi/NatuPy",
-      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "topics": [],
-      "language": "Python",
-      "totalStars": 1607,
-      "starsGainedToday": 326
-    },
-    {
-      "owner": "DeadInternetStudios",
-      "name": "wet-pixels",
-      "fullName": "DeadInternetStudios/wet-pixels",
-      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "topics": [
-        "2d-graphics",
-        "agent-skills",
+        "agent",
+        "agent-orchestration",
+        "ai",
         "ai-agents",
-        "aseprite",
         "claude-code"
       ],
+      "language": "Rust",
+      "totalStars": 57098,
+      "starsGainedToday": 2446
+    },
+    {
+      "owner": "ayghri",
+      "name": "i-have-adhd",
+      "fullName": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "topics": [
+        "adhd",
+        "claude-",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools"
+      ],
       "language": "Python",
-      "totalStars": 4110,
-      "starsGainedToday": 324
+      "totalStars": 68381,
+      "starsGainedToday": 2247
+    },
+    {
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "memory",
+        "agents",
+        "ai-memory"
+      ],
+      "language": "Python",
+      "totalStars": 78750,
+      "starsGainedToday": 1335
     },
     {
       "owner": "stablyai",
@@ -79,8 +84,8 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 228542,
-      "starsGainedToday": 310
+      "totalStars": 229260,
+      "starsGainedToday": 1028
     }
   ]
 }
