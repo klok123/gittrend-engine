@@ -1,194 +1,170 @@
 {
+  "react/react-native|tiann/idroid": {
+    "pick": "B",
+    "confidence": 0.4422,
+    "note": "Deciding factors: stars today (+2,316 vs +0), velocity (529659.4 vs 0.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
   "deadinternetstudios/wet-pixels|xraymemory/shrooms.md": {
     "pick": "A",
-    "confidence": 0.7512,
-    "note": "Deciding factors: stars today (+2,068 vs +0), velocity (518900.5 vs 0.0).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.6917,
+    "note": "Deciding factors: stars today (+324 vs +24), velocity (12611.8 vs 82.3).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "deadinternetstudios/wet-pixels|garrytan/gstack": {
     "pick": "A",
-    "confidence": 0.7809,
-    "note": "Deciding factors: stars today (+2,068 vs +111), velocity (518900.5 vs 1035.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.6959,
+    "note": "Deciding factors: stars today (+324 vs +27), velocity (12611.8 vs 61.3).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "garrytan/gstack|stablyai/orca": {
     "pick": "A",
-    "confidence": 0.6411,
-    "note": "Deciding factors: stars today (+2,434 vs +111), velocity (480165.2 vs 1035.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.6214,
+    "note": "Deciding factors: stars today (+310 vs +27), velocity (7788.0 vs 61.3).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "manaflow-ai/cmux|stablyai/orca": {
     "pick": "A",
-    "confidence": 0.6661,
-    "note": "Deciding factors: stars today (+2,434 vs +12), velocity (480165.2 vs 14.0).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "baarai/artex|infiniflow/ragflow": {
-    "pick": "A",
-    "confidence": 0.7891,
-    "note": "Deciding factors: stars today (+1,247 vs +284), velocity (141132.0 vs 7021.3).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "aaif-goose/goose|baarai/artex": {
-    "pick": "A",
-    "confidence": 0.7733,
-    "note": "Deciding factors: stars today (+1,247 vs +24), velocity (141132.0 vs 52.5).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.5151,
+    "note": "Deciding factors: stars today (+310 vs +0), velocity (7788.0 vs 0.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "everettjf/pocketnt|zhinea/tinydroid": {
     "pick": "B",
-    "confidence": 0.4764,
-    "note": "Deciding factors: stars today (+962 vs +735), velocity (110661.0 vs 64469.5).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.5266,
+    "note": "Deciding factors: stars today (+223 vs +183), velocity (5910.5 vs 3977.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "garrytan/gstack|morluto/rea": {
     "pick": "A",
-    "confidence": 0.9076,
-    "note": "Deciding factors: stars today (+1,184 vs +111), velocity (106537.2 vs 1035.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.9318,
+    "note": "Deciding factors: stars today (+192 vs +27), velocity (2801.5 vs 61.3).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "addyosmani/agent-skills|morluto/rea": {
     "pick": "A",
-    "confidence": 0.866,
-    "note": "Deciding factors: stars today (+1,184 vs +129), velocity (106537.2 vs 1415.3).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.8289,
+    "note": "Deciding factors: stars today (+192 vs +22), velocity (2801.5 vs 41.2).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "baarai/artex|infiniflow/ragflow": {
+    "pick": "A",
+    "confidence": 0.781,
+    "note": "Deciding factors: stars today (+170 vs +12), velocity (2622.3 vs 12.5).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "baarai/artex|crewaiinc/crewai": {
+    "pick": "A",
+    "confidence": 0.8285,
+    "note": "Deciding factors: stars today (+170 vs +148), velocity (2622.3 vs 1983.7).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "code-yeongyu/oh-my-openagent|pingdotgg/t3code": {
     "pick": "A",
-    "confidence": 0.6342,
-    "note": "Deciding factors: stars today (+1,109 vs +1), velocity (105197.0 vs 0.1).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.5638,
+    "note": "Deciding factors: stars today (+160 vs +5), velocity (2189.4 vs 2.2).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "juliusbrussee/caveman|pingdotgg/t3code": {
-    "pick": "A",
-    "confidence": 0.547,
-    "note": "Deciding factors: stars today (+1,109 vs +143), velocity (105197.0 vs 1736.9).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "firecrawl/firecrawl|opendataloader-project/opendataloader-pdf": {
-    "pick": "A",
-    "confidence": 0.7977,
-    "note": "Deciding factors: stars today (+978 vs +1), velocity (77547.8 vs 0.1).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "juliusbrussee/caveman|nextlevelbuilder/ui-ux-pro-max-skill": {
-    "pick": "A",
-    "confidence": 0.5996,
-    "note": "Deciding factors: stars today (+722 vs +143), velocity (43131.9 vs 1736.9).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "addyosmani/agent-skills|nextlevelbuilder/ui-ux-pro-max-skill": {
-    "pick": "A",
-    "confidence": 0.6881,
-    "note": "Deciding factors: stars today (+722 vs +129), velocity (43131.9 vs 1415.3).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "github/awesome-copilot|pbakaus/impeccable": {
-    "pick": "A",
-    "confidence": 0.7317,
-    "note": "Deciding factors: stars today (+705 vs +27), velocity (42083.0 vs 68.4).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "coreyhaines31/marketingskills|garrytan/gstack": {
-    "pick": "A",
-    "confidence": 0.7016,
-    "note": "Deciding factors: stars today (+498 vs +111), velocity (22218.7 vs 1035.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "coreyhaines31/marketingskills|tt-a1i/archify": {
-    "pick": "A",
-    "confidence": 0.7859,
-    "note": "Deciding factors: stars today (+498 vs +384), velocity (22218.7 vs 12642.1).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "context-dot-dev/blood-browser|h4ckf0r0day/obscura": {
+  "langflow-ai/langflow|pingdotgg/t3code": {
     "pick": "B",
-    "confidence": 0.5235,
-    "note": "Deciding factors: stars today (+399 vs +392), velocity (17694.9 vs 14790.1).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.5095,
+    "note": "Deciding factors: stars today (+160 vs +6), velocity (2189.4 vs 3.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "affaan-m/ecc|yeachan-heo/oh-my-claudecode": {
+  "crewaiinc/crewai|rohitg00/ai-engineering-from-scratch": {
     "pick": "A",
-    "confidence": 0.871,
-    "note": "Deciding factors: stars today (+459 vs +13), velocity (16569.5 vs 15.9).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.8725,
+    "note": "Deciding factors: stars today (+148 vs +8), velocity (1983.7 vs 5.6).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "affaan-m/ecc|louis-cfm/coucou": {
+  "ai-job-search-dev/ai-job-search|crewaiinc/crewai": {
     "pick": "A",
-    "confidence": 0.8477,
-    "note": "Deciding factors: stars today (+459 vs +8), velocity (16569.5 vs 7.1).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.5485,
+    "note": "Deciding factors: stars today (+148 vs +8), velocity (1983.7 vs 5.7).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "bytedance/deer-flow|tencent/weknora": {
     "pick": "A",
-    "confidence": 0.9011,
-    "note": "Deciding factors: stars today (+432 vs +153), velocity (16387.8 vs 2206.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.8671,
+    "note": "Deciding factors: stars today (+131 vs +88), velocity (1506.7 vs 729.8).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "bytedance/deer-flow|headroomlabs-ai/headroom": {
     "pick": "A",
-    "confidence": 0.926,
-    "note": "Deciding factors: stars today (+432 vs +41), velocity (16387.8 vs 148.4).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.9228,
+    "note": "Deciding factors: stars today (+131 vs +5), velocity (1506.7 vs 2.2).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "deepseek-ai/deepseek-harness|ebony-vinyl/dsh-our-free-model": {
+  "mudler/localai|tencent/weknora": {
     "pick": "A",
-    "confidence": 0.5528,
-    "note": "Deciding factors: stars today (+408 vs +368), velocity (13187.6 vs 11724.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.9432,
+    "note": "Deciding factors: stars today (+88 vs +0), velocity (729.8 vs 0.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "deepseek-ai/deepseek-harness|senmuuuuw/dsh-grind": {
+  "go-gitea/gitea|nektos/act": {
     "pick": "A",
-    "confidence": 0.507,
-    "note": "Deciding factors: stars today (+408 vs +213), velocity (13187.6 vs 6756.0).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.7192,
+    "note": "Deciding factors: stars today (+88 vs +4), velocity (691.5 vs 1.5).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "destacalestari56/wan-motion-review|indahcajames65/wan-video-cost-comparison": {
+    "pick": "A",
+    "confidence": 0.5274,
+    "note": "Deciding factors: stars today (+59 vs +0), velocity (513.9 vs 0.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "affaan-m/ecc|yeachan-heo/oh-my-claudecode": {
+    "pick": "A",
+    "confidence": 0.8765,
+    "note": "Deciding factors: stars today (+80 vs +1), velocity (503.3 vs 0.1).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "affaan-m/ecc|louis-cfm/coucou": {
+    "pick": "A",
+    "confidence": 0.8744,
+    "note": "Deciding factors: stars today (+80 vs +0), velocity (503.3 vs 0.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "garrytan/gstack|graphify-labs/graphify": {
     "pick": "A",
-    "confidence": 0.7979,
-    "note": "Deciding factors: stars today (+396 vs +111), velocity (13036.4 vs 1035.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.8357,
+    "note": "Deciding factors: stars today (+75 vs +27), velocity (467.6 vs 61.3).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "graphify-labs/graphify|stablyai/orca": {
     "pick": "A",
-    "confidence": 0.7331,
-    "note": "Deciding factors: stars today (+2,434 vs +396), velocity (480165.2 vs 13036.4).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.6089,
+    "note": "Deciding factors: stars today (+310 vs +75), velocity (7788.0 vs 467.6).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "github/awesome-copilot|pbakaus/impeccable": {
+    "pick": "A",
+    "confidence": 0.6677,
+    "note": "Deciding factors: stars today (+71 vs +3), velocity (426.8 vs 0.8).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
+  },
+  "dafenxz0/blooddesk|rustdesk/rustdesk": {
+    "pick": "A",
+    "confidence": 0.4977,
+    "note": "Deciding factors: stars today (+52 vs +41), velocity (400.0 vs 142.0).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
   "garrytan/gstack|tt-a1i/archify": {
     "pick": "A",
-    "confidence": 0.7443,
-    "note": "Deciding factors: stars today (+384 vs +111), velocity (12642.1 vs 1035.7).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.7089,
+    "note": "Deciding factors: stars today (+62 vs +27), velocity (329.5 vs 61.3).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "langchain-ai/langchain|nousresearch/hermes-agent": {
-    "pick": "B",
-    "confidence": 0.5171,
-    "note": "Deciding factors: stars today (+388 vs +38), velocity (12007.5 vs 121.1).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "nousresearch/hermes-agent|thedotmack/claude-mem": {
+  "komi-store/komi-store|metrolistgroup/metrolist": {
     "pick": "A",
-    "confidence": 0.8712,
-    "note": "Deciding factors: stars today (+388 vs +118), velocity (12007.5 vs 1186.6).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.4657,
+    "note": "Deciding factors: stars today (+57 vs +6), velocity (316.4 vs 3.7).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   },
-  "ebony-vinyl/dsh-our-free-model|senmuuuuw/dsh-grind": {
+  "komi-store/komi-store|mihonapp/mihon": {
     "pick": "A",
-    "confidence": 0.7777,
-    "note": "Deciding factors: stars today (+368 vs +213), velocity (11724.7 vs 6756.0).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "wei-shaw/sub2api|yetone/magpie": {
-    "pick": "B",
-    "confidence": 0.4693,
-    "note": "Deciding factors: stars today (+355 vs +35), velocity (11564.6 vs 113.5).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
-  },
-  "router-for-me/cliproxyapi|yetone/magpie": {
-    "pick": "A",
-    "confidence": 0.5125,
-    "note": "Deciding factors: stars today (+355 vs +32), velocity (11564.6 vs 92.9).",
-    "computedAt": "2026-12-31T22:59:33.995Z"
+    "confidence": 0.8381,
+    "note": "Deciding factors: stars today (+57 vs +6), velocity (316.4 vs 3.5).",
+    "computedAt": "2027-01-01T04:43:52.139Z"
   }
 }
