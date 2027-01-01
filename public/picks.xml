@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:14:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:02:15 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[tiann/iDroid (+2,618 stars today)]]></title>
+      <title><![CDATA[tiann/iDroid (+2,866 stars today)]]></title>
       <link>https://github.com/tiann/iDroid</link>
       <guid isPermaLink="false">https://github.com/tiann/iDroid#2027-01-01</guid>
       <description><![CDATA[Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.]]></description>
@@ -16,10 +16,10 @@
       <category>ios-on-android</category>
       <category>homeview</category>
       <category>ipados</category>
-      <pubDate>Fri, 01 Jan 2027 14:14:15 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[herdrdev/herdr (+2,446 stars today)]]></title>
+      <title><![CDATA[herdrdev/herdr (+2,482 stars today)]]></title>
       <link>https://github.com/herdrdev/herdr</link>
       <guid isPermaLink="false">https://github.com/herdrdev/herdr#2027-01-01</guid>
       <description><![CDATA[the runtime your coding agents live on]]></description>
@@ -28,10 +28,10 @@
       <category>ai</category>
       <category>ai-agents</category>
       <category>claude-code</category>
-      <pubDate>Fri, 01 Jan 2027 14:14:15 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[ayghri/i-have-adhd (+2,247 stars today)]]></title>
+      <title><![CDATA[ayghri/i-have-adhd (+2,270 stars today)]]></title>
       <link>https://github.com/ayghri/i-have-adhd</link>
       <guid isPermaLink="false">https://github.com/ayghri/i-have-adhd#2027-01-01</guid>
       <description><![CDATA[A skill to stop your coding agent from burying the answer. ADHD-friendly output.]]></description>
@@ -40,10 +40,18 @@
       <category>claude-code-plugin</category>
       <category>claude-skills</category>
       <category>developer-tools</category>
-      <pubDate>Fri, 01 Jan 2027 14:14:15 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[hindsightai/hindsight (+1,335 stars today)]]></title>
+      <title><![CDATA[odysseus-dev/odysseus (+1,754 stars today)]]></title>
+      <link>https://github.com/odysseus-dev/odysseus</link>
+      <guid isPermaLink="false">https://github.com/odysseus-dev/odysseus#2027-01-01</guid>
+      <description><![CDATA[Self-hosted AI workspace.]]></description>
+      
+      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[hindsightai/hindsight (+1,603 stars today)]]></title>
       <link>https://github.com/hindsightai/hindsight</link>
       <guid isPermaLink="false">https://github.com/hindsightai/hindsight#2027-01-01</guid>
       <description><![CDATA[Hindsight: Agent Memory That Learns]]></description>
@@ -51,19 +59,7 @@
       <category>memory</category>
       <category>agents</category>
       <category>ai-memory</category>
-      <pubDate>Fri, 01 Jan 2027 14:14:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+1,028 stars today)]]></title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">https://github.com/stablyai/orca#2027-01-01</guid>
-      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
-      <category>claude-code</category>
-      <category>codex</category>
-      <category>ghostty</category>
-      <category>terminal</category>
-      <category>opencode</category>
-      <pubDate>Fri, 01 Jan 2027 14:14:15 GMT</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:14:15.648Z",
+  "generatedAt": "2027-01-01T23:02:15.103Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,8 +17,8 @@
         "ipados"
       ],
       "language": "C++",
-      "totalStars": 25301,
-      "starsGainedToday": 2618
+      "totalStars": 25549,
+      "starsGainedToday": 2866
     },
     {
       "owner": "herdrdev",
@@ -34,8 +34,8 @@
         "claude-code"
       ],
       "language": "Rust",
-      "totalStars": 57098,
-      "starsGainedToday": 2446
+      "totalStars": 57134,
+      "starsGainedToday": 2482
     },
     {
       "owner": "ayghri",
@@ -51,8 +51,19 @@
         "developer-tools"
       ],
       "language": "Python",
-      "totalStars": 68381,
-      "starsGainedToday": 2247
+      "totalStars": 68404,
+      "starsGainedToday": 2270
+    },
+    {
+      "owner": "odysseus-dev",
+      "name": "odysseus",
+      "fullName": "odysseus-dev/odysseus",
+      "url": "https://github.com/odysseus-dev/odysseus",
+      "description": "Self-hosted AI workspace.",
+      "topics": [],
+      "language": "Python",
+      "totalStars": 98563,
+      "starsGainedToday": 1754
     },
     {
       "owner": "hindsightai",
@@ -67,25 +78,8 @@
         "ai-memory"
       ],
       "language": "Python",
-      "totalStars": 78750,
-      "starsGainedToday": 1335
-    },
-    {
-      "owner": "stablyai",
-      "name": "orca",
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "topics": [
-        "claude-code",
-        "codex",
-        "ghostty",
-        "terminal",
-        "opencode"
-      ],
-      "language": "TypeScript",
-      "totalStars": 229260,
-      "starsGainedToday": 1028
+      "totalStars": 79018,
+      "starsGainedToday": 1603
     }
   ]
 }
