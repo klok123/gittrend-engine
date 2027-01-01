@@ -1,24 +1,52 @@
 {
-  "generatedAt": "2026-12-31T22:59:33.995Z",
+  "generatedAt": "2027-01-01T04:43:52.139Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "stablyai",
-      "name": "orca",
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "owner": "tiann",
+      "name": "iDroid",
+      "fullName": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "topics": [
-        "claude-code",
-        "codex",
-        "ghostty",
-        "terminal",
-        "opencode"
+        "android",
+        "ios",
+        "ios-on-android",
+        "homeview",
+        "ipados"
       ],
-      "language": "TypeScript",
-      "totalStars": 228232,
-      "starsGainedToday": 2434
+      "language": "C++",
+      "totalStars": 24999,
+      "starsGainedToday": 2316
+    },
+    {
+      "owner": "trycua",
+      "name": "cua",
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "topics": [
+        "apple",
+        "cua",
+        "lume",
+        "macos",
+        "virtualization"
+      ],
+      "language": "Rust",
+      "totalStars": 37578,
+      "starsGainedToday": 338
+    },
+    {
+      "owner": "mino-minomushi",
+      "name": "NatuPy",
+      "fullName": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "topics": [],
+      "language": "Python",
+      "totalStars": 1607,
+      "starsGainedToday": 326
     },
     {
       "owner": "DeadInternetStudios",
@@ -34,59 +62,25 @@
         "claude-code"
       ],
       "language": "Python",
-      "totalStars": 3786,
-      "starsGainedToday": 2068
+      "totalStars": 4110,
+      "starsGainedToday": 324
     },
     {
-      "owner": "BaaRai",
-      "name": "ARTEX",
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "owner": "stablyai",
+      "name": "orca",
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "topics": [
-        "rea",
-        "ai",
-        "ai-agents",
-        "autonomous-agents",
-        "bug-bounty"
-      ],
-      "language": "Go",
-      "totalStars": 60959,
-      "starsGainedToday": 1247
-    },
-    {
-      "owner": "Ray-lea",
-      "name": "Argus",
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "topics": [
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows"
-      ],
-      "language": "Rust",
-      "totalStars": 46502,
-      "starsGainedToday": 1213
-    },
-    {
-      "owner": "morluto",
-      "name": "rea",
-      "fullName": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-      "topics": [
-        "cli",
-        "mcp",
-        "agent-skills",
-        "dsh-plugin",
-        "claude-code"
+        "claude-code",
+        "codex",
+        "ghostty",
+        "terminal",
+        "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 518325,
-      "starsGainedToday": 1184
+      "totalStars": 228542,
+      "starsGainedToday": 310
     }
   ]
 }
