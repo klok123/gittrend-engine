@@ -1,58 +1,68 @@
 {
-  "generatedAt": "2027-01-01T23:02:15.103Z",
+  "generatedAt": "2027-01-02T04:09:27.080Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
     {
-      "owner": "tiann",
-      "name": "iDroid",
-      "fullName": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "owner": "marktext",
+      "name": "marktext",
+      "fullName": "marktext/marktext",
+      "url": "https://github.com/marktext/marktext",
+      "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
       "topics": [
-        "android",
-        "ios",
-        "ios-on-android",
-        "homeview",
-        "ipados"
+        "macos",
+        "typewriter-mode",
+        "electron",
+        "markdown",
+        "editor"
       ],
-      "language": "C++",
-      "totalStars": 25549,
-      "starsGainedToday": 2866
+      "language": "TypeScript",
+      "totalStars": 65525,
+      "starsGainedToday": 1476
     },
     {
-      "owner": "herdrdev",
-      "name": "herdr",
-      "fullName": "herdrdev/herdr",
-      "url": "https://github.com/herdrdev/herdr",
-      "description": "the runtime your coding agents live on",
-      "topics": [
-        "agent",
-        "agent-orchestration",
-        "ai",
-        "ai-agents",
-        "claude-code"
-      ],
-      "language": "Rust",
-      "totalStars": 57134,
-      "starsGainedToday": 2482
+      "owner": "driceroland",
+      "name": "Search",
+      "fullName": "driceroland/Search",
+      "url": "https://github.com/driceroland/Search",
+      "description": "A small, fast WebKit browser for macOS, by Office Commun.",
+      "topics": [],
+      "language": "Swift",
+      "totalStars": 4971,
+      "starsGainedToday": 541
     },
     {
-      "owner": "ayghri",
-      "name": "i-have-adhd",
-      "fullName": "ayghri/i-have-adhd",
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "owner": "lodash",
+      "name": "lodash",
+      "fullName": "lodash/lodash",
+      "url": "https://github.com/lodash/lodash",
+      "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
       "topics": [
-        "adhd",
-        "claude-",
-        "claude-code-plugin",
-        "claude-skills",
-        "developer-tools"
+        "lodash",
+        "utilities",
+        "javascript",
+        "modules"
       ],
-      "language": "Python",
-      "totalStars": 68404,
-      "starsGainedToday": 2270
+      "language": "JavaScript",
+      "totalStars": 61574,
+      "starsGainedToday": 314
+    },
+    {
+      "owner": "stablyai",
+      "name": "orca",
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "topics": [
+        "claude-code",
+        "codex",
+        "ghostty",
+        "terminal",
+        "opencode"
+      ],
+      "language": "TypeScript",
+      "totalStars": 230124,
+      "starsGainedToday": 300
     },
     {
       "owner": "odysseus-dev",
@@ -62,24 +72,8 @@
       "description": "Self-hosted AI workspace.",
       "topics": [],
       "language": "Python",
-      "totalStars": 98563,
-      "starsGainedToday": 1754
-    },
-    {
-      "owner": "hindsightai",
-      "name": "hindsight",
-      "fullName": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "topics": [
-        "agentic-ai",
-        "memory",
-        "agents",
-        "ai-memory"
-      ],
-      "language": "Python",
-      "totalStars": 79018,
-      "starsGainedToday": 1603
+      "totalStars": 98860,
+      "starsGainedToday": 297
     }
   ]
 }

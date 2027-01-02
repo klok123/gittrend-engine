@@ -5,61 +5,57 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:02:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:09:27 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[tiann/iDroid (+2,866 stars today)]]></title>
-      <link>https://github.com/tiann/iDroid</link>
-      <guid isPermaLink="false">https://github.com/tiann/iDroid#2027-01-01</guid>
-      <description><![CDATA[Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.]]></description>
-      <category>android</category>
-      <category>ios</category>
-      <category>ios-on-android</category>
-      <category>homeview</category>
-      <category>ipados</category>
-      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
+      <title><![CDATA[marktext/marktext (+1,476 stars today)]]></title>
+      <link>https://github.com/marktext/marktext</link>
+      <guid isPermaLink="false">https://github.com/marktext/marktext#2027-01-02</guid>
+      <description><![CDATA[📝A simple and elegant markdown editor, available for Linux, macOS and Windows.]]></description>
+      <category>macos</category>
+      <category>typewriter-mode</category>
+      <category>electron</category>
+      <category>markdown</category>
+      <category>editor</category>
+      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[herdrdev/herdr (+2,482 stars today)]]></title>
-      <link>https://github.com/herdrdev/herdr</link>
-      <guid isPermaLink="false">https://github.com/herdrdev/herdr#2027-01-01</guid>
-      <description><![CDATA[the runtime your coding agents live on]]></description>
-      <category>agent</category>
-      <category>agent-orchestration</category>
-      <category>ai</category>
-      <category>ai-agents</category>
+      <title><![CDATA[driceroland/Search (+541 stars today)]]></title>
+      <link>https://github.com/driceroland/Search</link>
+      <guid isPermaLink="false">https://github.com/driceroland/Search#2027-01-02</guid>
+      <description><![CDATA[A small, fast WebKit browser for macOS, by Office Commun.]]></description>
+      
+      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[lodash/lodash (+314 stars today)]]></title>
+      <link>https://github.com/lodash/lodash</link>
+      <guid isPermaLink="false">https://github.com/lodash/lodash#2027-01-02</guid>
+      <description><![CDATA[A modern JavaScript utility library delivering modularity, performance, & extras.]]></description>
+      <category>lodash</category>
+      <category>utilities</category>
+      <category>javascript</category>
+      <category>modules</category>
+      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[stablyai/orca (+300 stars today)]]></title>
+      <link>https://github.com/stablyai/orca</link>
+      <guid isPermaLink="false">https://github.com/stablyai/orca#2027-01-02</guid>
+      <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
       <category>claude-code</category>
-      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
+      <category>codex</category>
+      <category>ghostty</category>
+      <category>terminal</category>
+      <category>opencode</category>
+      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[ayghri/i-have-adhd (+2,270 stars today)]]></title>
-      <link>https://github.com/ayghri/i-have-adhd</link>
-      <guid isPermaLink="false">https://github.com/ayghri/i-have-adhd#2027-01-01</guid>
-      <description><![CDATA[A skill to stop your coding agent from burying the answer. ADHD-friendly output.]]></description>
-      <category>adhd</category>
-      <category>claude-</category>
-      <category>claude-code-plugin</category>
-      <category>claude-skills</category>
-      <category>developer-tools</category>
-      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[odysseus-dev/odysseus (+1,754 stars today)]]></title>
+      <title><![CDATA[odysseus-dev/odysseus (+297 stars today)]]></title>
       <link>https://github.com/odysseus-dev/odysseus</link>
-      <guid isPermaLink="false">https://github.com/odysseus-dev/odysseus#2027-01-01</guid>
+      <guid isPermaLink="false">https://github.com/odysseus-dev/odysseus#2027-01-02</guid>
       <description><![CDATA[Self-hosted AI workspace.]]></description>
       
-      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[hindsightai/hindsight (+1,603 stars today)]]></title>
-      <link>https://github.com/hindsightai/hindsight</link>
-      <guid isPermaLink="false">https://github.com/hindsightai/hindsight#2027-01-01</guid>
-      <description><![CDATA[Hindsight: Agent Memory That Learns]]></description>
-      <category>agentic-ai</category>
-      <category>memory</category>
-      <category>agents</category>
-      <category>ai-memory</category>
-      <pubDate>Fri, 01 Jan 2027 23:02:15 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
