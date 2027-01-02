@@ -5,9 +5,9 @@
     <link>https://clever-volta-lac.vercel.app</link>
     <description>Handpicked trending open-source repositories, refreshed automatically every day. Powered by star velocity.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:09:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:50:55 GMT</lastBuildDate>
     <item>
-      <title><![CDATA[marktext/marktext (+1,476 stars today)]]></title>
+      <title><![CDATA[marktext/marktext (+1,482 stars today)]]></title>
       <link>https://github.com/marktext/marktext</link>
       <guid isPermaLink="false">https://github.com/marktext/marktext#2027-01-02</guid>
       <description><![CDATA[📝A simple and elegant markdown editor, available for Linux, macOS and Windows.]]></description>
@@ -16,29 +16,10 @@
       <category>electron</category>
       <category>markdown</category>
       <category>editor</category>
-      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 12:50:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[driceroland/Search (+541 stars today)]]></title>
-      <link>https://github.com/driceroland/Search</link>
-      <guid isPermaLink="false">https://github.com/driceroland/Search#2027-01-02</guid>
-      <description><![CDATA[A small, fast WebKit browser for macOS, by Office Commun.]]></description>
-      
-      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[lodash/lodash (+314 stars today)]]></title>
-      <link>https://github.com/lodash/lodash</link>
-      <guid isPermaLink="false">https://github.com/lodash/lodash#2027-01-02</guid>
-      <description><![CDATA[A modern JavaScript utility library delivering modularity, performance, & extras.]]></description>
-      <category>lodash</category>
-      <category>utilities</category>
-      <category>javascript</category>
-      <category>modules</category>
-      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
-    </item>
-    <item>
-      <title><![CDATA[stablyai/orca (+300 stars today)]]></title>
+      <title><![CDATA[stablyai/orca (+1,078 stars today)]]></title>
       <link>https://github.com/stablyai/orca</link>
       <guid isPermaLink="false">https://github.com/stablyai/orca#2027-01-02</guid>
       <description><![CDATA[Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.]]></description>
@@ -47,15 +28,38 @@
       <category>ghostty</category>
       <category>terminal</category>
       <category>opencode</category>
-      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 12:50:55 GMT</pubDate>
     </item>
     <item>
-      <title><![CDATA[odysseus-dev/odysseus (+297 stars today)]]></title>
+      <title><![CDATA[indahcajames65/wan-video-cost-comparison (+1,077 stars today)]]></title>
+      <link>https://github.com/indahcajames65/wan-video-cost-comparison</link>
+      <guid isPermaLink="false">https://github.com/indahcajames65/wan-video-cost-comparison#2027-01-02</guid>
+      <description><![CDATA[Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.]]></description>
+      <category>image-to-video</category>
+      <category>text-to-video-generation</category>
+      <category>video-generation</category>
+      <category>wan-nsfw</category>
+      <category>wan2-2</category>
+      <pubDate>Sat, 02 Jan 2027 12:50:55 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[cjpais/Handy (+834 stars today)]]></title>
+      <link>https://github.com/cjpais/Handy</link>
+      <guid isPermaLink="false">https://github.com/cjpais/Handy#2027-01-02</guid>
+      <description><![CDATA[A free, open source, and extensible speech-to-text application that works completely offline.]]></description>
+      <category>speech-to-text</category>
+      <category>tauri-v2</category>
+      <category>accessibility</category>
+      <category>cross-platform</category>
+      <pubDate>Sat, 02 Jan 2027 12:50:55 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[odysseus-dev/odysseus (+801 stars today)]]></title>
       <link>https://github.com/odysseus-dev/odysseus</link>
       <guid isPermaLink="false">https://github.com/odysseus-dev/odysseus#2027-01-02</guid>
       <description><![CDATA[Self-hosted AI workspace.]]></description>
       
-      <pubDate>Sat, 02 Jan 2027 04:09:27 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 12:50:55 GMT</pubDate>
     </item>
   </channel>
 </rss>

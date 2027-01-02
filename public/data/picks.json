@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:09:27.080Z",
+  "generatedAt": "2027-01-02T12:50:55.504Z",
   "generatedBy": "trend-etl (automated — do not edit manually)",
   "siteUrl": "https://clever-volta-lac.vercel.app",
   "picks": [
@@ -17,35 +17,8 @@
         "editor"
       ],
       "language": "TypeScript",
-      "totalStars": 65525,
-      "starsGainedToday": 1476
-    },
-    {
-      "owner": "driceroland",
-      "name": "Search",
-      "fullName": "driceroland/Search",
-      "url": "https://github.com/driceroland/Search",
-      "description": "A small, fast WebKit browser for macOS, by Office Commun.",
-      "topics": [],
-      "language": "Swift",
-      "totalStars": 4971,
-      "starsGainedToday": 541
-    },
-    {
-      "owner": "lodash",
-      "name": "lodash",
-      "fullName": "lodash/lodash",
-      "url": "https://github.com/lodash/lodash",
-      "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
-      "topics": [
-        "lodash",
-        "utilities",
-        "javascript",
-        "modules"
-      ],
-      "language": "JavaScript",
-      "totalStars": 61574,
-      "starsGainedToday": 314
+      "totalStars": 65531,
+      "starsGainedToday": 1482
     },
     {
       "owner": "stablyai",
@@ -61,8 +34,41 @@
         "opencode"
       ],
       "language": "TypeScript",
-      "totalStars": 230124,
-      "starsGainedToday": 300
+      "totalStars": 230902,
+      "starsGainedToday": 1078
+    },
+    {
+      "owner": "indahcajames65",
+      "name": "wan-video-cost-comparison",
+      "fullName": "indahcajames65/wan-video-cost-comparison",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.",
+      "topics": [
+        "image-to-video",
+        "text-to-video-generation",
+        "video-generation",
+        "wan-nsfw",
+        "wan2-2"
+      ],
+      "language": "HTML",
+      "totalStars": 1934,
+      "starsGainedToday": 1077
+    },
+    {
+      "owner": "cjpais",
+      "name": "Handy",
+      "fullName": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "topics": [
+        "speech-to-text",
+        "tauri-v2",
+        "accessibility",
+        "cross-platform"
+      ],
+      "language": "Rust",
+      "totalStars": 44612,
+      "starsGainedToday": 834
     },
     {
       "owner": "odysseus-dev",
@@ -72,8 +78,8 @@
       "description": "Self-hosted AI workspace.",
       "topics": [],
       "language": "Python",
-      "totalStars": 98860,
-      "starsGainedToday": 297
+      "totalStars": 99364,
+      "starsGainedToday": 801
     }
   ]
 }
